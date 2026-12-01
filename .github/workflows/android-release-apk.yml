@@ -11,6 +11,7 @@ on:
       - "fonts.css"
       - "theme-editor-unified.js"
       - "app-main-20261019.js"
+      - "app-core.js"
       - ".github/workflows/android-release-apk.yml"
       - "index.html"
       - "pdf-magazine.js"
