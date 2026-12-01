@@ -26281,6 +26281,11 @@ function showDashAllSorted(type, allTours, backTitle) {
     bodyEl.innerHTML = `
         <button class="save-btn" id="ds-back"
             style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button>
+        ${type === 'touren' ? `
+            <div class="dash-tour-story" style="margin:0 4px 12px;padding:0 6px;text-align:center;font-size:13px;line-height:1.45;opacity:.82;">
+                Jeder Ausflug brachte neue Wege, Eindrücke und Gipfelmomente.
+            </div>
+        ` : ''}
         <ul class="stats-list">
             ${sorted.length === 0
                 ? '<li><span class="stats-label">Keine Touren</span><span class="stats-value">–</span></li>'
