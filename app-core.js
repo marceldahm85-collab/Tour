@@ -25652,7 +25652,7 @@ ${p2000 > 0 ? `
         case 'speed': {
             title = '💨 Ø Geschwindigkeit';
             const mDist = Array(12).fill(0), mMin = Array(12).fill(0);
-            let fast = null, slow = null;
+            let fast = null;
             tours.forEach(e => {
                 const d = parseFloat(String(e.strecke || '').replace(',', '.')) || 0;
                 if (!d || !e.zeit || !e.zeit.includes(':') || !e.date) return;
@@ -25664,17 +25664,14 @@ ${p2000 > 0 ? `
                 const mi = new Date(e.date).getMonth();
                 if (!isNaN(mi)) { mDist[mi] += d; mMin[mi] += h * 60 + m; }
                 if (!fast || speed > fast.v) fast = { v: speed, entry: e };
-                if (!slow || speed < slow.v) slow = { v: speed, entry: e };
+
             });
             const mSpeeds = mDist.map((d, i) => mMin[i] > 0 ? d / (mMin[i] / 60) : 0);
-            specialEntries = [fast?.entry || null, slow?.entry || null];
+            specialEntries = [fast?.entry || null];
             bodyHtml = `<ul class="stats-list">
                 ${fast ? `<li class="highlight-clickable" data-sentry="0">
                     <span class="stats-label">🏆 Schnellste · ${escapeHtml(fast.entry.tourname||'–')}</span>
                     <span class="stats-value">${formatDecimalAT(fast.v)} km/h</span></li>` : ''}
-                ${slow ? `<li class="highlight-clickable" data-sentry="1">
-                    <span class="stats-label">🐢 Langsamste · ${escapeHtml(slow.entry.tourname||'–')}</span>
-                    <span class="stats-value">${formatDecimalAT(slow.v)} km/h</span></li>` : ''}
                 ${mSpeeds.map((v, i) =>
     v > 0
         ? monthRow(
@@ -25692,7 +25689,7 @@ ${p2000 > 0 ? `
         case 'steigung': {
             title = '📐 Ø Steigung';
             const mGS = Array(12).fill(0), mGC = Array(12).fill(0);
-            let steep = null, flat = null;
+            let steep = null;
             tours.forEach(e => {
                 const asc  = getAdjustedAscent(e);
                 const dist = getAdjustedDistance(e);
@@ -25701,16 +25698,13 @@ ${p2000 > 0 ? `
                 const mi = new Date(e.date).getMonth();
                 if (!isNaN(mi)) { mGS[mi] += g; mGC[mi]++; }
                 if (!steep || g > steep.v) steep = { v: g, entry: e };
-                if (!flat  || g < flat.v)  flat  = { v: g, entry: e };
+
             });
-            specialEntries = [steep?.entry || null, flat?.entry || null];
+            specialEntries = [steep?.entry || null];
             bodyHtml = `<ul class="stats-list">
                 ${steep ? `<li class="highlight-clickable" data-sentry="0">
                     <span class="stats-label">🏔️ Steilste · ${escapeHtml(steep.entry.tourname||'–')}</span>
                     <span class="stats-value">${Math.round(steep.v)} hm/km</span></li>` : ''}
-                ${flat  ? `<li class="highlight-clickable" data-sentry="1">
-                    <span class="stats-label">🌄 Flachste · ${escapeHtml(flat.entry.tourname||'–')}</span>
-                    <span class="stats-value">${Math.round(flat.v)} hm/km</span></li>` : ''}
                 ${mGS.map((s, i) => {
                     const v = mGC[i] > 0 ? s / mGC[i] : 0;
                     return v > 0 ? monthRow(MN[i], Math.round(v) + ' hm/km', i) : '';
@@ -25723,7 +25717,7 @@ ${p2000 > 0 ? `
         case 'anstieg': {
             title = '⬆️ Ø Anstieg';
             const mRS = Array(12).fill(0), mRC = Array(12).fill(0);
-            let fast = null, slow = null;
+            let fast = null;
             tours.forEach(e => {
                 const asc  = getAdjustedAscent(e);
                 const time = getAdjustedTimeHours(e);
@@ -25732,16 +25726,13 @@ ${p2000 > 0 ? `
                 const mi   = new Date(e.date).getMonth();
                 if (!isNaN(mi)) { mRS[mi] += rate; mRC[mi]++; }
                 if (!fast || rate > fast.v) fast = { v: rate, entry: e };
-                if (!slow || rate < slow.v) slow = { v: rate, entry: e };
+
             });
-            specialEntries = [fast?.entry || null, slow?.entry || null];
+            specialEntries = [fast?.entry || null];
             bodyHtml = `<ul class="stats-list">
                 ${fast ? `<li class="highlight-clickable" data-sentry="0">
                     <span class="stats-label">⚡ Schnellster · ${escapeHtml(fast.entry.tourname||'–')}</span>
                     <span class="stats-value">${Math.round(fast.v)} hm/h</span></li>` : ''}
-                ${slow ? `<li class="highlight-clickable" data-sentry="1">
-                    <span class="stats-label">🐌 Langsamster · ${escapeHtml(slow.entry.tourname||'–')}</span>
-                    <span class="stats-value">${Math.round(slow.v)} hm/h</span></li>` : ''}
                 ${mRS.map((s, i) => {
                     const v = mRC[i] > 0 ? s / mRC[i] : 0;
                     return v > 0 ? monthRow(MN[i], Math.round(v) + ' hm/h', i) : '';
