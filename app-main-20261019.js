@@ -27628,9 +27628,6 @@ ${p2000 > 0 ? `
                 ${fast ? `<li class="highlight-clickable" data-sentry="0">
                     <span class="stats-label">🏆 Schnellste · ${escapeHtml(fast.entry.tourname||'–')}</span>
                     <span class="stats-value">${formatDecimalAT(fast.v)} km/h</span></li>` : ''}
-                ${slow ? `<li class="highlight-clickable" data-sentry="1">
-                    <span class="stats-label">🐢 Langsamste · ${escapeHtml(slow.entry.tourname||'–')}</span>
-                    <span class="stats-value">${formatDecimalAT(slow.v)} km/h</span></li>` : ''}
                 ${mSpeeds.map((v, i) =>
                     v > 0 ? monthRow(MN[i], formatDecimalAT(v) + ' km/h', i) : ''
                 ).join('')}
@@ -27667,9 +27664,6 @@ ${p2000 > 0 ? `
                 ${steep ? `<li class="highlight-clickable" data-sentry="0">
                     <span class="stats-label">🏔️ Steilste · ${escapeHtml(steep.entry.tourname||'–')}</span>
                     <span class="stats-value">${Math.round(steep.v)} hm/km</span></li>` : ''}
-                ${flat  ? `<li class="highlight-clickable" data-sentry="1">
-                    <span class="stats-label">🌄 Flachste · ${escapeHtml(flat.entry.tourname||'–')}</span>
-                    <span class="stats-value">${Math.round(flat.v)} hm/km</span></li>` : ''}
                 ${mGS.map((s, i) => {
                     const v = mGC[i] > 0 ? s / mGC[i] : 0;
                     return v > 0 ? monthRow(MN[i], Math.round(v) + ' hm/km', i) : '';
@@ -27707,9 +27701,6 @@ ${p2000 > 0 ? `
                 ${fast ? `<li class="highlight-clickable" data-sentry="0">
                     <span class="stats-label">⚡ Schnellster · ${escapeHtml(fast.entry.tourname||'–')}</span>
                     <span class="stats-value">${Math.round(fast.v)} hm/h</span></li>` : ''}
-                ${slow ? `<li class="highlight-clickable" data-sentry="1">
-                    <span class="stats-label">🐌 Langsamster · ${escapeHtml(slow.entry.tourname||'–')}</span>
-                    <span class="stats-value">${Math.round(slow.v)} hm/h</span></li>` : ''}
                 ${mRS.map((s, i) => {
                     const v = mRC[i] > 0 ? s / mRC[i] : 0;
                     return v > 0 ? monthRow(MN[i], Math.round(v) + ' hm/h', i) : '';
@@ -27721,13 +27712,6 @@ ${p2000 > 0 ? `
 
     titleEl.textContent = title;
     bodyEl.innerHTML    = bodyHtml;
-
-    // Der Begleittext liegt bewusst außerhalb von #ds-body.
-    // Dadurch kann kein späteres innerHTML-Update des Modal-Inhalts ihn entfernen.
-    const tourNote = document.getElementById('ds-tour-month-note');
-    if (tourNote) {
-        tourNote.style.display = type === 'touren' ? 'block' : 'none';
-    }
 
     // Gipfel-Höhenklassen anklickbar
 bodyEl.querySelectorAll('[data-peak-min]').forEach(el => {
@@ -28935,6 +28919,7 @@ function showDashAllSorted(type, allTours, backTitle) {
     bodyEl.innerHTML = `
         <button class="save-btn" id="ds-back"
             style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button>
+        ${type === 'touren' ? '<p class="dash-tour-month-note">Jeder Ausflug brachte neue Wege, Eindrücke und Gipfelmomente.</p>' : ''}
         <ul class="stats-list">
             ${sorted.length === 0
                 ? '<li><span class="stats-label">Keine Touren</span><span class="stats-value">–</span></li>'
