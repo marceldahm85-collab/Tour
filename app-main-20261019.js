@@ -14358,6 +14358,9 @@ const viewMap = {
 let currentIndex = viewOrder.indexOf(currentView);
 if (currentIndex < 0) currentIndex = 0;
 
+// Wird bereits vor dem ersten positionViews()-Aufruf initialisiert.
+let isHorizontalViewDragActive = false;
+
 /**
  * Setzt alle Views passend nebeneinander:
  * aktive View = 0%
@@ -14387,11 +14390,15 @@ function positionViews(activeIndex, animate = true, dragPercent = 0) {
     });
 
     if (!animate) {
-        requestAnimationFrame(() => {
-            Object.values(viewMap).forEach(view => {
-                view.classList.remove('no-transition');
+        // Während eines bestätigten horizontalen Finger-Drags muss
+        // die View-Bewegung ohne CSS-Transition direkt dem Finger folgen.
+        if (!isHorizontalViewDragActive) {
+            requestAnimationFrame(() => {
+                Object.values(viewMap).forEach(view => {
+                    view.classList.remove('no-transition');
+                });
             });
-        });
+        }
     }
 }
 
@@ -14810,7 +14817,8 @@ hasHorizontalIntent = false;
 hasVerticalIntent = false;
 hasVerticalThemeIntent = false;
 
-    Object.values(viewMap).forEach(view => view.classList.add('no-transition'));
+    // Normale Berührungen dürfen laufende View-Übergänge nicht abbrechen.
+    // no-transition wird erst bei eindeutig horizontalem Swipe gesetzt.
 }, { passive: true });
 
 swipeArea.addEventListener('touchmove', (e) => {
@@ -14871,6 +14879,8 @@ if (
     // Eindeutig horizontale Bewegung aktiviert den View-Swipe
     if (absX > absY * 1.35) {
         hasHorizontalIntent = true;
+        isHorizontalViewDragActive = true;
+        Object.values(viewMap).forEach(view => view.classList.add('no-transition'));
     } else {
         // Diagonale Bewegung: keine Ansicht wechseln
         return;
@@ -14921,6 +14931,7 @@ const deltaY =
     touchCurrentY - touchStartY;
 
     isDraggingView = false;
+    isHorizontalViewDragActive = false;
 
     Object.values(viewMap).forEach(view => view.classList.remove('no-transition'));
 
@@ -14928,15 +14939,9 @@ const deltaY =
  * Bei vertikalem Scrollen niemals eine View wechseln.
  */
 if (!hasHorizontalIntent) {
+    // Tap oder vertikales Scrollen: keine View-Positionierung auslösen.
     hasVerticalIntent = false;
     hasVerticalThemeIntent = false;
-
-    positionViews(
-        currentIndex,
-        false,
-        0
-    );
-
     return;
 }
 
@@ -14974,13 +14979,18 @@ goToView(targetView, true);
 swipeArea.addEventListener('touchcancel', () => {
     if (!isDraggingView) return;
 
+    const hadHorizontalIntent = hasHorizontalIntent;
     isDraggingView = false;
+    isHorizontalViewDragActive = false;
     hasHorizontalIntent = false;
-hasVerticalIntent = false;
-hasVerticalThemeIntent = false;
+    hasVerticalIntent = false;
+    hasVerticalThemeIntent = false;
     Object.values(viewMap).forEach(view => view.classList.remove('no-transition'));
 
-    goToView(currentView, true);
+    // Nur einen tatsächlich verschobenen View-Stack zurücksetzen.
+    if (hadHorizontalIntent) {
+        goToView(currentView, true);
+    }
 }, { passive: true });
 
 // ---------------- Diagramm Zeichnen -----------------
