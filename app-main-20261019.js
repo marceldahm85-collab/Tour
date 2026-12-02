@@ -27834,6 +27834,7 @@ function showDashDistanceStory(distance, allTours, backTitle) {
     });
 
     const safeDistance = Math.max(0, Number(distance) || 0);
+    const distancePerDay = safeDistance / 365;
     const laps = safeDistance / OSTTIROL_BORDER_KM;
     const lapsText = laps.toFixed(2).replace('.', ',');
     const comparisonFactor = (safeDistance / 860).toFixed(2).replace('.', ',');
@@ -27897,6 +27898,12 @@ function showDashDistanceStory(distance, allTours, backTitle) {
                 
                 <p>Das ist wie <span id="dashboard-distance-comparison-value" data-target="${(safeDistance / 860).toFixed(2)}">0,00</span>× Lienz → Düsseldorf!</p>
             </section>
+            <section class="dashboard-extra-panel dashboard-distance-daily">
+                <div class="dashboard-extra-panel-title">Tagesleistung</div>
+                <div class="dashboard-distance-daily-value"><strong>${distancePerDay.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} km</strong> täglich</div>
+                <p>${Math.round(safeDistance).toLocaleString('de-AT')} Kilometer – für einen Wanderer eine Jahresleistung, für einen Navi-Routenplaner ein Grund, nervös zu werden.</p>
+                <p>Du hast mehr Strecke gemacht als so mancher Kleinwagen zwischen zwei Werkstattbesuchen.</p>
+            </section>
             <p class="dashboard-distance-personal">
                 Jeder Kilometer war ein Teil deines Weges – durch Täler, über Höhen und immer ein Stück weiter.
             </p>
@@ -27921,6 +27928,8 @@ function showDashAscentStory(ascent, allTours, backTitle) {
     const safeAscent = Math.max(0, Number(ascent) || 0);
     const grossglocknerFactor = safeAscent / 3798;
     const everestFactor = safeAscent / 8848;
+    const burjKhalifaFactor = safeAscent / 828;
+    const elevatorFloors = safeAscent / 3;
 
     titleEl.textContent = '';
     bodyEl.innerHTML = `
@@ -27938,6 +27947,13 @@ function showDashAscentStory(ascent, allTours, backTitle) {
             </section>
             <section class="dashboard-ascent-comparison dashboard-ascent-everest">
                 <p>oder <strong><span id="dashboard-ascent-everest-value" data-target="${everestFactor.toFixed(2)}">0,00</span>x</strong> der Mount Everest!</p>
+            </section>
+            <section class="dashboard-extra-panel dashboard-ascent-burj">
+                <div class="dashboard-extra-panel-title">Burj Khalifa</div>
+                <div><strong>${burjKhalifaFactor.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}-mal</strong> die Höhe des höchsten Gebäudes der Welt.</div>
+                <p>${Math.round(safeAscent).toLocaleString('de-AT')} Höhenmeter – der Burj Khalifa wäre längst dein persönlicher Hausberg.</p>
+                ${grossglocknerFactor > 10 ? '<p>Du hast den Großglockner mehr als zehnmal erklommen. Er kennt dich inzwischen vermutlich.</p>' : ''}
+                <div class="dashboard-ascent-comparison-row"><span>Aufzug bei 3 m pro Stockwerk</span><strong>${Math.round(elevatorFloors).toLocaleString('de-AT')} Stockwerke</strong></div>
             </section>
             <p class="dashboard-ascent-personal">Meter für Meter dem Himmel entgegen – und mit jedem Aufstieg ein Stück näher an neuen Perspektiven und unvergesslichen Ausblicken.</p>
         </div>
@@ -27999,6 +28015,7 @@ function showDashTimeStory(totalMinutes, allTours, backTitle) {
 
     const safeMinutes = Math.max(0, Math.round(Number(totalMinutes) || 0));
     const totalDays = safeMinutes / (24 * 60);
+    const minutesPerDay = safeMinutes / 365;
     titleEl.textContent = '';
     bodyEl.innerHTML = `
         <button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button>
@@ -28016,6 +28033,11 @@ function showDashTimeStory(totalMinutes, allTours, backTitle) {
                     <span id="dashboard-time-days-value" data-target="${totalDays.toFixed(3)}">0,00</span>
                     <span class="dashboard-time-days-unit">Tagen am Berg</span>
                 </div>
+            </section>
+            <section class="dashboard-extra-panel dashboard-time-daily">
+                <div class="dashboard-extra-panel-title">Tagesdurchschnitt</div>
+                <div><strong>${minutesPerDay.toLocaleString('de-AT', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} Minuten</strong> täglich</div>
+                <p>${Math.round(totalDays)} Tage am Stück unterwegs. Selbst der Akku deiner Stirnlampe braucht irgendwann Urlaub.</p>
             </section>
             <p class="dashboard-time-personal">Stunden fernab vom Alltag, mitten in der Natur. Zeit zum Durchatmen, Weitergehen und Genießen.</p>
         </div>
@@ -28109,6 +28131,7 @@ function showDashStepsStory(totalSteps, allTours, backTitle) {
 
     const safeSteps = Math.max(0, Number(totalSteps) || 0);
     const movementDays = safeSteps / 8000;
+    const averageStepsPerDay = safeSteps / 365;
     const movementDaysLabel = movementDays.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
     titleEl.textContent = '';
@@ -28121,6 +28144,11 @@ function showDashStepsStory(totalSteps, allTours, backTitle) {
             '<section class="dashboard-extra-panel dashboard-steps-comparison">' +
                 '<div class="dashboard-extra-panel-title">Bei Ø 8.000 Schritten / Tag entspricht das</div>' +
                 '<div class="dashboard-steps-days-value"><span id="dashboard-steps-days-value">0,00</span><span class="dashboard-extra-unit">Tage mit guter Bewegung</span></div>' +
+            '</section>' +
+            '<section class="dashboard-extra-panel dashboard-steps-year-average">' +
+                '<div class="dashboard-extra-panel-title">Jahresdurchschnitt</div>' +
+                '<div><strong>' + Math.round(averageStepsPerDay).toLocaleString('de-AT') + ' Schritte</strong> pro Kalendertag</div>' +
+                '<p>' + (safeSteps / 1000000).toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' Millionen Schritte – deine Schuhe haben inzwischen mehr erlebt als manche Reiseführer.</p>' +
             '</section>' +
             '<p class="dashboard-extra-personal">Aus unzähligen einzelnen Schritten ist eine beeindruckende Reise geworden. Jeder davon hat dich ein Stück weiter hinaus in die Berge getragen.</p>' +
         '</div>';
@@ -28138,6 +28166,21 @@ function showDashPeaksStory(totalPeaks, allTours, backTitle) {
 
     const safePeaks = Math.max(0, Math.round(Number(totalPeaks) || 0));
     const activeWeeks = Math.min(52, safePeaks);
+    const peakEntries = Array.isArray(allTours) ? allTours : [];
+    const peakDistanceKm = peakEntries.reduce((sum, entry) => {
+        const value = parseFloat(String(entry?.strecke || '').replace(',', '.')) || 0;
+        return sum + (value > 0 && entry?.date ? value : 0);
+    }, 0);
+    const peakAscentHm = peakEntries.reduce((sum, entry) => {
+        const value = parseFloat(String(entry?.aufstieg || '').replace(',', '.')) || 0;
+        return sum + (value > 0 && entry?.date ? value : 0);
+    }, 0);
+    const peakSteps = peakEntries.reduce((sum, entry) => sum + (Number(calculateEntrySteps(entry)) || 0), 0);
+    const peaksPerMonth = safePeaks / 12;
+    const daysPerPeak = safePeaks > 0 ? 365 / safePeaks : 0;
+    const peaksPer100Km = peakDistanceKm > 0 ? safePeaks / peakDistanceKm * 100 : null;
+    const stepsPerPeak = safePeaks > 0 ? peakSteps / safePeaks : null;
+    const ascentPerPeak = safePeaks > 0 ? peakAscentHm / safePeaks : null;
     const peakTourEntries = [...(allTours || [])]
         .sort((a, b) => new Date(a.date) - new Date(b.date))
         .flatMap(entry => {
@@ -28179,6 +28222,18 @@ function showDashPeaksStory(totalPeaks, allTours, backTitle) {
                 '<div class="dashboard-peaks-comparison-value">' + comparison + '</div>' +
                 '<div class="dashboard-peaks-week-grid" aria-label="Jahreskalender mit 52 nummerierten Wochen">' + weekCells + '</div>' +
             '</section>' +
+            '<section class="dashboard-extra-panel dashboard-peaks-averages">' +
+                '<div class="dashboard-extra-panel-title">Dein Gipfelrhythmus</div>' +
+                '<p><strong>' + peaksPerMonth.toLocaleString("de-AT", { minimumFractionDigits: 0, maximumFractionDigits: 2 }) + ' Gipfel pro Monat</strong> – ein schöner Rhythmus.</p>' +
+                (safePeaks > 0 ? '<p>Im Schnitt ungefähr alle ' + Math.round(daysPerPeak).toLocaleString('de-AT') + ' Tage ein Gipfel.</p>' : '') +
+                (peaksPer100Km !== null ? '<div class="dashboard-ascent-comparison-row"><span>Gipfel pro 100 km</span><strong>' + peaksPer100Km.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + '</strong></div>' : '') +
+                (stepsPerPeak !== null ? '<div class="dashboard-ascent-comparison-row"><span>Schritte pro Gipfel</span><strong>' + Math.round(stepsPerPeak).toLocaleString('de-AT') + '</strong></div>' : '') +
+                (ascentPerPeak !== null ? '<div class="dashboard-ascent-comparison-row"><span>Höhenmeter pro Gipfel</span><strong>' + Math.round(ascentPerPeak).toLocaleString('de-AT') + ' hm</strong></div>' : '') +
+                '<p>' + safePeaks.toLocaleString('de-AT') + ' Gipfel – die Berge haben dich inzwischen auf ihrer Gästeliste.</p>' +
+                '<p>' + peaksPerMonth.toLocaleString('de-AT', { minimumFractionDigits: 0, maximumFractionDigits: 2 }) + ' Gipfel pro Monat. Andere sammeln Briefmarken.</p>' +
+                '<p>' + safePeaks.toLocaleString('de-AT') + '-mal oben angekommen. Und trotzdem ist die Aussicht noch nicht langweilig geworden.</p>' +
+                '<p>Du hast ' + safePeaks.toLocaleString('de-AT') + ' Gipfel besucht. Die haben sich vermutlich schon gefragt, wann du wiederkommst.</p>' +
+            '</section>' +
             '<p class="dashboard-extra-personal">Jeder Gipfel war ein eigenes Ziel. Manche Wege waren vertraut, andere führten dich an Orte, die du zuvor nur aus der Ferne gesehen hast. Zusammen ergeben sie deine ganz persönliche Gipfelgeschichte.</p>' +
         '</div>';
 
@@ -28218,6 +28273,11 @@ function showDashBigToursStory(totalBigTours, allTours, backTitle) {
                 '<img class="dashboard-big-tours-image" src="https://images.unsplash.com/photo-1617298352465-85a0cb27a81d?auto=format&fit=crop&fm=jpg&q=85&w=1280" alt="Gipfelkreuz auf der Sommeralm in Österreich" loading="lazy">' +
                 '<a class="dashboard-big-tours-route-name" href="https://www.osttirol.com/region-orte/alle-orte/lienz/wandern/detail/boeses-weibl" target="_blank" rel="noopener noreferrer">Böses Weibl · Osttirol</a>' +
                 '<div class="dashboard-big-tours-metrics"><span><strong>14,1 km</strong><small>Strecke</small></span><span><strong>+1.193 hm</strong><small>Aufstieg</small></span></div>' +
+            '</section>' +
+            '<section class="dashboard-extra-panel dashboard-big-tours-quotes">' +
+                '<p>Diese Tour war kein Spaziergang – eher ein kleines Bergbauprojekt.</p>' +
+                '<p>Eine Tour, bei der selbst die Brotzeit eine Verschnaufpause gebraucht hätte.</p>' +
+                '<p>Andere machen einen Tagesausflug. Du hast gleich ein kleines Abenteuer daraus gemacht.</p>' +
             '</section>' +
             '<p class="dashboard-extra-personal">Das waren keine gewöhnlichen Bergtage. Lange Wege, kräftige Anstiege und besondere Herausforderungen haben diese Touren zu echten Erlebnissen gemacht.</p>' +
         '</div>';
@@ -28265,6 +28325,10 @@ function showDashSpeedStory(averageSpeed, allTours, backTitle) {
                     '<div class="dashboard-speed-marker" id="dashboard-speed-marker" style="left:0%"><span id="dashboard-speed-marker-label">0,00 km/h</span></div>' +
                 '</div>' +
                 '<div class="dashboard-speed-gaits">' + gaitMarks + '</div>' +
+            '</section>' +
+            '<section class="dashboard-extra-panel dashboard-speed-formula-one">' +
+                '<div class="dashboard-extra-panel-title">Formel 1</div>' +
+                '<p>Noch ein paar Gänge mehr und du brauchst eine Boxencrew.</p>' +
             '</section>' +
             '<p class="dashboard-extra-personal">Du hast deinen eigenen Rhythmus gefunden. Mal führt der Weg gemütlich durch Täler, mal geht es zügig weiter – doch jeder Kilometer bringt dich deinen Bergzielen näher.</p>' +
         '</div>';
@@ -28316,6 +28380,11 @@ function showDashGradeStory(averageGrade, allTours, backTitle) {
                     '<div class="dashboard-grade-bar-row"><span>Lombard Street</span><strong>14 %</strong><div class="dashboard-grade-bar"><span class="dashboard-grade-bar-fill is-reference" data-width="' + referenceWidth.toFixed(2) + '"></span></div></div>' +
                 '</div>' +
 
+            '</section>' +
+            '<section class="dashboard-extra-panel dashboard-grade-quotes">' +
+                '<p>Deine Durchschnittssteigung hätte auf der Skipiste schon Respekt verdient.</p>' +
+                '<p>Flachland ist anders.</p>' +
+                '<p>Bei dieser Steigung wird selbst die Wasserwaage nervös.</p>' +
             '</section>' +
             '<p class="dashboard-extra-personal">Nicht jeder Kilometer führt einfach geradeaus. Viele deiner Wege haben dich ordentlich gefordert – bergauf, über steile Pfade und hinein in die Höhen der Alpen.</p>' +
         '</div>';
