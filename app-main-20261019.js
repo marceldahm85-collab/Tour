@@ -27845,15 +27845,16 @@ function showDashAscentStory(ascent,allTours,backTitle){
  const titleEl=document.getElementById('ds-title'),bodyEl=document.getElementById('ds-body');if(!titleEl||!bodyEl)return;
  pushDashboardStatSubviewHistory('ascent-story',{ascent,tours:allTours,backTitle});
  const safeAscent=Math.max(0,Number(ascent)||0),grossglocknerFactor=safeAscent/3798,everestFactor=safeAscent/8848,burjKhalifaFactor=safeAscent/828,elevatorFloors=safeAscent/3;
- const elevatorSeconds=safeAscent/1.6,elevatorHours=Math.floor(elevatorSeconds/3600),elevatorMinutes=Math.round((elevatorSeconds%3600)/60);
- const elevatorTime=elevatorHours>0?`${elevatorHours.toLocaleString('de-AT')} Std. ${String(elevatorMinutes).padStart(2,'0')} Min.`:`${elevatorMinutes} Min.`;
+ const elevatorTotalMinutes=Math.round((safeAscent/1.6)/60),elevatorHours=Math.floor(elevatorTotalMinutes/60),elevatorMinutes=elevatorTotalMinutes%60;
+ const elevatorTime=elevatorHours+':'+String(elevatorMinutes).padStart(2,'0');
  titleEl.textContent='';
- bodyEl.innerHTML=`<button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button><div class="dashboard-ascent-story">
- <section class="dashboard-ascent-total" aria-label="Jahresgesamtaufstieg"><div class="dashboard-ascent-total-title">Dein Gesamtaufstieg</div><div class="dashboard-ascent-total-value"><span id="dashboard-ascent-total-value" data-target="${Math.round(safeAscent)}">0</span><span class="dashboard-ascent-unit">hm</span></div></section>
- <section class="dashboard-ascent-comparison dashboard-ascent-grossglockner"><p>Das ist <strong><span id="dashboard-ascent-grossglockner-value" data-target="${grossglocknerFactor.toFixed(2)}">0,00</span>x</strong> soviel, wie der Großglockner hoch ist!</p>${grossglocknerFactor>=10?'<p>Er kennt dich inzwischen vermutlich sehr gut.</p>':''}</section>
- <section class="dashboard-ascent-comparison dashboard-ascent-everest"><p>oder <strong><span id="dashboard-ascent-everest-value" data-target="${everestFactor.toFixed(2)}">0,00</span>x</strong> der Mount Everest!</p>${everestFactor>=3?'<p>Der Mount Everest wäre längst dein persönlicher Hausberg.</p>':''}</section>
- <section class="dashboard-extra-panel dashboard-ascent-burj" style="text-align:center"><div class="dashboard-extra-panel-title">Burj Khalifa</div><div><strong>${burjKhalifaFactor.toLocaleString('de-AT',{minimumFractionDigits:2,maximumFractionDigits:2})}-mal</strong> die Höhe des höchsten Gebäudes der Welt.</div><div class="dashboard-ascent-comparison-row"><span>Aufzug · ${elevatorTime} bei 1,6 m/s</span><strong>${Math.round(elevatorFloors).toLocaleString('de-AT')} Stockwerke</strong></div></section>
- <p class="dashboard-ascent-personal">Meter für Meter dem Himmel entgegen – und mit jedem Aufstieg ein Stück näher an neuen Perspektiven und unvergesslichen Ausblicken.</p></div>`;
+ bodyEl.innerHTML=\`<button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button><div class="dashboard-ascent-story">
+ <section class="dashboard-ascent-total" aria-label="Jahresgesamtaufstieg"><div class="dashboard-ascent-total-title">Dein Gesamtaufstieg</div><div class="dashboard-ascent-total-value"><span id="dashboard-ascent-total-value" data-target="\${Math.round(safeAscent)}">0</span><span class="dashboard-ascent-unit">hm</span></div></section>
+ <section class="dashboard-ascent-comparison dashboard-ascent-grossglockner"><p>Das ist <strong><span id="dashboard-ascent-grossglockner-value" data-target="\${grossglocknerFactor.toFixed(2)}">0,00</span>x</strong> soviel, wie der Großglockner hoch ist!</p>\${grossglocknerFactor>=10?'<p>Er kennt dich inzwischen vermutlich sehr gut.</p>':''}</section>
+ <section class="dashboard-ascent-comparison dashboard-ascent-everest"><p>oder <strong><span id="dashboard-ascent-everest-value" data-target="\${everestFactor.toFixed(2)}">0,00</span>x</strong> der Mount Everest!</p>\${everestFactor>=3?'<p>Der Mount Everest wäre längst dein persönlicher Hausberg.</p>':''}</section>
+ <section class="dashboard-ascent-comparison dashboard-ascent-burj" style="text-align:center"><strong>\${burjKhalifaFactor.toLocaleString('de-AT',{minimumFractionDigits:2,maximumFractionDigits:2})} mal der Burj Khalifa.</strong></section>
+ <section class="dashboard-extra-panel dashboard-ascent-elevator" style="text-align:center"><p>Mit dem Aufzug sind das <strong>\${Math.round(elevatorFloors).toLocaleString('de-AT')} Stockwerke</strong> in <strong>\${elevatorTime} Stunden</strong>.</p></section>
+ <p class="dashboard-ascent-personal">Meter für Meter dem Himmel entgegen – und mit jedem Aufstieg ein Stück näher an neuen Perspektiven und unvergesslichen Ausblicken.</p></div>\`;
  bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('aufstieg',allTours));startDashboardAscentStoryAnimations();
 }
 
@@ -27903,7 +27904,7 @@ function showDashTimeStory(totalMinutes,allTours,backTitle){
  bodyEl.innerHTML=`<button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button><div class="dashboard-time-story">
  <section class="dashboard-time-total" aria-label="Jahresgesamtgehzeit"><div class="dashboard-time-total-title">Deine gesamte Gehzeit</div><div class="dashboard-time-total-value"><span id="dashboard-time-total-value" data-target-minutes="${safeMinutes}">00:00</span><span class="dashboard-time-total-unit">h</span></div></section>
  <section class="dashboard-time-days" aria-label="Umrechnung der Gehzeit in Tage am Berg"><div class="dashboard-time-days-value"><span class="dashboard-time-days-prefix">Das entspricht</span><span id="dashboard-time-days-value" data-target="${totalDays.toFixed(3)}">0,00</span><span class="dashboard-time-days-unit">Tagen am Berg</span></div></section>
- <section class="dashboard-extra-panel dashboard-time-daily" style="text-align:center"><div class="dashboard-extra-panel-title">Tagesdurchschnitt</div><div><strong>${minutesPerDay.toLocaleString('de-AT',{minimumFractionDigits:1,maximumFractionDigits:1})} Minuten</strong> täglich</div></section>${lampBox}
+ <section class="dashboard-extra-panel dashboard-time-daily" style="text-align:center"><div><strong>${minutesPerDay.toLocaleString('de-AT',{minimumFractionDigits:1,maximumFractionDigits:1})} Minuten</strong> täglich</div></section>${lampBox}
  <p class="dashboard-time-personal">Stunden fernab vom Alltag, mitten in der Natur. Zeit zum Durchatmen, Weitergehen und Genießen.</p></div>`;
  bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('gehzeit',allTours));startDashboardTimeStoryAnimations();
 }
@@ -27991,7 +27992,7 @@ function showDashStepsStory(totalSteps,allTours,backTitle){
  bodyEl.innerHTML=dashboardStoryBackButton()+'<div class="dashboard-extra-story dashboard-steps-story">'+
  '<section class="dashboard-extra-total"><div class="dashboard-extra-total-title">Deine Schritte</div><div class="dashboard-extra-total-value"><span id="dashboard-steps-total-value">0</span><span class="dashboard-extra-unit">Schritte</span></div>'+shoeText+'</section>'+
  '<section class="dashboard-extra-panel dashboard-steps-comparison"><div class="dashboard-extra-panel-title">Bei Ø 8.000 Schritten / Tag entspricht das</div><div class="dashboard-steps-days-value"><span id="dashboard-steps-days-value">0,00</span><span class="dashboard-extra-unit">Tage mit guter Bewegung</span></div></section>'+
- '<section class="dashboard-extra-panel dashboard-steps-year-average" style="text-align:center"><div class="dashboard-extra-panel-title">Jahresdurchschnitt</div><div><strong>'+Math.round(averageStepsPerDay).toLocaleString('de-AT')+' Schritte</strong> pro Kalendertag</div></section>'+
+ '<section class="dashboard-extra-panel dashboard-steps-year-average" style="text-align:center"><div><strong>'+Math.round(averageStepsPerDay).toLocaleString('de-AT')+' Schritte</strong> pro Kalendertag</div></section>'+
  '<p class="dashboard-extra-personal">Aus unzähligen einzelnen Schritten ist eine beeindruckende Reise geworden. Jeder davon hat dich ein Stück weiter hinaus in die Berge getragen.</p></div>';
  bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('steps',allTours));
  animateDashboardStoryNumber('dashboard-steps-total-value',safeSteps,value=>Math.round(value).toLocaleString('de-AT'));
@@ -28005,8 +28006,8 @@ function showDashPeaksStory(totalPeaks,allTours,backTitle){
  const peakTourEntries=[...peakEntries].sort((a,b)=>new Date(a.date)-new Date(b.date)).flatMap(entry=>{const count=Math.max(0,parseInt(entry?.gipfel,10)||0),details=Array.isArray(entry?.gipfelDetails)?entry.gipfelDetails:[];return Array.from({length:count},(_,peakIndex)=>({entry,detail:details[peakIndex]||null}));});
  const weekCells=Array.from({length:52},(_,index)=>{const weekNumber=index+1,isActive=index<activeWeeks,record=peakTourEntries[index]||null,peakName=String(record?.detail?.name||('Gipfel '+weekNumber)),tourName=String(record?.entry?.tourname||'Tour'),clickAttrs=record?' data-peak-entry-index="'+index+'" title="'+escapeHtmlAttribute(peakName+' · '+tourName)+'"':' disabled';return '<button type="button" class="dashboard-peaks-week'+(isActive?' is-active':'')+(record?' is-clickable':'')+'" data-week="'+weekNumber+'"'+clickAttrs+(isActive?' style="animation-delay:'+(index*42)+'ms"':'')+' aria-label="Gipfel '+weekNumber+': '+escapeHtmlAttribute(peakName)+', Tour '+escapeHtmlAttribute(tourName)+'"><span class="dashboard-peaks-week-number">'+weekNumber+'</span></button>';}).join('');
  const comparison=safePeaks<=52?safePeaks.toLocaleString('de-AT')+' von 52 Wochen':formatDashboardStoryValue(safePeaks/52,2)+' Jahresumfänge';
- const guestBox=safePeaks>=25?'<p style="text-align:center;margin:10px 0 0">'+safePeaks.toLocaleString('de-AT')+' Gipfel – die Berge haben dich inzwischen auf ihrer Gästeliste.</p>':'';
- const returnBox=safePeaks>=30?'<section class="dashboard-extra-panel" style="text-align:center"><p>Du hast '+safePeaks.toLocaleString('de-AT')+' Gipfel besucht. Die haben sich vermutlich schon gefragt, wann du wiederkommst.</p></section>':'';
+ const guestBox=safePeaks>=25?'<p style="text-align:center;margin:10px 0 0">Die Berge haben dich inzwischen auf ihrer Gästeliste.</p>':'';
+ const returnBox=safePeaks>=30?'<section class="dashboard-extra-panel" style="text-align:center"><p>Die Gipfel haben sich vermutlich schon gefragt, wann du wiederkommst.</p></section>':'';
  titleEl.textContent='';
  bodyEl.innerHTML=dashboardStoryBackButton()+'<div class="dashboard-extra-story dashboard-peaks-story">'+
  '<section class="dashboard-extra-total"><div class="dashboard-extra-total-title">Deine Gipfel</div><div class="dashboard-extra-total-value"><span id="dashboard-peaks-total-value">0</span><span class="dashboard-extra-unit">Gipfel</span></div>'+guestBox+'</section>'+
@@ -28020,26 +28021,13 @@ function showDashPeaksStory(totalPeaks,allTours,backTitle){
 function showDashBigToursStory(totalBigTours,allTours,backTitle){
  const titleEl=document.getElementById('ds-title'),bodyEl=document.getElementById('ds-body');if(!titleEl||!bodyEl)return;
  pushDashboardStatSubviewHistory('big-tours-story',{totalBigTours,tours:allTours,backTitle});
- const safeCount=Math.max(0,Math.round(Number(totalBigTours)||0)),source=Array.isArray(allTours)?allTours:[];
- const savedBigTours=source.filter(entry=>isBigTourCountable(entry,source));
- const parseMetric=value=>parseFloat(String(value||'').replace(',','.'))||0;
- const parseMinutes=value=>{const match=String(value||'').trim().match(/^(\d+):(\d{1,2})$/);return match?Number(match[1])*60+Number(match[2]):0;};
- const savedTourCards=savedBigTours.map(entry=>{
-  let stages=entry.tourGroup?source.filter(stage=>String(stage.tourGroup||'')===String(entry.tourGroup)):[entry];if(!stages.length)stages=[entry];
-  const distance=stages.reduce((sum,stage)=>sum+parseMetric(stage.strecke),0),ascent=stages.reduce((sum,stage)=>sum+parseMetric(stage.aufstieg),0),minutes=stages.reduce((sum,stage)=>sum+parseMinutes(stage.zeit),0);
-  const hours=Math.floor(minutes/60),mins=minutes%60;
-  const quotes=(ascent>=1200?'<section class="dashboard-extra-panel" style="text-align:center"><p>Diese Tour war kein Spaziergang – eher ein kleines Bergbauprojekt.</p></section>':'')+
-   (minutes>=300?'<section class="dashboard-extra-panel" style="text-align:center"><p>Eine Tour, bei der selbst die Brotzeit eine Verschnaufpause gebraucht hätte.</p></section>':'')+
-   (distance>=15?'<section class="dashboard-extra-panel" style="text-align:center"><p>Andere machen einen Tagesausflug. Du hast gleich ein kleines Abenteuer daraus gemacht.</p></section>':'');
-  return '<div class="dashboard-extra-panel dashboard-saved-big-tour"><div class="dashboard-extra-panel-title">'+escapeHtml(entry.tourname||'Big Tour')+'</div><div>'+escapeHtml(entry.date||'')+'</div><div class="dashboard-big-tours-metrics"><span><strong>'+distance.toLocaleString('de-AT',{minimumFractionDigits:1,maximumFractionDigits:1})+' km</strong><small>Strecke</small></span><span><strong>'+Math.round(ascent).toLocaleString('de-AT')+' hm</strong><small>Aufstieg</small></span><span><strong>'+hours+':'+String(mins).padStart(2,'0')+' h</strong><small>Gehzeit</small></span></div>'+quotes+'</div>';
- }).join('');
+ const safeCount=Math.max(0,Math.round(Number(totalBigTours)||0));
  const imageUrl='https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Galleria_52_-_Strada_delle_52_Gallerie%2C_Valli_del_Pasubio%2C_Vicenza%2C_Italy_-_June_13%2C_2021.jpg/1280px-Galleria_52_-_Strada_delle_52_Gallerie%2C_Valli_del_Pasubio%2C_Vicenza%2C_Italy_-_June_13%2C_2021.jpg';
  titleEl.textContent='';
  bodyEl.innerHTML=dashboardStoryBackButton()+'<div class="dashboard-extra-story dashboard-big-tours-story">'+
  '<section class="dashboard-extra-total"><div class="dashboard-extra-total-title">Deine Big Tours</div><div class="dashboard-extra-total-value"><span id="dashboard-big-tours-total-value">0</span><span class="dashboard-extra-unit">Touren</span></div></section>'+
  '<section class="dashboard-extra-panel dashboard-big-tours-reference"><img class="dashboard-big-tours-image" src="'+imageUrl+'" alt="Historischer Tunnelweg der Strada delle 52 Gallerie am Pasubio" loading="lazy"><div class="dashboard-big-tours-route-name">Strada delle 52 Gallerie · Pasubio</div><div class="dashboard-big-tours-metrics"><span><strong>14,9 km</strong><small>Strecke</small></span><span><strong>+1.065 hm</strong><small>Aufstieg</small></span></div></section>'+
  '<section class="dashboard-extra-panel dashboard-big-tours-reference dashboard-big-tours-austria"><img class="dashboard-big-tours-image" src="https://images.unsplash.com/photo-1617298352465-85a0cb27a81d?auto=format&fit=crop&fm=jpg&q=85&w=1280" alt="Gipfelkreuz auf der Sommeralm in Österreich" loading="lazy"><a class="dashboard-big-tours-route-name" href="https://www.osttirol.com/region-orte/alle-orte/lienz/wandern/detail/boeses-weibl" target="_blank" rel="noopener noreferrer">Böses Weibl · Osttirol</a><div class="dashboard-big-tours-metrics"><span><strong>14,1 km</strong><small>Strecke</small></span><span><strong>+1.193 hm</strong><small>Aufstieg</small></span></div></section>'+
- (savedTourCards?'<div class="dashboard-saved-big-tours">'+savedTourCards+'</div>':'')+
  '<p class="dashboard-extra-personal">Das waren keine gewöhnlichen Bergtage. Lange Wege, kräftige Anstiege und besondere Herausforderungen haben diese Touren zu echten Erlebnissen gemacht.</p></div>';
  bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('bigTours',allTours));
  animateDashboardStoryNumber('dashboard-big-tours-total-value',safeCount,value=>Math.round(value).toLocaleString('de-AT'));
@@ -28137,9 +28125,9 @@ function showDashGradeStory(averageGrade, allTours, backTitle) {
                 '</div>' +
 
             '</section>' +
-            (gradePercent >= 6 ? '<section class="dashboard-extra-panel" style="text-align:center"><p>Flachland ist anders.</p></section>' : '') +
-            (gradePercent >= 8 ? '<section class="dashboard-extra-panel" style="text-align:center"><p>Deine Durchschnittssteigung hätte auf der Skipiste schon Respekt verdient.</p></section>' : '') +
-            (gradePercent >= 10 ? '<section class="dashboard-extra-panel" style="text-align:center"><p>Bei dieser Steigung wird selbst die Wasserwaage nervös.</p></section>' : '') +
+            (gradePercent >= 10 ? '<section class="dashboard-extra-panel" style="text-align:center"><p>Bei dieser Steigung wird selbst die Wasserwaage nervös.</p></section>' :
+                gradePercent >= 8 ? '<section class="dashboard-extra-panel" style="text-align:center"><p>Deine Durchschnittssteigung hätte auf der Skipiste schon Respekt verdient.</p></section>' :
+                gradePercent >= 6 ? '<section class="dashboard-extra-panel" style="text-align:center"><p>Flachland ist anders.</p></section>' : '') +
             '<p class="dashboard-extra-personal">Nicht jeder Kilometer führt einfach geradeaus. Viele deiner Wege haben dich ordentlich gefordert – bergauf, über steile Pfade und hinein in die Höhen der Alpen.</p>' +
         '</div>';
 
