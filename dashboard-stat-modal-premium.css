@@ -1282,3 +1282,22 @@
     -webkit-backdrop-filter: none !important;
     backdrop-filter: none !important;
 }
+
+
+/* Android-WebView: Streckenkarte ohne frameweise SVG-/GPU-Neuberechnung. */
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story {
+    isolation: auto !important;
+    transform: none !important;
+}
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story .dashboard-distance-total,
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story .dashboard-distance-loop,
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story .dashboard-distance-comparison,
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story .dashboard-distance-daily,
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story > .dashboard-extra-panel {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+}
+#dash-stat-modal[data-dashboard-stat-type="strecke"] #dashboard-distance-trace,
+#dash-stat-modal[data-dashboard-stat-type="strecke"] #dashboard-distance-trace-marker {
+    filter: none !important;
+}
