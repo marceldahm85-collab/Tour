@@ -1306,3 +1306,11 @@
     backdrop-filter: none !important;
     background-color: rgba(8,17,26,.62);
 }
+
+
+/* Schritte: keine erzwungene Paint-Containment-/GPU-Ebene während der Zählanimation. */
+#dash-stat-modal .dashboard-steps-story {
+    isolation: auto !important;
+    contain: none !important;
+    transform: none !important;
+}
