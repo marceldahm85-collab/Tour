@@ -27823,146 +27823,38 @@ bodyEl.querySelectorAll('[data-peak-min]').forEach(el => {
 
 
 function showDashDistanceStory(distance, allTours, backTitle) {
-    const titleEl = document.getElementById('ds-title');
-    const bodyEl = document.getElementById('ds-body');
-    if (!titleEl || !bodyEl) return;
-
-    pushDashboardStatSubviewHistory('distance-story', {
-        distance,
-        tours: allTours,
-        backTitle
-    });
-
-    const safeDistance = Math.max(0, Number(distance) || 0);
-    const distancePerDay = safeDistance / 365;
-    const laps = safeDistance / OSTTIROL_BORDER_KM;
-    const lapsText = laps.toFixed(2).replace('.', ',');
-    const comparisonFactor = (safeDistance / 860).toFixed(2).replace('.', ',');
-    const layout = getOsttirolMapLayout(720, 640);
-    const points = layout.points;
-    const path = points.map((point, index) =>
-        (index === 0 ? 'M' : 'L') + point.x.toFixed(2) + ' ' + point.y.toFixed(2)
-    ).join(' ') + ' Z';
-    const padding = 28;
-    const viewX = layout.bounds.left - padding;
-    const viewY = layout.bounds.top - padding;
-    const viewWidth = layout.bounds.width + padding * 2;
-    const viewHeight = layout.bounds.height + padding * 2;
-    const lienz = layout.project([12.76, 46.83]);
-
-    titleEl.textContent = '';
-    bodyEl.innerHTML = `
-        <button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">
-            ← Zurück
-        </button>
-        <div class="dashboard-distance-story">
-            <section class="dashboard-distance-total" aria-label="Jahresgesamtstrecke">
-                <div class="dashboard-distance-total-title">Deine Gesamtstrecke</div>
-                <div class="dashboard-distance-total-value">
-                    <span id="dashboard-distance-total-value" data-target="${safeDistance.toFixed(1)}">0,0</span>
-                    <span class="dashboard-distance-total-unit">km</span>
-                </div>
-            </section>
-            <section class="dashboard-distance-loop" aria-label="Umrundung Osttirols">
-                
-                <svg class="dashboard-distance-map"
-                    viewBox="${viewX.toFixed(2)} ${viewY.toFixed(2)} ${viewWidth.toFixed(2)} ${viewHeight.toFixed(2)}"
-                    role="img" aria-label="Kontur des Bezirks Lienz mit Markierung von Lienz">
-                    <defs>
-                        <linearGradient id="dashboard-distance-map-fill" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#365e64" stop-opacity=".82"></stop>
-                            <stop offset="100%" stop-color="#102a32" stop-opacity=".88"></stop>
-                        </linearGradient>
-                    </defs>
-                    <path d="${path}" fill="url(#dashboard-distance-map-fill)"
-                        stroke="rgba(231,189,97,.28)" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"></path>
-                    <path d="${path}" fill="none" stroke="#e7bd61"
-                        stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
-                    <path id="dashboard-distance-trace" d="${path}" fill="none"
-                        stroke="#fff0c2" stroke-width="4.5" stroke-linejoin="round"
-                        stroke-linecap="round"></path>
-                    <circle id="dashboard-distance-trace-marker" cx="${points[0].x.toFixed(2)}"
-                        cy="${points[0].y.toFixed(2)}" r="6.5" opacity="0"
-                        fill="#fff8df" stroke="#e7bd61" stroke-width="2.5"></circle>
-                    <path d="${path}" fill="none" stroke="rgba(255,248,225,.78)"
-                        stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"></path>
-                    <circle cx="${lienz.x.toFixed(2)}" cy="${lienz.y.toFixed(2)}" r="7"
-                        fill="#fff4cf" stroke="#e7bd61" stroke-width="2"></circle>
-                    <text x="${(lienz.x - 14).toFixed(2)}" y="${(lienz.y + 5).toFixed(2)}"
-                        text-anchor="end">LIENZ</text>
-                </svg>
-                <div class="dashboard-distance-loop-value"><span id="dashboard-distance-laps" data-target="${laps.toFixed(2)}">0,00</span>×</div>
-                <div class="dashboard-distance-loop-caption">Osttirol umrundet</div>
-            </section>
-            <section class="dashboard-distance-comparison">
-                
-                <p>Das ist wie <span id="dashboard-distance-comparison-value" data-target="${(safeDistance / 860).toFixed(2)}">0,00</span>× Lienz → Düsseldorf!</p>
-            </section>
-            <section class="dashboard-extra-panel dashboard-distance-daily">
-                <div class="dashboard-extra-panel-title">Tagesleistung</div>
-                <div class="dashboard-distance-daily-value"><strong>${distancePerDay.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} km</strong> täglich</div>
-                <p>${Math.round(safeDistance).toLocaleString('de-AT')} Kilometer – für einen Wanderer eine Jahresleistung, für einen Navi-Routenplaner ein Grund, nervös zu werden.</p>
-                <p>Du hast mehr Strecke gemacht als so mancher Kleinwagen zwischen zwei Werkstattbesuchen.</p>
-            </section>
-            <p class="dashboard-distance-personal">
-                Jeder Kilometer war ein Teil deines Weges – durch Täler, über Höhen und immer ein Stück weiter.
-            </p>
-        </div>
-    `;
-
-    bodyEl.querySelector('#ds-back')?.addEventListener('click', () => {
-        backDashboardStatSubview('strecke', allTours);
-    });
-
-    startDashboardDistanceStoryAnimations();
+ const titleEl=document.getElementById('ds-title'),bodyEl=document.getElementById('ds-body');if(!titleEl||!bodyEl)return;
+ pushDashboardStatSubviewHistory('distance-story',{distance,tours:allTours,backTitle});
+ const safeDistance=Math.max(0,Number(distance)||0),distancePerDay=safeDistance/365,laps=safeDistance/OSTTIROL_BORDER_KM;
+ const layout=getOsttirolMapLayout(720,640),points=layout.points,path=points.map((point,index)=>(index===0?'M':'L')+point.x.toFixed(2)+' '+point.y.toFixed(2)).join(' ')+' Z';
+ const padding=28,viewX=layout.bounds.left-padding,viewY=layout.bounds.top-padding,viewWidth=layout.bounds.width+padding*2,viewHeight=layout.bounds.height+padding*2,lienz=layout.project([12.76,46.83]);
+ const dailyBox=`<section class="dashboard-extra-panel dashboard-distance-daily" style="text-align:center"><div class="dashboard-extra-panel-title">Tagesleistung</div><div><strong>${distancePerDay.toLocaleString('de-AT',{minimumFractionDigits:2,maximumFractionDigits:2})} km</strong> täglich</div></section>`;
+ const naviBox=safeDistance>=250?`<section class="dashboard-extra-panel" style="text-align:center"><p>${Math.round(safeDistance).toLocaleString('de-AT')} Kilometer – für einen Wanderer eine Jahresleistung, für einen Navi-Routenplaner ein Grund, nervös zu werden.</p></section>`:'';
+ const carBox=safeDistance>=500?'<section class="dashboard-extra-panel" style="text-align:center"><p>Du hast mehr Strecke gemacht als so mancher Kleinwagen zwischen zwei Werkstattbesuchen.</p></section>':'';
+ titleEl.textContent='';
+ bodyEl.innerHTML=`
+ <button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button><div class="dashboard-distance-story">
+ <section class="dashboard-distance-total" aria-label="Jahresgesamtstrecke"><div class="dashboard-distance-total-title">Deine Gesamtstrecke</div><div class="dashboard-distance-total-value"><span id="dashboard-distance-total-value" data-target="${safeDistance.toFixed(1)}">0,0</span><span class="dashboard-distance-total-unit">km</span></div></section>
+ <section class="dashboard-distance-loop" aria-label="Umrundung Osttirols"><svg class="dashboard-distance-map" viewBox="${viewX.toFixed(2)} ${viewY.toFixed(2)} ${viewWidth.toFixed(2)} ${viewHeight.toFixed(2)}" role="img" aria-label="Kontur des Bezirks Lienz mit Markierung von Lienz"><defs><linearGradient id="dashboard-distance-map-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#365e64" stop-opacity=".82"></stop><stop offset="100%" stop-color="#102a32" stop-opacity=".88"></stop></linearGradient></defs><path d="${path}" fill="url(#dashboard-distance-map-fill)" stroke="rgba(231,189,97,.28)" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"></path><path d="${path}" fill="none" stroke="#e7bd61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path><path id="dashboard-distance-trace" d="${path}" fill="none" stroke="#fff0c2" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"></path><circle id="dashboard-distance-trace-marker" cx="${points[0].x.toFixed(2)}" cy="${points[0].y.toFixed(2)}" r="6.5" opacity="0" fill="#fff8df" stroke="#e7bd61" stroke-width="2.5"></circle><path d="${path}" fill="none" stroke="rgba(255,248,225,.78)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"></path><circle cx="${lienz.x.toFixed(2)}" cy="${lienz.y.toFixed(2)}" r="7" fill="#fff4cf" stroke="#e7bd61" stroke-width="2"></circle><text x="${(lienz.x-14).toFixed(2)}" y="${(lienz.y+5).toFixed(2)}" text-anchor="end">LIENZ</text></svg><div class="dashboard-distance-loop-value"><span id="dashboard-distance-laps" data-target="${laps.toFixed(2)}">0,00</span>×</div><div class="dashboard-distance-loop-caption">Osttirol umrundet</div></section>
+ <section class="dashboard-distance-comparison"><p>Das ist wie <span id="dashboard-distance-comparison-value" data-target="${(safeDistance/860).toFixed(2)}">0,00</span>× Lienz → Düsseldorf!</p></section>${dailyBox}${naviBox}${carBox}
+ <p class="dashboard-distance-personal">Jeder Kilometer war ein Teil deines Weges – durch Täler, über Höhen und immer ein Stück weiter.</p></div>`;
+ bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('strecke',allTours));startDashboardDistanceStoryAnimations();
 }
 
-
-function showDashAscentStory(ascent, allTours, backTitle) {
-    const titleEl = document.getElementById('ds-title');
-    const bodyEl = document.getElementById('ds-body');
-    if (!titleEl || !bodyEl) return;
-
-    pushDashboardStatSubviewHistory('ascent-story', { ascent, tours: allTours, backTitle });
-
-    const safeAscent = Math.max(0, Number(ascent) || 0);
-    const grossglocknerFactor = safeAscent / 3798;
-    const everestFactor = safeAscent / 8848;
-    const burjKhalifaFactor = safeAscent / 828;
-    const elevatorFloors = safeAscent / 3;
-
-    titleEl.textContent = '';
-    bodyEl.innerHTML = `
-        <button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button>
-        <div class="dashboard-ascent-story">
-            <section class="dashboard-ascent-total" aria-label="Jahresgesamtaufstieg">
-                <div class="dashboard-ascent-total-title">Dein Gesamtaufstieg</div>
-                <div class="dashboard-ascent-total-value">
-                    <span id="dashboard-ascent-total-value" data-target="${Math.round(safeAscent)}">0</span>
-                    <span class="dashboard-ascent-unit">hm</span>
-                </div>
-            </section>
-            <section class="dashboard-ascent-comparison dashboard-ascent-grossglockner">
-                <p>Das ist <strong><span id="dashboard-ascent-grossglockner-value" data-target="${grossglocknerFactor.toFixed(2)}">0,00</span>x</strong> soviel, wie der Großglockner hoch ist!</p>
-            </section>
-            <section class="dashboard-ascent-comparison dashboard-ascent-everest">
-                <p>oder <strong><span id="dashboard-ascent-everest-value" data-target="${everestFactor.toFixed(2)}">0,00</span>x</strong> der Mount Everest!</p>
-            </section>
-            <section class="dashboard-extra-panel dashboard-ascent-burj">
-                <div class="dashboard-extra-panel-title">Burj Khalifa</div>
-                <div><strong>${burjKhalifaFactor.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}-mal</strong> die Höhe des höchsten Gebäudes der Welt.</div>
-                <p>${Math.round(safeAscent).toLocaleString('de-AT')} Höhenmeter – der Burj Khalifa wäre längst dein persönlicher Hausberg.</p>
-                ${grossglocknerFactor > 10 ? '<p>Du hast den Großglockner mehr als zehnmal erklommen. Er kennt dich inzwischen vermutlich.</p>' : ''}
-                <div class="dashboard-ascent-comparison-row"><span>Aufzug bei 3 m pro Stockwerk</span><strong>${Math.round(elevatorFloors).toLocaleString('de-AT')} Stockwerke</strong></div>
-            </section>
-            <p class="dashboard-ascent-personal">Meter für Meter dem Himmel entgegen – und mit jedem Aufstieg ein Stück näher an neuen Perspektiven und unvergesslichen Ausblicken.</p>
-        </div>
-    `;
-
-    bodyEl.querySelector('#ds-back')?.addEventListener('click', () => {
-        backDashboardStatSubview('aufstieg', allTours);
-    });
-    startDashboardAscentStoryAnimations();
+function showDashAscentStory(ascent,allTours,backTitle){
+ const titleEl=document.getElementById('ds-title'),bodyEl=document.getElementById('ds-body');if(!titleEl||!bodyEl)return;
+ pushDashboardStatSubviewHistory('ascent-story',{ascent,tours:allTours,backTitle});
+ const safeAscent=Math.max(0,Number(ascent)||0),grossglocknerFactor=safeAscent/3798,everestFactor=safeAscent/8848,burjKhalifaFactor=safeAscent/828,elevatorFloors=safeAscent/3;
+ const elevatorSeconds=safeAscent/1.6,elevatorHours=Math.floor(elevatorSeconds/3600),elevatorMinutes=Math.round((elevatorSeconds%3600)/60);
+ const elevatorTime=elevatorHours>0?`${elevatorHours.toLocaleString('de-AT')} Std. ${String(elevatorMinutes).padStart(2,'0')} Min.`:`${elevatorMinutes} Min.`;
+ titleEl.textContent='';
+ bodyEl.innerHTML=`<button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button><div class="dashboard-ascent-story">
+ <section class="dashboard-ascent-total" aria-label="Jahresgesamtaufstieg"><div class="dashboard-ascent-total-title">Dein Gesamtaufstieg</div><div class="dashboard-ascent-total-value"><span id="dashboard-ascent-total-value" data-target="${Math.round(safeAscent)}">0</span><span class="dashboard-ascent-unit">hm</span></div></section>
+ <section class="dashboard-ascent-comparison dashboard-ascent-grossglockner"><p>Das ist <strong><span id="dashboard-ascent-grossglockner-value" data-target="${grossglocknerFactor.toFixed(2)}">0,00</span>x</strong> soviel, wie der Großglockner hoch ist!</p>${grossglocknerFactor>=10?'<p>Er kennt dich inzwischen vermutlich sehr gut.</p>':''}</section>
+ <section class="dashboard-ascent-comparison dashboard-ascent-everest"><p>oder <strong><span id="dashboard-ascent-everest-value" data-target="${everestFactor.toFixed(2)}">0,00</span>x</strong> der Mount Everest!</p>${everestFactor>=3?'<p>Der Mount Everest wäre längst dein persönlicher Hausberg.</p>':''}</section>
+ <section class="dashboard-extra-panel dashboard-ascent-burj" style="text-align:center"><div class="dashboard-extra-panel-title">Burj Khalifa</div><div><strong>${burjKhalifaFactor.toLocaleString('de-AT',{minimumFractionDigits:2,maximumFractionDigits:2})}-mal</strong> die Höhe des höchsten Gebäudes der Welt.</div><div class="dashboard-ascent-comparison-row"><span>Aufzug · ${elevatorTime} bei 1,6 m/s</span><strong>${Math.round(elevatorFloors).toLocaleString('de-AT')} Stockwerke</strong></div></section>
+ <p class="dashboard-ascent-personal">Meter für Meter dem Himmel entgegen – und mit jedem Aufstieg ein Stück näher an neuen Perspektiven und unvergesslichen Ausblicken.</p></div>`;
+ bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('aufstieg',allTours));startDashboardAscentStoryAnimations();
 }
 
 function startDashboardAscentStoryAnimations() {
@@ -28002,51 +27894,18 @@ function startDashboardAscentStoryAnimations() {
     requestAnimationFrame(tick);
 }
 
-function showDashTimeStory(totalMinutes, allTours, backTitle) {
-    const titleEl = document.getElementById('ds-title');
-    const bodyEl = document.getElementById('ds-body');
-    if (!titleEl || !bodyEl) return;
-
-    pushDashboardStatSubviewHistory('time-story', {
-        totalMinutes,
-        tours: allTours,
-        backTitle
-    });
-
-    const safeMinutes = Math.max(0, Math.round(Number(totalMinutes) || 0));
-    const totalDays = safeMinutes / (24 * 60);
-    const minutesPerDay = safeMinutes / 365;
-    titleEl.textContent = '';
-    bodyEl.innerHTML = `
-        <button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button>
-        <div class="dashboard-time-story">
-            <section class="dashboard-time-total" aria-label="Jahresgesamtgehzeit">
-                <div class="dashboard-time-total-title">Deine gesamte Gehzeit</div>
-                <div class="dashboard-time-total-value">
-                    <span id="dashboard-time-total-value" data-target-minutes="${safeMinutes}">00:00</span>
-                    <span class="dashboard-time-total-unit">h</span>
-                </div>
-            </section>
-            <section class="dashboard-time-days" aria-label="Umrechnung der Gehzeit in Tage am Berg">
-                <div class="dashboard-time-days-value">
-                    <span class="dashboard-time-days-prefix">Das entspricht</span>
-                    <span id="dashboard-time-days-value" data-target="${totalDays.toFixed(3)}">0,00</span>
-                    <span class="dashboard-time-days-unit">Tagen am Berg</span>
-                </div>
-            </section>
-            <section class="dashboard-extra-panel dashboard-time-daily">
-                <div class="dashboard-extra-panel-title">Tagesdurchschnitt</div>
-                <div><strong>${minutesPerDay.toLocaleString('de-AT', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} Minuten</strong> täglich</div>
-                <p>${Math.round(totalDays)} Tage am Stück unterwegs. Selbst der Akku deiner Stirnlampe braucht irgendwann Urlaub.</p>
-            </section>
-            <p class="dashboard-time-personal">Stunden fernab vom Alltag, mitten in der Natur. Zeit zum Durchatmen, Weitergehen und Genießen.</p>
-        </div>
-    `;
-
-    bodyEl.querySelector('#ds-back')?.addEventListener('click', () => {
-        backDashboardStatSubview('gehzeit', allTours);
-    });
-    startDashboardTimeStoryAnimations();
+function showDashTimeStory(totalMinutes,allTours,backTitle){
+ const titleEl=document.getElementById('ds-title'),bodyEl=document.getElementById('ds-body');if(!titleEl||!bodyEl)return;
+ pushDashboardStatSubviewHistory('time-story',{totalMinutes,tours:allTours,backTitle});
+ const safeMinutes=Math.max(0,Math.round(Number(totalMinutes)||0)),totalDays=safeMinutes/(24*60),minutesPerDay=safeMinutes/365;
+ const lampBox=safeMinutes>=5*24*60?'<section class="dashboard-extra-panel" style="text-align:center"><p>Acht Tage am Stück unterwegs. Selbst der Akku deiner Stirnlampe braucht irgendwann Urlaub.</p></section>':'';
+ titleEl.textContent='';
+ bodyEl.innerHTML=`<button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button><div class="dashboard-time-story">
+ <section class="dashboard-time-total" aria-label="Jahresgesamtgehzeit"><div class="dashboard-time-total-title">Deine gesamte Gehzeit</div><div class="dashboard-time-total-value"><span id="dashboard-time-total-value" data-target-minutes="${safeMinutes}">00:00</span><span class="dashboard-time-total-unit">h</span></div></section>
+ <section class="dashboard-time-days" aria-label="Umrechnung der Gehzeit in Tage am Berg"><div class="dashboard-time-days-value"><span class="dashboard-time-days-prefix">Das entspricht</span><span id="dashboard-time-days-value" data-target="${totalDays.toFixed(3)}">0,00</span><span class="dashboard-time-days-unit">Tagen am Berg</span></div></section>
+ <section class="dashboard-extra-panel dashboard-time-daily" style="text-align:center"><div class="dashboard-extra-panel-title">Tagesdurchschnitt</div><div><strong>${minutesPerDay.toLocaleString('de-AT',{minimumFractionDigits:1,maximumFractionDigits:1})} Minuten</strong> täglich</div></section>${lampBox}
+ <p class="dashboard-time-personal">Stunden fernab vom Alltag, mitten in der Natur. Zeit zum Durchatmen, Weitergehen und Genießen.</p></div>`;
+ bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('gehzeit',allTours));startDashboardTimeStoryAnimations();
 }
 
 function startDashboardTimeStoryAnimations() {
@@ -28123,167 +27982,67 @@ function dashboardStoryBackButton() {
     return '<button class="save-btn dashboard-story-back" id="ds-back" type="button">← Zurück</button>';
 }
 
-function showDashStepsStory(totalSteps, allTours, backTitle) {
-    const titleEl = document.getElementById('ds-title');
-    const bodyEl = document.getElementById('ds-body');
-    if (!titleEl || !bodyEl) return;
-    pushDashboardStatSubviewHistory('steps-story', { totalSteps, tours: allTours, backTitle });
-
-    const safeSteps = Math.max(0, Number(totalSteps) || 0);
-    const movementDays = safeSteps / 8000;
-    const averageStepsPerDay = safeSteps / 365;
-    const movementDaysLabel = movementDays.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-
-    titleEl.textContent = '';
-    bodyEl.innerHTML = dashboardStoryBackButton() +
-        '<div class="dashboard-extra-story dashboard-steps-story">' +
-            '<section class="dashboard-extra-total">' +
-                '<div class="dashboard-extra-total-title">Deine Schritte</div>' +
-                '<div class="dashboard-extra-total-value"><span id="dashboard-steps-total-value">0</span><span class="dashboard-extra-unit">Schritte</span></div>' +
-            '</section>' +
-            '<section class="dashboard-extra-panel dashboard-steps-comparison">' +
-                '<div class="dashboard-extra-panel-title">Bei Ø 8.000 Schritten / Tag entspricht das</div>' +
-                '<div class="dashboard-steps-days-value"><span id="dashboard-steps-days-value">0,00</span><span class="dashboard-extra-unit">Tage mit guter Bewegung</span></div>' +
-            '</section>' +
-            '<section class="dashboard-extra-panel dashboard-steps-year-average">' +
-                '<div class="dashboard-extra-panel-title">Jahresdurchschnitt</div>' +
-                '<div><strong>' + Math.round(averageStepsPerDay).toLocaleString('de-AT') + ' Schritte</strong> pro Kalendertag</div>' +
-                '<p>' + (safeSteps / 1000000).toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' Millionen Schritte – deine Schuhe haben inzwischen mehr erlebt als manche Reiseführer.</p>' +
-            '</section>' +
-            '<p class="dashboard-extra-personal">Aus unzähligen einzelnen Schritten ist eine beeindruckende Reise geworden. Jeder davon hat dich ein Stück weiter hinaus in die Berge getragen.</p>' +
-        '</div>';
-
-    bodyEl.querySelector('#ds-back')?.addEventListener('click', () => backDashboardStatSubview('steps', allTours));
-    animateDashboardStoryNumber('dashboard-steps-total-value', safeSteps, value => Math.round(value).toLocaleString('de-AT'));
-    animateDashboardStoryNumber('dashboard-steps-days-value', movementDays, value => value.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
+function showDashStepsStory(totalSteps,allTours,backTitle){
+ const titleEl=document.getElementById('ds-title'),bodyEl=document.getElementById('ds-body');if(!titleEl||!bodyEl)return;
+ pushDashboardStatSubviewHistory('steps-story',{totalSteps,tours:allTours,backTitle});
+ const safeSteps=Math.max(0,Number(totalSteps)||0),movementDays=safeSteps/8000,averageStepsPerDay=safeSteps/365;
+ const shoeText=safeSteps>=1000000?'<p style="text-align:center;margin:10px 0 0">Deine Schuhe haben inzwischen mehr erlebt als manche Reiseführer.</p>':'';
+ titleEl.textContent='';
+ bodyEl.innerHTML=dashboardStoryBackButton()+'<div class="dashboard-extra-story dashboard-steps-story">'+
+ '<section class="dashboard-extra-total"><div class="dashboard-extra-total-title">Deine Schritte</div><div class="dashboard-extra-total-value"><span id="dashboard-steps-total-value">0</span><span class="dashboard-extra-unit">Schritte</span></div>'+shoeText+'</section>'+
+ '<section class="dashboard-extra-panel dashboard-steps-comparison"><div class="dashboard-extra-panel-title">Bei Ø 8.000 Schritten / Tag entspricht das</div><div class="dashboard-steps-days-value"><span id="dashboard-steps-days-value">0,00</span><span class="dashboard-extra-unit">Tage mit guter Bewegung</span></div></section>'+
+ '<section class="dashboard-extra-panel dashboard-steps-year-average" style="text-align:center"><div class="dashboard-extra-panel-title">Jahresdurchschnitt</div><div><strong>'+Math.round(averageStepsPerDay).toLocaleString('de-AT')+' Schritte</strong> pro Kalendertag</div></section>'+
+ '<p class="dashboard-extra-personal">Aus unzähligen einzelnen Schritten ist eine beeindruckende Reise geworden. Jeder davon hat dich ein Stück weiter hinaus in die Berge getragen.</p></div>';
+ bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('steps',allTours));
+ animateDashboardStoryNumber('dashboard-steps-total-value',safeSteps,value=>Math.round(value).toLocaleString('de-AT'));
+ animateDashboardStoryNumber('dashboard-steps-days-value',movementDays,value=>value.toLocaleString('de-AT',{minimumFractionDigits:2,maximumFractionDigits:2}));
 }
 
-function showDashPeaksStory(totalPeaks, allTours, backTitle) {
-    const titleEl = document.getElementById('ds-title');
-    const bodyEl = document.getElementById('ds-body');
-    if (!titleEl || !bodyEl) return;
-    pushDashboardStatSubviewHistory('peaks-story', { totalPeaks, tours: allTours, backTitle });
-
-    const safePeaks = Math.max(0, Math.round(Number(totalPeaks) || 0));
-    const activeWeeks = Math.min(52, safePeaks);
-    const peakEntries = Array.isArray(allTours) ? allTours : [];
-    const peakDistanceKm = peakEntries.reduce((sum, entry) => {
-        const value = parseFloat(String(entry?.strecke || '').replace(',', '.')) || 0;
-        return sum + (value > 0 && entry?.date ? value : 0);
-    }, 0);
-    const peakAscentHm = peakEntries.reduce((sum, entry) => {
-        const value = parseFloat(String(entry?.aufstieg || '').replace(',', '.')) || 0;
-        return sum + (value > 0 && entry?.date ? value : 0);
-    }, 0);
-    const peakSteps = peakEntries.reduce((sum, entry) => sum + (Number(calculateEntrySteps(entry)) || 0), 0);
-    const peaksPerMonth = safePeaks / 12;
-    const daysPerPeak = safePeaks > 0 ? 365 / safePeaks : 0;
-    const peaksPer100Km = peakDistanceKm > 0 ? safePeaks / peakDistanceKm * 100 : null;
-    const stepsPerPeak = safePeaks > 0 ? peakSteps / safePeaks : null;
-    const ascentPerPeak = safePeaks > 0 ? peakAscentHm / safePeaks : null;
-    const peakTourEntries = [...(allTours || [])]
-        .sort((a, b) => new Date(a.date) - new Date(b.date))
-        .flatMap(entry => {
-            const count = Math.max(0, parseInt(entry?.gipfel, 10) || 0);
-            const details = Array.isArray(entry?.gipfelDetails) ? entry.gipfelDetails : [];
-            return Array.from({ length: count }, (_, peakIndex) => ({
-                entry,
-                detail: details[peakIndex] || null
-            }));
-        });
-    const weekCells = Array.from({ length: 52 }, (_, index) => {
-        const weekNumber = index + 1;
-        const isActive = index < activeWeeks;
-        const peakRecord = peakTourEntries[index] || null;
-        const peakName = String(peakRecord?.detail?.name || ('Gipfel ' + weekNumber));
-        const tourName = String(peakRecord?.entry?.tourname || 'Tour');
-        const delay = isActive ? (index * 42) : 0;
-        const clickAttrs = peakRecord
-            ? ' data-peak-entry-index="' + index + '" title="' + escapeHtmlAttribute(peakName + ' · ' + tourName) + '"'
-            : ' disabled';
-        return '<button type="button" class="dashboard-peaks-week' + (isActive ? ' is-active' : '') + (peakRecord ? ' is-clickable' : '') +
-            '" data-week="' + weekNumber + '"' + clickAttrs +
-            (isActive ? ' style="animation-delay:' + delay + 'ms"' : '') +
-            ' aria-label="Gipfel ' + weekNumber + ': ' + escapeHtmlAttribute(peakName) + ', Tour ' + escapeHtmlAttribute(tourName) + '">' +
-            '<span class="dashboard-peaks-week-number">' + weekNumber + '</span></button>';
-    }).join('');
-    const comparison = safePeaks <= 52
-        ? safePeaks.toLocaleString('de-AT') + ' von 52 Wochen'
-        : formatDashboardStoryValue(safePeaks / 52, 2) + ' Jahresumfänge';
-
-    titleEl.textContent = '';
-    bodyEl.innerHTML = dashboardStoryBackButton() +
-        '<div class="dashboard-extra-story dashboard-peaks-story">' +
-            '<section class="dashboard-extra-total">' +
-                '<div class="dashboard-extra-total-title">Deine Gipfel</div>' +
-                '<div class="dashboard-extra-total-value"><span id="dashboard-peaks-total-value">0</span><span class="dashboard-extra-unit">Gipfel</span></div>' +
-            '</section>' +
-            '<section class="dashboard-extra-panel dashboard-peaks-comparison">' +
-                '<div class="dashboard-peaks-comparison-value">' + comparison + '</div>' +
-                '<div class="dashboard-peaks-week-grid" aria-label="Jahreskalender mit 52 nummerierten Wochen">' + weekCells + '</div>' +
-            '</section>' +
-            '<section class="dashboard-extra-panel dashboard-peaks-averages">' +
-                '<div class="dashboard-extra-panel-title">Dein Gipfelrhythmus</div>' +
-                '<p><strong>' + peaksPerMonth.toLocaleString("de-AT", { minimumFractionDigits: 0, maximumFractionDigits: 2 }) + ' Gipfel pro Monat</strong> – ein schöner Rhythmus.</p>' +
-                (safePeaks > 0 ? '<p>Im Schnitt ungefähr alle ' + Math.round(daysPerPeak).toLocaleString('de-AT') + ' Tage ein Gipfel.</p>' : '') +
-                (peaksPer100Km !== null ? '<div class="dashboard-ascent-comparison-row"><span>Gipfel pro 100 km</span><strong>' + peaksPer100Km.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + '</strong></div>' : '') +
-                (stepsPerPeak !== null ? '<div class="dashboard-ascent-comparison-row"><span>Schritte pro Gipfel</span><strong>' + Math.round(stepsPerPeak).toLocaleString('de-AT') + '</strong></div>' : '') +
-                (ascentPerPeak !== null ? '<div class="dashboard-ascent-comparison-row"><span>Höhenmeter pro Gipfel</span><strong>' + Math.round(ascentPerPeak).toLocaleString('de-AT') + ' hm</strong></div>' : '') +
-                '<p>' + safePeaks.toLocaleString('de-AT') + ' Gipfel – die Berge haben dich inzwischen auf ihrer Gästeliste.</p>' +
-                '<p>' + peaksPerMonth.toLocaleString('de-AT', { minimumFractionDigits: 0, maximumFractionDigits: 2 }) + ' Gipfel pro Monat. Andere sammeln Briefmarken.</p>' +
-                '<p>' + safePeaks.toLocaleString('de-AT') + '-mal oben angekommen. Und trotzdem ist die Aussicht noch nicht langweilig geworden.</p>' +
-                '<p>Du hast ' + safePeaks.toLocaleString('de-AT') + ' Gipfel besucht. Die haben sich vermutlich schon gefragt, wann du wiederkommst.</p>' +
-            '</section>' +
-            '<p class="dashboard-extra-personal">Jeder Gipfel war ein eigenes Ziel. Manche Wege waren vertraut, andere führten dich an Orte, die du zuvor nur aus der Ferne gesehen hast. Zusammen ergeben sie deine ganz persönliche Gipfelgeschichte.</p>' +
-        '</div>';
-
-    bodyEl.querySelector('#ds-back')?.addEventListener('click', () => backDashboardStatSubview('gipfel', allTours));
-    bodyEl.querySelectorAll('[data-peak-entry-index]').forEach(cell => {
-        const peakRecord = peakTourEntries[Number(cell.dataset.peakEntryIndex)];
-        if (!peakRecord?.entry) return;
-        cell.addEventListener('click', () => {
-            closeDashStatModal();
-            openTourDetail(peakRecord.entry, { returnModalId: 'dash-stat-modal' });
-        });
-    });
-    animateDashboardStoryNumber('dashboard-peaks-total-value', safePeaks, value => Math.round(value).toLocaleString('de-AT'));
+function showDashPeaksStory(totalPeaks,allTours,backTitle){
+ const titleEl=document.getElementById('ds-title'),bodyEl=document.getElementById('ds-body');if(!titleEl||!bodyEl)return;
+ pushDashboardStatSubviewHistory('peaks-story',{totalPeaks,tours:allTours,backTitle});
+ const safePeaks=Math.max(0,Math.round(Number(totalPeaks)||0)),activeWeeks=Math.min(52,safePeaks),peakEntries=Array.isArray(allTours)?allTours:[];
+ const peakTourEntries=[...peakEntries].sort((a,b)=>new Date(a.date)-new Date(b.date)).flatMap(entry=>{const count=Math.max(0,parseInt(entry?.gipfel,10)||0),details=Array.isArray(entry?.gipfelDetails)?entry.gipfelDetails:[];return Array.from({length:count},(_,peakIndex)=>({entry,detail:details[peakIndex]||null}));});
+ const weekCells=Array.from({length:52},(_,index)=>{const weekNumber=index+1,isActive=index<activeWeeks,record=peakTourEntries[index]||null,peakName=String(record?.detail?.name||('Gipfel '+weekNumber)),tourName=String(record?.entry?.tourname||'Tour'),clickAttrs=record?' data-peak-entry-index="'+index+'" title="'+escapeHtmlAttribute(peakName+' · '+tourName)+'"':' disabled';return '<button type="button" class="dashboard-peaks-week'+(isActive?' is-active':'')+(record?' is-clickable':'')+'" data-week="'+weekNumber+'"'+clickAttrs+(isActive?' style="animation-delay:'+(index*42)+'ms"':'')+' aria-label="Gipfel '+weekNumber+': '+escapeHtmlAttribute(peakName)+', Tour '+escapeHtmlAttribute(tourName)+'"><span class="dashboard-peaks-week-number">'+weekNumber+'</span></button>';}).join('');
+ const comparison=safePeaks<=52?safePeaks.toLocaleString('de-AT')+' von 52 Wochen':formatDashboardStoryValue(safePeaks/52,2)+' Jahresumfänge';
+ const guestBox=safePeaks>=25?'<p style="text-align:center;margin:10px 0 0">'+safePeaks.toLocaleString('de-AT')+' Gipfel – die Berge haben dich inzwischen auf ihrer Gästeliste.</p>':'';
+ const returnBox=safePeaks>=30?'<section class="dashboard-extra-panel" style="text-align:center"><p>Du hast '+safePeaks.toLocaleString('de-AT')+' Gipfel besucht. Die haben sich vermutlich schon gefragt, wann du wiederkommst.</p></section>':'';
+ titleEl.textContent='';
+ bodyEl.innerHTML=dashboardStoryBackButton()+'<div class="dashboard-extra-story dashboard-peaks-story">'+
+ '<section class="dashboard-extra-total"><div class="dashboard-extra-total-title">Deine Gipfel</div><div class="dashboard-extra-total-value"><span id="dashboard-peaks-total-value">0</span><span class="dashboard-extra-unit">Gipfel</span></div>'+guestBox+'</section>'+
+ '<section class="dashboard-extra-panel dashboard-peaks-comparison"><div class="dashboard-peaks-comparison-value">'+comparison+'</div><div class="dashboard-peaks-week-grid" aria-label="Jahreskalender mit 52 nummerierten Wochen">'+weekCells+'</div></section>'+returnBox+
+ '<p class="dashboard-extra-personal">Jeder Gipfel war ein eigenes Ziel. Manche Wege waren vertraut, andere führten dich an Orte, die du zuvor nur aus der Ferne gesehen hast. Zusammen ergeben sie deine ganz persönliche Gipfelgeschichte.</p></div>';
+ bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('gipfel',allTours));
+ bodyEl.querySelectorAll('[data-peak-entry-index]').forEach(cell=>{const record=peakTourEntries[Number(cell.dataset.peakEntryIndex)];if(!record?.entry)return;cell.addEventListener('click',()=>{closeDashStatModal();openTourDetail(record.entry,{returnModalId:'dash-stat-modal'});});});
+ animateDashboardStoryNumber('dashboard-peaks-total-value',safePeaks,value=>Math.round(value).toLocaleString('de-AT'));
 }
 
-function showDashBigToursStory(totalBigTours, allTours, backTitle) {
-    const titleEl = document.getElementById('ds-title');
-    const bodyEl = document.getElementById('ds-body');
-    if (!titleEl || !bodyEl) return;
-    pushDashboardStatSubviewHistory('big-tours-story', { totalBigTours, tours: allTours, backTitle });
-
-    const safeCount = Math.max(0, Math.round(Number(totalBigTours) || 0));
-    const imageUrl = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Galleria_52_-_Strada_delle_52_Gallerie%2C_Valli_del_Pasubio%2C_Vicenza%2C_Italy_-_June_13%2C_2021.jpg/1280px-Galleria_52_-_Strada_delle_52_Gallerie%2C_Valli_del_Pasubio%2C_Vicenza%2C_Italy_-_June_13%2C_2021.jpg';
-    titleEl.textContent = '';
-    bodyEl.innerHTML = dashboardStoryBackButton() +
-        '<div class="dashboard-extra-story dashboard-big-tours-story">' +
-            '<section class="dashboard-extra-total">' +
-                '<div class="dashboard-extra-total-title">Deine Big Tours</div>' +
-                '<div class="dashboard-extra-total-value"><span id="dashboard-big-tours-total-value">0</span><span class="dashboard-extra-unit">Touren</span></div>' +
-            '</section>' +
-            '<section class="dashboard-extra-panel dashboard-big-tours-reference">' +
-                '<img class="dashboard-big-tours-image" src="' + imageUrl + '" alt="Historischer Tunnelweg der Strada delle 52 Gallerie am Pasubio" loading="lazy">' +
-                '<div class="dashboard-big-tours-route-name">Strada delle 52 Gallerie · Pasubio</div>' +
-                '<div class="dashboard-big-tours-metrics"><span><strong>14,9 km</strong><small>Strecke</small></span><span><strong>+1.065 hm</strong><small>Aufstieg</small></span></div>' +
-            '</section>' +
-            '<section class="dashboard-extra-panel dashboard-big-tours-reference dashboard-big-tours-austria">' +
-                '<img class="dashboard-big-tours-image" src="https://images.unsplash.com/photo-1617298352465-85a0cb27a81d?auto=format&fit=crop&fm=jpg&q=85&w=1280" alt="Gipfelkreuz auf der Sommeralm in Österreich" loading="lazy">' +
-                '<a class="dashboard-big-tours-route-name" href="https://www.osttirol.com/region-orte/alle-orte/lienz/wandern/detail/boeses-weibl" target="_blank" rel="noopener noreferrer">Böses Weibl · Osttirol</a>' +
-                '<div class="dashboard-big-tours-metrics"><span><strong>14,1 km</strong><small>Strecke</small></span><span><strong>+1.193 hm</strong><small>Aufstieg</small></span></div>' +
-            '</section>' +
-            '<section class="dashboard-extra-panel dashboard-big-tours-quotes">' +
-                '<p>Diese Tour war kein Spaziergang – eher ein kleines Bergbauprojekt.</p>' +
-                '<p>Eine Tour, bei der selbst die Brotzeit eine Verschnaufpause gebraucht hätte.</p>' +
-                '<p>Andere machen einen Tagesausflug. Du hast gleich ein kleines Abenteuer daraus gemacht.</p>' +
-            '</section>' +
-            '<p class="dashboard-extra-personal">Das waren keine gewöhnlichen Bergtage. Lange Wege, kräftige Anstiege und besondere Herausforderungen haben diese Touren zu echten Erlebnissen gemacht.</p>' +
-        '</div>';
-
-    bodyEl.querySelector('#ds-back')?.addEventListener('click', () => backDashboardStatSubview('bigTours', allTours));
-    animateDashboardStoryNumber('dashboard-big-tours-total-value', safeCount, value => Math.round(value).toLocaleString('de-AT'));
+function showDashBigToursStory(totalBigTours,allTours,backTitle){
+ const titleEl=document.getElementById('ds-title'),bodyEl=document.getElementById('ds-body');if(!titleEl||!bodyEl)return;
+ pushDashboardStatSubviewHistory('big-tours-story',{totalBigTours,tours:allTours,backTitle});
+ const safeCount=Math.max(0,Math.round(Number(totalBigTours)||0)),source=Array.isArray(allTours)?allTours:[];
+ const savedBigTours=source.filter(entry=>isBigTourCountable(entry,source));
+ const parseMetric=value=>parseFloat(String(value||'').replace(',','.'))||0;
+ const parseMinutes=value=>{const match=String(value||'').trim().match(/^(\d+):(\d{1,2})$/);return match?Number(match[1])*60+Number(match[2]):0;};
+ const savedTourCards=savedBigTours.map(entry=>{
+  let stages=entry.tourGroup?source.filter(stage=>String(stage.tourGroup||'')===String(entry.tourGroup)):[entry];if(!stages.length)stages=[entry];
+  const distance=stages.reduce((sum,stage)=>sum+parseMetric(stage.strecke),0),ascent=stages.reduce((sum,stage)=>sum+parseMetric(stage.aufstieg),0),minutes=stages.reduce((sum,stage)=>sum+parseMinutes(stage.zeit),0);
+  const hours=Math.floor(minutes/60),mins=minutes%60;
+  const quotes=(ascent>=1200?'<section class="dashboard-extra-panel" style="text-align:center"><p>Diese Tour war kein Spaziergang – eher ein kleines Bergbauprojekt.</p></section>':'')+
+   (minutes>=300?'<section class="dashboard-extra-panel" style="text-align:center"><p>Eine Tour, bei der selbst die Brotzeit eine Verschnaufpause gebraucht hätte.</p></section>':'')+
+   (distance>=15?'<section class="dashboard-extra-panel" style="text-align:center"><p>Andere machen einen Tagesausflug. Du hast gleich ein kleines Abenteuer daraus gemacht.</p></section>':'');
+  return '<div class="dashboard-extra-panel dashboard-saved-big-tour"><div class="dashboard-extra-panel-title">'+escapeHtml(entry.tourname||'Big Tour')+'</div><div>'+escapeHtml(entry.date||'')+'</div><div class="dashboard-big-tours-metrics"><span><strong>'+distance.toLocaleString('de-AT',{minimumFractionDigits:1,maximumFractionDigits:1})+' km</strong><small>Strecke</small></span><span><strong>'+Math.round(ascent).toLocaleString('de-AT')+' hm</strong><small>Aufstieg</small></span><span><strong>'+hours+':'+String(mins).padStart(2,'0')+' h</strong><small>Gehzeit</small></span></div>'+quotes+'</div>';
+ }).join('');
+ const imageUrl='https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Galleria_52_-_Strada_delle_52_Gallerie%2C_Valli_del_Pasubio%2C_Vicenza%2C_Italy_-_June_13%2C_2021.jpg/1280px-Galleria_52_-_Strada_delle_52_Gallerie%2C_Valli_del_Pasubio%2C_Vicenza%2C_Italy_-_June_13%2C_2021.jpg';
+ titleEl.textContent='';
+ bodyEl.innerHTML=dashboardStoryBackButton()+'<div class="dashboard-extra-story dashboard-big-tours-story">'+
+ '<section class="dashboard-extra-total"><div class="dashboard-extra-total-title">Deine Big Tours</div><div class="dashboard-extra-total-value"><span id="dashboard-big-tours-total-value">0</span><span class="dashboard-extra-unit">Touren</span></div></section>'+
+ '<section class="dashboard-extra-panel dashboard-big-tours-reference"><img class="dashboard-big-tours-image" src="'+imageUrl+'" alt="Historischer Tunnelweg der Strada delle 52 Gallerie am Pasubio" loading="lazy"><div class="dashboard-big-tours-route-name">Strada delle 52 Gallerie · Pasubio</div><div class="dashboard-big-tours-metrics"><span><strong>14,9 km</strong><small>Strecke</small></span><span><strong>+1.065 hm</strong><small>Aufstieg</small></span></div></section>'+
+ '<section class="dashboard-extra-panel dashboard-big-tours-reference dashboard-big-tours-austria"><img class="dashboard-big-tours-image" src="https://images.unsplash.com/photo-1617298352465-85a0cb27a81d?auto=format&fit=crop&fm=jpg&q=85&w=1280" alt="Gipfelkreuz auf der Sommeralm in Österreich" loading="lazy"><a class="dashboard-big-tours-route-name" href="https://www.osttirol.com/region-orte/alle-orte/lienz/wandern/detail/boeses-weibl" target="_blank" rel="noopener noreferrer">Böses Weibl · Osttirol</a><div class="dashboard-big-tours-metrics"><span><strong>14,1 km</strong><small>Strecke</small></span><span><strong>+1.193 hm</strong><small>Aufstieg</small></span></div></section>'+
+ (savedTourCards?'<div class="dashboard-saved-big-tours">'+savedTourCards+'</div>':'')+
+ '<p class="dashboard-extra-personal">Das waren keine gewöhnlichen Bergtage. Lange Wege, kräftige Anstiege und besondere Herausforderungen haben diese Touren zu echten Erlebnissen gemacht.</p></div>';
+ bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('bigTours',allTours));
+ animateDashboardStoryNumber('dashboard-big-tours-total-value',safeCount,value=>Math.round(value).toLocaleString('de-AT'));
 }
 
 function showDashSpeedStory(averageSpeed, allTours, backTitle) {
@@ -28326,10 +28085,7 @@ function showDashSpeedStory(averageSpeed, allTours, backTitle) {
                 '</div>' +
                 '<div class="dashboard-speed-gaits">' + gaitMarks + '</div>' +
             '</section>' +
-            '<section class="dashboard-extra-panel dashboard-speed-formula-one">' +
-                '<div class="dashboard-extra-panel-title">Formel 1</div>' +
-                '<p>Noch ein paar Gänge mehr und du brauchst eine Boxencrew.</p>' +
-            '</section>' +
+            (safeSpeed >= 3 ? '<section class="dashboard-extra-panel" style="text-align:center"><p>Noch ein paar Gänge mehr und du brauchst eine Boxencrew.</p></section>' : '') +
             '<p class="dashboard-extra-personal">Du hast deinen eigenen Rhythmus gefunden. Mal führt der Weg gemütlich durch Täler, mal geht es zügig weiter – doch jeder Kilometer bringt dich deinen Bergzielen näher.</p>' +
         '</div>';
 
@@ -28381,11 +28137,9 @@ function showDashGradeStory(averageGrade, allTours, backTitle) {
                 '</div>' +
 
             '</section>' +
-            '<section class="dashboard-extra-panel dashboard-grade-quotes">' +
-                '<p>Deine Durchschnittssteigung hätte auf der Skipiste schon Respekt verdient.</p>' +
-                '<p>Flachland ist anders.</p>' +
-                '<p>Bei dieser Steigung wird selbst die Wasserwaage nervös.</p>' +
-            '</section>' +
+            (gradePercent >= 6 ? '<section class="dashboard-extra-panel" style="text-align:center"><p>Flachland ist anders.</p></section>' : '') +
+            (gradePercent >= 8 ? '<section class="dashboard-extra-panel" style="text-align:center"><p>Deine Durchschnittssteigung hätte auf der Skipiste schon Respekt verdient.</p></section>' : '') +
+            (gradePercent >= 10 ? '<section class="dashboard-extra-panel" style="text-align:center"><p>Bei dieser Steigung wird selbst die Wasserwaage nervös.</p></section>' : '') +
             '<p class="dashboard-extra-personal">Nicht jeder Kilometer führt einfach geradeaus. Viele deiner Wege haben dich ordentlich gefordert – bergauf, über steile Pfade und hinein in die Höhen der Alpen.</p>' +
         '</div>';
 
@@ -33699,6 +33453,27 @@ function updatePeakStatsPage() {
 
     const newPeaks = countNewPeaksForStatsFilter(allGroups);
 
+    const datedPeakTours = filteredTours.map(entry => ({ entry, date: parseStatsCalendarDate(entry?.date) })).filter(item => item.date);
+    let periodStart = null, periodEnd = null;
+    if (/^\d{4}$/.test(String(statsYearFilter))) {
+        const year = Number(statsYearFilter); periodStart = new Date(year,0,1); periodEnd = new Date(year,11,31);
+    } else if (datedPeakTours.length) {
+        const times = datedPeakTours.map(item => item.date.getTime());
+        const first = new Date(Math.min(...times)), last = new Date(Math.max(...times));
+        periodStart = new Date(first.getFullYear(),first.getMonth(),1);
+        periodEnd = new Date(last.getFullYear(),last.getMonth()+1,0);
+    }
+    const periodMonths = periodStart && periodEnd ? Math.max(1,(periodEnd.getFullYear()-periodStart.getFullYear())*12+periodEnd.getMonth()-periodStart.getMonth()+1) : 0;
+    const periodDays = periodStart && periodEnd ? Math.max(1,Math.round((Date.UTC(periodEnd.getFullYear(),periodEnd.getMonth(),periodEnd.getDate())-Date.UTC(periodStart.getFullYear(),periodStart.getMonth(),periodStart.getDate()))/86400000)+1) : 0;
+    const peaksPerMonth = periodMonths ? totalPeakAscents/periodMonths : 0;
+    const daysBetweenPeaks = totalPeakAscents && periodDays ? periodDays/totalPeakAscents : 0;
+    const peakDistanceKm = filteredTours.reduce((sum,entry)=>sum+(parseFloat(String(entry?.strecke||'').replace(',','.'))||0),0);
+    const peakAscentHm = filteredTours.reduce((sum,entry)=>sum+(parseFloat(String(entry?.aufstieg||'').replace(',','.'))||0),0);
+    const peakSteps = filteredTours.reduce((sum,entry)=>sum+(Number(calculateEntrySteps(entry))||0),0);
+    const peaksPer100Km = peakDistanceKm>0 ? totalPeakAscents/peakDistanceKm*100 : null;
+    const stepsPerPeak = totalPeakAscents>0 ? peakSteps/totalPeakAscents : null;
+    const ascentPerPeak = totalPeakAscents>0 ? peakAscentHm/totalPeakAscents : null;
+
     const totalPages = Math.max(
         1,
         Math.ceil(statsPeakRowsCache.length / STATS_PEAK_PAGE_SIZE)
@@ -33775,6 +33550,11 @@ function updatePeakStatsPage() {
                     <span class="peak-summary-label">Anteil Gipfeltouren</span>
                     <span class="peak-summary-value">${formatDecimalAT(peakTourShare, 1)} %</span>
                 </div>
+                <div class="peak-summary-card"><span class="peak-summary-label">Ø Gipfel / Monat</span><span class="peak-summary-value">${periodMonths ? formatDecimalAT(peaksPerMonth, 2) : '–'}</span></div>
+                <div class="peak-summary-card"><span class="peak-summary-label">Ø Tage zwischen Gipfeln</span><span class="peak-summary-value">${totalPeakAscents && periodDays ? formatDecimalAT(daysBetweenPeaks, 1) : '–'}</span></div>
+                <div class="peak-summary-card"><span class="peak-summary-label">Gipfel / 100 km</span><span class="peak-summary-value">${peaksPer100Km !== null ? formatDecimalAT(peaksPer100Km, 2) : '–'}</span></div>
+                <div class="peak-summary-card"><span class="peak-summary-label">Schritte / Gipfel</span><span class="peak-summary-value">${stepsPerPeak !== null ? Math.round(stepsPerPeak).toLocaleString('de-AT') : '–'}</span></div>
+                <div class="peak-summary-card"><span class="peak-summary-label">Hm / Gipfel</span><span class="peak-summary-value">${ascentPerPeak !== null ? Math.round(ascentPerPeak).toLocaleString('de-AT') + ' hm' : '–'}</span></div>
             </div>
             <p class="peak-summary-info">Jeder Gipfel ein eigenes Ziel. Jeder Aufstieg ein neuer Blick auf die Berge.</p>
         </section>
