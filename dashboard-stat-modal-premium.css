@@ -1271,3 +1271,19 @@
 #dash-stat-modal .dashboard-speed-marker::after {
     height: 25px;
 }
+
+
+/* Stabilisierung der Streckenanimation gegen Modal-Flackern. */
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story {
+    isolation: isolate;
+    contain: paint;
+    transform: translateZ(0);
+}
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story .dashboard-distance-total,
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story .dashboard-distance-loop,
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story .dashboard-distance-comparison,
+#dash-stat-modal[data-dashboard-stat-type="strecke"] .dashboard-distance-story .dashboard-extra-panel {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background-color: rgba(8,17,26,.72);
+}
