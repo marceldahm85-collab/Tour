@@ -27827,6 +27827,10 @@ function showDashDistanceStory(distance, allTours, backTitle) {
  pushDashboardStatSubviewHistory('distance-story',{distance,tours:allTours,backTitle});
  const safeDistance=Math.max(0,Number(distance)||0),distancePerDay=safeDistance/365,laps=safeDistance/OSTTIROL_BORDER_KM;
  const layout=getOsttirolMapLayout(720,640),points=layout.points,path=points.map((point,index)=>(index===0?'M':'L')+point.x.toFixed(2)+' '+point.y.toFixed(2)).join(' ')+' Z';
+ const reducedMotion=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+ const markerMarkup=reducedMotion
+  ? `<g id="dashboard-distance-trace-marker" transform="translate(${points[0].x.toFixed(2)} ${points[0].y.toFixed(2)})" opacity="1"><circle r="13" fill="#e7bd61" opacity=".38"></circle><circle r="7.5" fill="#e7bd61" opacity=".82"></circle><circle r="4" fill="#fff8df" stroke="#e7bd61" stroke-width="1.8"></circle></g>`
+  : `<g id="dashboard-distance-trace-marker" opacity="0"><animateMotion dur="5.2s" path="${path}" rotate="auto" fill="freeze"></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.02;0.96;1" dur="5.2s" fill="freeze"></animate><circle r="13" fill="#e7bd61" opacity=".38"></circle><circle r="7.5" fill="#e7bd61" opacity=".82"></circle><circle r="4" fill="#fff8df" stroke="#e7bd61" stroke-width="1.8"></circle></g>`;
  const padding=28,viewX=layout.bounds.left-padding,viewY=layout.bounds.top-padding,viewWidth=layout.bounds.width+padding*2,viewHeight=layout.bounds.height+padding*2,lienz=layout.project([12.76,46.83]);
  const dailyBox=`<section class="dashboard-extra-panel dashboard-distance-daily" style="text-align:center"><div class="dashboard-extra-panel-title">Tagesleistung</div><div><strong>${distancePerDay.toLocaleString('de-AT',{minimumFractionDigits:2,maximumFractionDigits:2})} km</strong> täglich</div></section>`;
  const naviBox=safeDistance>=250?`<section class="dashboard-extra-panel" style="text-align:center"><p>${Math.round(safeDistance).toLocaleString('de-AT')} Kilometer – für einen Wanderer eine Jahresleistung, für einen Navi-Routenplaner ein Grund, nervös zu werden.</p></section>`:'';
@@ -27835,7 +27839,7 @@ function showDashDistanceStory(distance, allTours, backTitle) {
  bodyEl.innerHTML=`
  <button class="save-btn" id="ds-back" style="margin-bottom:12px;padding:5px 14px;font-size:13px;">← Zurück</button><div class="dashboard-distance-story">
  <section class="dashboard-distance-total" aria-label="Jahresgesamtstrecke"><div class="dashboard-distance-total-title">Deine Gesamtstrecke</div><div class="dashboard-distance-total-value"><span id="dashboard-distance-total-value" data-target="${safeDistance.toFixed(1)}">0,0</span><span class="dashboard-distance-total-unit">km</span></div></section>
- <section class="dashboard-distance-loop" aria-label="Umrundung Osttirols"><svg class="dashboard-distance-map" viewBox="${viewX.toFixed(2)} ${viewY.toFixed(2)} ${viewWidth.toFixed(2)} ${viewHeight.toFixed(2)}" role="img" aria-label="Kontur des Bezirks Lienz mit Markierung von Lienz"><defs><linearGradient id="dashboard-distance-map-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#365e64" stop-opacity=".82"></stop><stop offset="100%" stop-color="#102a32" stop-opacity=".88"></stop></linearGradient></defs><path d="${path}" fill="url(#dashboard-distance-map-fill)" stroke="rgba(231,189,97,.28)" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"></path><path d="${path}" fill="none" stroke="#e7bd61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path><path id="dashboard-distance-trace" d="${path}" fill="none" stroke="#fff0c2" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"></path><circle id="dashboard-distance-trace-marker" cx="${points[0].x.toFixed(2)}" cy="${points[0].y.toFixed(2)}" r="6.5" opacity="0" fill="#fff8df" stroke="#e7bd61" stroke-width="2.5"></circle><path d="${path}" fill="none" stroke="rgba(255,248,225,.78)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"></path><circle cx="${lienz.x.toFixed(2)}" cy="${lienz.y.toFixed(2)}" r="7" fill="#fff4cf" stroke="#e7bd61" stroke-width="2"></circle><text x="${(lienz.x-14).toFixed(2)}" y="${(lienz.y+5).toFixed(2)}" text-anchor="end">LIENZ</text></svg><div class="dashboard-distance-loop-value"><span id="dashboard-distance-laps" data-target="${laps.toFixed(2)}">0,00</span>×</div><div class="dashboard-distance-loop-caption">Osttirol umrundet</div></section>
+ <section class="dashboard-distance-loop" aria-label="Umrundung Osttirols"><svg class="dashboard-distance-map" viewBox="${viewX.toFixed(2)} ${viewY.toFixed(2)} ${viewWidth.toFixed(2)} ${viewHeight.toFixed(2)}" role="img" aria-label="Kontur des Bezirks Lienz mit Markierung von Lienz"><defs><linearGradient id="dashboard-distance-map-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#365e64" stop-opacity=".82"></stop><stop offset="100%" stop-color="#102a32" stop-opacity=".88"></stop></linearGradient></defs><path d="${path}" fill="url(#dashboard-distance-map-fill)" stroke="rgba(231,189,97,.28)" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"></path><path d="${path}" fill="none" stroke="#e7bd61" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path><path id="dashboard-distance-trace" d="${path}" fill="none" stroke="#fff0c2" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"></path>${markerMarkup}<path d="${path}" fill="none" stroke="rgba(255,248,225,.78)" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"></path><circle cx="${lienz.x.toFixed(2)}" cy="${lienz.y.toFixed(2)}" r="7" fill="#fff4cf" stroke="#e7bd61" stroke-width="2"></circle><text x="${(lienz.x-14).toFixed(2)}" y="${(lienz.y+5).toFixed(2)}" text-anchor="end">LIENZ</text></svg><div class="dashboard-distance-loop-value"><span id="dashboard-distance-laps" data-target="${laps.toFixed(2)}">0,00</span>×</div><div class="dashboard-distance-loop-caption">Osttirol umrundet</div></section>
  <section class="dashboard-distance-comparison"><p>Das ist wie <span id="dashboard-distance-comparison-value" data-target="${(safeDistance/860).toFixed(2)}">0,00</span>× Lienz → Düsseldorf!</p></section>${dailyBox}${naviBox}${carBox}
  <p class="dashboard-distance-personal">Jeder Kilometer war ein Teil deines Weges – durch Täler, über Höhen und immer ein Stück weiter.</p></div>`;
  bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('strecke',allTours));startDashboardDistanceStoryAnimations();
@@ -28191,28 +28195,23 @@ function showDashAscentRateStory(averageRate, allTours, backTitle) {
 }
 
 function startDashboardDistanceStoryAnimations() {
-    const trace = document.getElementById('dashboard-distance-trace');
-    const marker = document.getElementById('dashboard-distance-trace-marker');
+    const totalValue = document.getElementById('dashboard-distance-total-value');
     const lapsValue = document.getElementById('dashboard-distance-laps');
     const comparisonValue = document.getElementById('dashboard-distance-comparison-value');
-    const totalValue = document.getElementById('dashboard-distance-total-value');
-    if (!trace || !marker || !lapsValue || !comparisonValue || !totalValue) return;
+    if (!totalValue || !lapsValue || !comparisonValue) return;
 
-    // Die SVG-Karte bleibt vollständig statisch. Das fortlaufende Ändern von
-    // SVG-Geometrie und Filtern pro Frame hat in Android-WebView das gesamte
-    // Modal neu gerendert und sichtbares Flackern ausgelöst.
-    trace.style.strokeDasharray = 'none';
-    trace.style.strokeDashoffset = '0';
-    marker.setAttribute('opacity', '0');
-
+    // Die Osttirol-Markierung läuft nativ als SVG-Animation genau einmal
+    // entlang der Bezirkskontur. JavaScript ändert währenddessen keine
+    // SVG-Koordinaten und löst dadurch keine frameweisen WebView-Neurenders aus.
     const totalTarget = Math.max(0, Number(totalValue.dataset.target) || 0);
     const lapsTarget = Math.max(0, Number(lapsValue.dataset.target) || 0);
     const comparisonTarget = Math.max(0, Number(comparisonValue.dataset.target) || 0);
-    const formatTotal = value => value.toLocaleString('de-AT', {
-        minimumFractionDigits: 1,
-        maximumFractionDigits: 1
-    });
-    animateDashboardStoryNumber('dashboard-distance-total-value', totalTarget, formatTotal);
+
+    animateDashboardStoryNumber(
+        'dashboard-distance-total-value',
+        totalTarget,
+        value => value.toLocaleString('de-AT', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
+    );
     animateDashboardStoryNumber(
         'dashboard-distance-laps',
         lapsTarget,
