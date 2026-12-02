@@ -1,6 +1,6 @@
 // sw.js — Service Worker für Bergtouren Tracker
 // Der PDF-Magazin-Renderer wird direkt über index.html geladen.
-const CACHE_NAME = 'bergtouren-cache-premium-alpine-v526';
+const CACHE_NAME = 'bergtouren-cache-premium-alpine-v527';
 
 const APP_SHELL = [
   './',
@@ -30,7 +30,7 @@ const APP_SHELL = [
   './android-backup-bridge.js?v=5',
   './premium-tour-header-icons.js?v=1',
   './premium-tour-header.css?v=4',
-  './app-main-20261019.js?v=165',
+  './app-main-20261019.js?v=166',
   './premium-tour-header-positioning.js?v=1',
   './touch-ripple-feedback.js?v=1',
   './native-app-ready.js?v=3',
@@ -62,7 +62,7 @@ const APP_SHELL = [
   './styles.css?v=22',
   './styles-overrides.css?v=114',
   './dashboard-premium-alpine.css?v=41',
-  './dashboard-stat-modal-premium.css?v=25',
+  './dashboard-stat-modal-premium.css?v=26',
   './premium-modal-surface.css?v=3',
   './premium-modal-header.css?v=2',
   './comparison-premium.css?v=9',
