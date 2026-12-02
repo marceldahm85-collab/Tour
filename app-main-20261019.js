@@ -27962,6 +27962,40 @@ function formatDashboardStoryValue(value, digits = 1) {
     });
 }
 
+function animateDashboardStoryNumbers(items, duration = 2100) {
+    const animations = (Array.isArray(items) ? items : []).map(item => {
+        const element = document.getElementById(item.elementId);
+        if (!element) return null;
+        const finalValue = Math.max(0, Number(item.target) || 0);
+        return { element, finalValue, formatter: item.formatter };
+    }).filter(Boolean);
+    if (!animations.length) return;
+
+    const setFinalValues = () => {
+        animations.forEach(({ element, finalValue, formatter }) => {
+            element.textContent = formatter(finalValue);
+        });
+    };
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+        setFinalValues();
+        return;
+    }
+
+    const start = performance.now();
+    const ease = value => 1 - Math.pow(1 - value, 3);
+    const tick = now => {
+        if (animations.some(({ element }) => !element.isConnected)) return;
+        const progress = Math.min(1, Math.max(0, (now - start) / duration));
+        const eased = ease(progress);
+        animations.forEach(({ element, finalValue, formatter }) => {
+            element.textContent = formatter(finalValue * eased);
+        });
+        if (progress < 1) requestAnimationFrame(tick);
+        else setFinalValues();
+    };
+    requestAnimationFrame(tick);
+}
+
 function animateDashboardStoryNumber(elementId, target, formatter, duration = 2100) {
     const element = document.getElementById(elementId);
     if (!element) return;
@@ -27999,9 +28033,11 @@ function showDashStepsStory(totalSteps,allTours,backTitle){
  '<section class="dashboard-extra-panel dashboard-steps-year-average" style="text-align:center"><div><strong><span id="dashboard-steps-average-value">0</span> Schritte</strong> pro Kalendertag</div></section>'+
  '<p class="dashboard-extra-personal">Aus unzähligen einzelnen Schritten ist eine beeindruckende Reise geworden. Jeder davon hat dich ein Stück weiter hinaus in die Berge getragen.</p></div>';
  bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('steps',allTours));
- animateDashboardStoryNumber('dashboard-steps-total-value',safeSteps,value=>Math.round(value).toLocaleString('de-AT'));
- animateDashboardStoryNumber('dashboard-steps-days-value',movementDays,value=>value.toLocaleString('de-AT',{minimumFractionDigits:2,maximumFractionDigits:2}));
- animateDashboardStoryNumber('dashboard-steps-average-value',averageStepsPerDay,value=>Math.round(value).toLocaleString('de-AT'));
+ animateDashboardStoryNumbers([
+  {elementId:'dashboard-steps-total-value',target:safeSteps,formatter:value=>Math.round(value).toLocaleString('de-AT')},
+  {elementId:'dashboard-steps-days-value',target:movementDays,formatter:value=>value.toLocaleString('de-AT',{minimumFractionDigits:2,maximumFractionDigits:2})},
+  {elementId:'dashboard-steps-average-value',target:averageStepsPerDay,formatter:value=>Math.round(value).toLocaleString('de-AT')}
+]);
 }
 
 function showDashPeaksStory(totalPeaks,allTours,backTitle){
@@ -28207,21 +28243,23 @@ function startDashboardDistanceStoryAnimations() {
     const lapsTarget = Math.max(0, Number(lapsValue.dataset.target) || 0);
     const comparisonTarget = Math.max(0, Number(comparisonValue.dataset.target) || 0);
 
-    animateDashboardStoryNumber(
-        'dashboard-distance-total-value',
-        totalTarget,
-        value => value.toLocaleString('de-AT', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
-    );
-    animateDashboardStoryNumber(
-        'dashboard-distance-laps',
-        lapsTarget,
-        value => value.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
-    );
-    animateDashboardStoryNumber(
-        'dashboard-distance-comparison-value',
-        comparisonTarget,
-        value => value.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
-    );
+    animateDashboardStoryNumbers([
+        {
+            elementId: 'dashboard-distance-total-value',
+            target: totalTarget,
+            formatter: value => value.toLocaleString('de-AT', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
+        },
+        {
+            elementId: 'dashboard-distance-laps',
+            target: lapsTarget,
+            formatter: value => value.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+        },
+        {
+            elementId: 'dashboard-distance-comparison-value',
+            target: comparisonTarget,
+            formatter: value => value.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+        }
+    ]);
 }
 
 function showDashPeakTier(
