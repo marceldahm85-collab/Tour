@@ -27992,11 +27992,12 @@ function showDashStepsStory(totalSteps,allTours,backTitle){
  bodyEl.innerHTML=dashboardStoryBackButton()+'<div class="dashboard-extra-story dashboard-steps-story">'+
  '<section class="dashboard-extra-total"><div class="dashboard-extra-total-title">Deine Schritte</div><div class="dashboard-extra-total-value"><span id="dashboard-steps-total-value">0</span><span class="dashboard-extra-unit">Schritte</span></div>'+shoeText+'</section>'+
  '<section class="dashboard-extra-panel dashboard-steps-comparison"><div class="dashboard-extra-panel-title">Bei Ø 8.000 Schritten / Tag entspricht das</div><div class="dashboard-steps-days-value"><span id="dashboard-steps-days-value">0,00</span><span class="dashboard-extra-unit">Tage mit guter Bewegung</span></div></section>'+
- '<section class="dashboard-extra-panel dashboard-steps-year-average" style="text-align:center"><div><strong>'+Math.round(averageStepsPerDay).toLocaleString('de-AT')+' Schritte</strong> pro Kalendertag</div></section>'+
+ '<section class="dashboard-extra-panel dashboard-steps-year-average" style="text-align:center"><div><strong><span id="dashboard-steps-average-value">0</span> Schritte</strong> pro Kalendertag</div></section>'+
  '<p class="dashboard-extra-personal">Aus unzähligen einzelnen Schritten ist eine beeindruckende Reise geworden. Jeder davon hat dich ein Stück weiter hinaus in die Berge getragen.</p></div>';
  bodyEl.querySelector('#ds-back')?.addEventListener('click',()=>backDashboardStatSubview('steps',allTours));
  animateDashboardStoryNumber('dashboard-steps-total-value',safeSteps,value=>Math.round(value).toLocaleString('de-AT'));
  animateDashboardStoryNumber('dashboard-steps-days-value',movementDays,value=>value.toLocaleString('de-AT',{minimumFractionDigits:2,maximumFractionDigits:2}));
+ animateDashboardStoryNumber('dashboard-steps-average-value',averageStepsPerDay,value=>Math.round(value).toLocaleString('de-AT'));
 }
 
 function showDashPeaksStory(totalPeaks,allTours,backTitle){
@@ -28197,62 +28198,31 @@ function startDashboardDistanceStoryAnimations() {
     const totalValue = document.getElementById('dashboard-distance-total-value');
     if (!trace || !marker || !lapsValue || !comparisonValue || !totalValue) return;
 
+    // Die SVG-Karte bleibt vollständig statisch. Das fortlaufende Ändern von
+    // SVG-Geometrie und Filtern pro Frame hat in Android-WebView das gesamte
+    // Modal neu gerendert und sichtbares Flackern ausgelöst.
+    trace.style.strokeDasharray = 'none';
+    trace.style.strokeDashoffset = '0';
+    marker.setAttribute('opacity', '0');
+
     const totalTarget = Math.max(0, Number(totalValue.dataset.target) || 0);
     const lapsTarget = Math.max(0, Number(lapsValue.dataset.target) || 0);
     const comparisonTarget = Math.max(0, Number(comparisonValue.dataset.target) || 0);
-    const formatTotal = value => value.toLocaleString('de-AT', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-    const mapDuration = 5200;
-    const numberDuration = 2200;
-    let pathLength = 0;
-    try { pathLength = trace.getTotalLength(); } catch (_) { pathLength = 0; }
-
-    if (!pathLength || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
-        trace.style.strokeDasharray = 'none';
-        trace.style.strokeDashoffset = '0';
-        marker.setAttribute('opacity', '0');
-        totalValue.textContent = formatTotal(totalTarget);
-        lapsValue.textContent = lapsTarget.toFixed(2).replace('.', ',');
-        comparisonValue.textContent = comparisonTarget.toFixed(2).replace('.', ',');
-        return;
-    }
-
-    trace.style.strokeDasharray = String(pathLength);
-    trace.style.strokeDashoffset = String(pathLength);
-    marker.setAttribute('opacity', '1');
-    const firstPoint = trace.getPointAtLength(0);
-    marker.setAttribute('cx', firstPoint.x.toFixed(2));
-    marker.setAttribute('cy', firstPoint.y.toFixed(2));
-
-    const startTime = performance.now();
-    const easeOut = value => 1 - Math.pow(1 - value, 3);
-    const tick = now => {
-        if (!trace.isConnected || !totalValue.isConnected || !lapsValue.isConnected || !comparisonValue.isConnected) return;
-        const elapsed = Math.max(0, now - startTime);
-        const mapProgress = Math.min(1, elapsed / mapDuration);
-        const numberProgress = Math.min(1, elapsed / numberDuration);
-        const easedMap = easeOut(mapProgress);
-        const easedNumbers = easeOut(numberProgress);
-
-        totalValue.textContent = formatTotal(totalTarget * easedNumbers);
-        trace.style.strokeDashoffset = String(pathLength * (1 - easedMap));
-        const point = trace.getPointAtLength(pathLength * easedMap);
-        marker.setAttribute('cx', point.x.toFixed(2));
-        marker.setAttribute('cy', point.y.toFixed(2));
-        marker.setAttribute('opacity', mapProgress >= 1 ? '0' : '1');
-        lapsValue.textContent = (lapsTarget * easedNumbers).toFixed(2).replace('.', ',');
-        comparisonValue.textContent = (comparisonTarget * easedNumbers).toFixed(2).replace('.', ',');
-
-        if (mapProgress < 1 || numberProgress < 1) {
-            requestAnimationFrame(tick);
-        } else {
-            trace.style.strokeDashoffset = '0';
-            marker.setAttribute('opacity', '0');
-            totalValue.textContent = formatTotal(totalTarget);
-            lapsValue.textContent = lapsTarget.toFixed(2).replace('.', ',');
-            comparisonValue.textContent = comparisonTarget.toFixed(2).replace('.', ',');
-        }
-    };
-    requestAnimationFrame(tick);
+    const formatTotal = value => value.toLocaleString('de-AT', {
+        minimumFractionDigits: 1,
+        maximumFractionDigits: 1
+    });
+    animateDashboardStoryNumber('dashboard-distance-total-value', totalTarget, formatTotal);
+    animateDashboardStoryNumber(
+        'dashboard-distance-laps',
+        lapsTarget,
+        value => value.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+    );
+    animateDashboardStoryNumber(
+        'dashboard-distance-comparison-value',
+        comparisonTarget,
+        value => value.toLocaleString('de-AT', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+    );
 }
 
 function showDashPeakTier(
