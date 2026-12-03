@@ -19126,6 +19126,34 @@ const MILESTONE_DEFS = {
     ]
 };
 
+function getMilestoneRankThresholds(yearFilter = dashYearFilter) {
+    // „Alle Jahre“ und „Vergangene Jahre“ verwenden dieselbe lebenslange Rangstaffel.
+    return yearFilter === 'all' || yearFilter === 'past'
+        ? [8, 10, 12, 14, 16]
+        : [2, 4, 6, 8, 10];
+}
+
+function getMilestoneRankForStage(stage, yearFilter = dashYearFilter) {
+    const ranks = ['bronze', 'silver', 'gold', 'platinum', 'diamond'];
+    const rankIndex = getMilestoneRankThresholds(yearFilter).indexOf(Number(stage));
+    return rankIndex >= 0 ? ranks[rankIndex] : null;
+}
+
+function getMilestoneRankClass(stage, yearFilter = dashYearFilter) {
+    const rank = getMilestoneRankForStage(stage, yearFilter);
+    return rank ? ' milestone-rank-' + rank : '';
+}
+
+function getCurrentMilestoneRank(reachedCount, yearFilter = dashYearFilter) {
+    const thresholds = getMilestoneRankThresholds(yearFilter);
+    const ranks = ['bronze', 'silver', 'gold', 'platinum', 'diamond'];
+    let currentRank = null;
+    thresholds.forEach((threshold, index) => {
+        if (Number(reachedCount) >= threshold) currentRank = ranks[index];
+    });
+    return currentRank;
+}
+
 function computeMilestones(toursInput = null, milestoneDefs = MILESTONE_DEFS) {
     const allTours = toursInput ?? (appStorage.get('touren') || []);
 
@@ -19226,7 +19254,7 @@ const UNITS = {
         bodyEl.innerHTML = `<div style="opacity:.7;padding:8px 0;">Noch keine Meilensteine erreicht.</div>`;
     } else {
         const rows = data.reached.map((m, i) => `
-            <li class="highlight-clickable" data-ms-entry="${i}">
+            <li class="highlight-clickable${getMilestoneRankClass(i + 1, yearFilter)}" data-ms-entry="${i}">
                 <span class="stats-label">
                     🏅 ${m.milestone.toLocaleString('de-AT')} ${unit}
                     <span class="highlight-nr">${escapeHtml(m.tourname)}</span>
@@ -19924,7 +19952,7 @@ return `
                 </div>
                 <div class="dash-ms-progress-wrap">
                     <div
-                        class="dash-ms-progress-bar"
+                        class="dash-ms-progress-bar${getCurrentMilestoneRank(reachedCount, dashYearFilter) ? ' milestone-rank-' + getCurrentMilestoneRank(reachedCount, dashYearFilter) : '' }"
                         data-progress="${progress.toFixed(1)}"
                         aria-hidden="true"></div>
                 </div>
