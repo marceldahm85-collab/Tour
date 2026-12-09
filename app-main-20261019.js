@@ -14340,7 +14340,7 @@ const backupView =
     );
 const swipeArea = document.querySelector('.view-container');
 
-const viewOrder = ['dashboard', 'chart', 'map', 'app', 'tour', 'filter', 'theme', 'backup'];
+const viewOrder = ['dashboard', 'chart', 'map', 'app', 'tour', 'filter', 'theme', 'backup', 'finder'];
 
 const mapView = document.getElementById('map-view');
 
@@ -14352,7 +14352,8 @@ const viewMap = {
     map: mapView,
     filter: filterView,
     backup: backupView,
-          theme: document.getElementById('theme-view'),
+    finder: document.getElementById('finder-view'),
+    theme: document.getElementById('theme-view'),
 };
 
 let currentIndex = viewOrder.indexOf(currentView);
@@ -14456,6 +14457,7 @@ function updateViewButtons() {
     map: 'map-toggle',
     filter: 'filter-toggle',
     backup: 'backup-toggle',
+    finder: 'finder-toggle',
     theme: 'theme-toggle',
 };
 
@@ -14489,7 +14491,8 @@ function updateViewButtons() {
         'tour',
         'filter',
         'backup',
-        'theme'
+        'theme',
+        'finder'
     ].includes(currentView)
 );
     }
@@ -14611,6 +14614,10 @@ function goToView(targetView, animate = true) {
 
     if (targetView === 'backup') {
         updateBackupStatusSummary();
+    }
+
+    if (targetView === 'finder' && typeof window.renderFinderView === 'function') {
+        window.renderFinderView();
     }
 
     if (isViewChange && animate) {
@@ -14771,6 +14778,10 @@ backupToggle?.addEventListener(
         }
     }
 );
+
+document.getElementById('finder-toggle')?.addEventListener('click', () => {
+    goToView(currentView === 'finder' ? 'dashboard' : 'finder', true);
+});
 
 mapToggle?.addEventListener('click', () => {
     if (currentView === 'map') {
