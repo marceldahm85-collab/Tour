@@ -26,7 +26,7 @@ on:
       - "dashboard-premium-alpine.js"
       - "stats-premium-alpine.js"
       - "stats-peak-photo-gallery.js"
-      - "stats-peak-photo-gallery.css"
+      - "stats-peak-photo-gallery.css"\n      - "stats-peak-alphabet.js"\n      - "stats-peak-alphabet.css"
       - "premium-alpine-photo-motifs.css"
       - "premium-depth-effects.css"
 
@@ -100,7 +100,7 @@ jobs:
           node --check pdf-magazine.js
           node --check android-backup-bridge.js
           node --check android-gallery-photos.js
-          node --check stats-peak-photo-gallery.js
+          node --check stats-peak-photo-gallery.js\n          node --check stats-peak-alphabet.js
           node --check background-image-manager.js
           node --check theme-editor-unified.js
           node --check theme-editor-workflow.js
