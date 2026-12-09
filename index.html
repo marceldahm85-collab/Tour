@@ -148,6 +148,7 @@
 <link rel="stylesheet" href="./premium-image-presentation.css?v=2">
 <link rel="stylesheet" href="./premium-alpine-photo-motifs.css?v=3">
 <link rel="stylesheet" href="./premium-tour-header.css?v=4">
+<link rel="stylesheet" href="./finder-view.css?v=1">
 
 <!-- Letzte Touren: Header- und Kartenoberfläche synchronisiert -->
 </head>
@@ -330,6 +331,11 @@
     <span>Sicherung</span>
 </button>
 
+<button id="finder-toggle" class="more-menu-item" type="button">
+    <span class="more-menu-icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="10.5" cy="10.5" r="6.3"/><path d="m15.2 15.2 5 5"/><path d="M10.5 7.5v6M7.5 10.5h6"/></svg></span>
+    <span>Tour- &amp; Gipfelfinder</span>
+</button>
+
                 
 
             </div>
@@ -344,6 +350,39 @@
 
 
   <div class="view-container">
+
+<div id="finder-view" class="view">
+  <div class="finder-shell">
+    <section class="finder-hero">
+      <div class="finder-eyebrow">Bergtouren · Entdecken</div>
+      <div class="finder-title">Touren- &amp; Gipfelfinder</div>
+      <div class="finder-intro">Finde Gipfel und passende Tourenvorschläge in deinen ausgewählten Regionen. Dein ursprünglicher Excel-Bestand bleibt die Datenbasis.</div>
+    </section>
+    <div class="finder-mode-switch">
+      <button id="finder-mode-summits" class="finder-mode-btn is-active" type="button">Gipfelfinder</button>
+      <button id="finder-mode-routes" class="finder-mode-btn" type="button">Tourenfinder</button>
+    </div>
+    <div class="finder-panel">
+      <div class="finder-panel-title">Regionen</div>
+      <div id="finder-regions" class="finder-regions"></div>
+    </div>
+    <div class="finder-panel">
+      <div class="finder-panel-title">Suche &amp; Filter</div>
+      <input id="finder-query" class="finder-search" type="search" placeholder="Gipfel, Startpunkt oder Schwierigkeit …">
+      <div class="finder-filter-grid">
+        <label class="finder-field">Höhe ab (m)<input id="finder-min-height" type="number" min="0" inputmode="numeric"></label>
+        <label class="finder-field">Höhe bis (m)<input id="finder-max-height" type="number" min="0" inputmode="numeric"></label>
+        <label class="finder-field">Max. Strecke (km)<input id="finder-max-distance" type="number" min="0" step="0.1" inputmode="decimal"></label>
+        <label class="finder-field">Max. Aufstieg (hm)<input id="finder-max-ascent" type="number" min="0" inputmode="numeric"></label>
+        <label class="finder-field">Sortierung<select id="finder-sort"><option value="height">Höhe: hoch zuerst</option><option value="distance">Strecke: kurz zuerst</option><option value="ascent">Aufstieg: gering zuerst</option><option value="time">Gehzeit: kurz zuerst</option></select></label>
+      </div>
+      <div id="finder-route-filters" hidden></div>
+      <div class="finder-actions"><span id="finder-count" class="finder-count">52 Einträge</span><button id="finder-reset" class="finder-reset" type="button">Filter zurücksetzen</button></div>
+      <div id="finder-mode-hint" class="finder-hint">Dein ursprünglicher Excel-Gipfelbestand.</div>
+    </div>
+    <div id="finder-results" class="finder-results"></div>
+  </div>
+</div>
 
 <div id="dashboard-view" class="view">
     <div class="dashboard-inner">
@@ -2561,7 +2600,8 @@
 
 <script src="./android-backup-bridge.js?v=5" defer></script>
 <script src="./premium-tour-header-icons.js?v=1" defer></script>
-<script src="./app-main-20261019.js?v=168" defer></script>
+<script src="./app-main-20261019.js?v=169" defer></script>
+<script src="./finder-view.js?v=1" defer></script>
 <script src="./premium-tour-header-positioning.js?v=1" defer></script>
 <script>
 /* Ordnet die vorhandenen Header-Elemente in Identitäts- und Symbolzeile.
