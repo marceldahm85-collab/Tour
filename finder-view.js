@@ -99,6 +99,49 @@ var summitProfiles={
   routes:[
    {name:"Leibnitzbachbrücke – Hochschoberhütte – Staniskascharte – Hochschober",start:"Parkplatz Leibnitzbachbrücke",distance:14.4,ascent:1590,descent:1590,total:600,up:330,down:270,difficulty:"Schwer",type:"Hin- und Rückweg auf gleichem Weg",description:"Vom Parkplatz zur Hochschoberhütte, weiter zur Schoberlacke und durch ein Blockkar zur Staniskascharte (2.930 m). Über den steilen Westrücken zum Vorgipfel und über den Verbindungsgrat zum Hauptgipfel. Der Abstieg erfolgt laut Quelle auf demselben Weg. Die Tourenseite nennt als höchsten Punkt 3.240 m; der ursprüngliche Gipfelwert 3.242 m bleibt erhalten.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-hochschober-3242m-8882"}
   ]
+ },
+ "Cima Frugnoni":{
+  group:"Karnischer Hauptkamm",profileStatus:"Quellengeprüft · Alpenvereinaktiv-Tour",
+  description:"Vom Freizeitzentrum Kartitsch durch das Winklertal zur Obstanserseehütte und weiter über den Obstanser Sattel am Grat zum Gipfel. Entlang der Route finden sich Relikte des Gebirgskriegs im Ersten Weltkrieg.",
+  sources:[{label:"Alpenvereinaktiv – Cima Frugnoni ab Kartitsch",url:"https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/cima-frugnoni-von-kartitsch-ueber-oberstansersattel/14549974/"}],
+  routes:[{name:"Kartitsch – Winklertal – Obstanserseehütte – Oberstanser Sattel – Cima Frugnoni",start:"Freizeitzentrum Kartitsch",distance:15.1,ascent:1195,descent:1195,total:420,up:null,down:null,difficulty:"Mittel",type:"Hin- und Rückweg",description:"Über das Winklertal und den Obstanser Boden zur Obstanserseehütte, danach über den Obstanser Sattel und den Grat zum Gipfel. Abstieg entlang des Aufstiegs. Quelle nennt 7 Stunden gesamt, ohne getrennte Auf-/Abstiegszeiten.",source:"Alpenvereinaktiv / verifizierter Partner",url:"https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/cima-frugnoni-von-kartitsch-ueber-oberstansersattel/14549974/"}]
+ },
+ "Degenhorn (Großes)":{
+  group:"Villgrater Berge",profileStatus:"Zwei getrennt dokumentierte Wanderanstiege",
+  description:"Zwei eigenständige Zugänge: ein längerer Anstieg ab Volkzeiner Hütte und eine bergbahnabhängige Variante ab Bergstation Brunnalmbahn. Messwerte werden nicht vermischt. Die direkte Gratabstiegsvariante ist eine Klettertour.",
+  sources:[
+   {label:"Osttirol Tourismus – ab Volkzeiner Hütte",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-gr-degenhorn-2946-m"},
+   {label:"Osttirol Tourismus – ab Bergstation Brunnalmbahn",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-grossen-degenhorn-2946m"}
+  ],
+  routes:[
+   {name:"Volkzeiner Hütte – Heimkaralm – Schrentenbachboden – Degenhornsee – Kleines Degenhorn – Großes Degenhorn",start:"Parkplatz / Volkzeiner Hütte (1.880 m)",distance:13,ascent:1130,descent:1130,total:390,up:210,down:180,difficulty:"Schwer",type:"Hin- und Rückweg; alternativ Abstieg über Oberstalleralm",description:"Über Heimkaralm und Schrentenbachböden zur Ochsenlenke, weiter zum Degenhornsee und über das Kleine Degenhorn auf schmalem Grat zum Gipfel. Quelle: 6:30 h gesamt, 3:30 h Aufstieg, 3 h Abstieg. Höchster Punkt der Tourenseite 2.920 m; Gipfelhöhe 2.946 m bleibt separat.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-gr-degenhorn-2946-m"},
+   {name:"Bergstation Brunnalmbahn – Ochsenlenke – Degenhornsee – Kleines Degenhorn – Großes Degenhorn",start:"Bergstation Brunnalmbahn / Mooserberg I",distance:10.2,ascent:623,descent:623,total:285,up:165,down:120,difficulty:"Mittel",type:"Bergbahn-Zustieg; Rückweg zur Bergstation",description:"Mit der Brunnalmbahn zu den oberen Ausgangshöhen, dann markiert zur Ochsenlenke, zum Degenhornsee und über das Kleine Degenhorn zum Gipfel. Quelle: 4:45 h gesamt, 2:45 h Aufstieg, 2 h Abstieg. Direkter Gratweg ist eine Klettervariante und nicht in diesen Gehzeiten enthalten.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-grossen-degenhorn-2946m"}
+  ]
+ },
+ "Ederplan":{
+  group:"Kreuzeckgruppe",profileStatus:"Gipfelrunde und Talzustieg getrennt ausgewiesen",
+  description:"Der Ederplan ist der westlichste Eckpfeiler der Kreuzeckgruppe. Der Rundweg ab Zwischenberger Sattel führt zum Gipfel. Ein längerer Talzustieg ab Schwimmbad Dölsach ist ebenfalls dokumentiert, endet laut Quelle aber am Anna-Schutzhaus (1.985 m), nicht am Gipfelkreuz auf 2.062 m.",
+  sources:[
+   {label:"Osttirol Tourismus – Rundwanderung Ederplan",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/rundwanderung-ederplan-2062m"},
+   {label:"Tirol – Anna Schutzhaus am Ederplan",url:"https://www.tirol.at/aktivitaeten/sport/wandern/wandertouren/anna-schutzhaus-am-ederplan"}
+  ],
+  routes:[
+   {name:"Zwischenberger Sattel – Anna-Schutzhaus – Ederplan – Zwischenberger Sattel",start:"Parkplatz Zwischenberger Sattel (1.474 m)",distance:7.27,ascent:603,descent:603,total:240,up:null,down:null,difficulty:"Mittel",type:"Rundtour",description:"Waldweg stetig bergauf, über Lichtungen zum Anna-Schutzhaus und weiter zum Gipfelkreuz; Rückkehr zum Zwischenberger Sattel. Quelle nennt 4 h gesamt, ohne Auf-/Abstiegsaufteilung.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/rundwanderung-ederplan-2062m"},
+   {name:"Schwimmbad Dölsach – Görtschach – Anna-Schutzhaus",start:"Parkplatz Schwimmbad Dölsach",distance:20.5,ascent:1338,descent:1253,total:540,up:null,down:null,difficulty:"Leicht",type:"Talzustieg · Endpunkt Hütte, nicht Gipfel",description:"Langer Forstwegzustieg über Görtschach zum Anna-Schutzhaus. Die Quelle nennt als Endpunkt die Hütte auf 1.985 m; der Gipfelabstecher ist nicht eindeutig in den 20,5 km und 9 h enthalten. Werte sind daher keine bestätigten Gipfel-Rundtourdaten.",source:"Tirol / TVB Osttirol",url:"https://www.tirol.at/aktivitaeten/sport/wandern/wandertouren/anna-schutzhaus-am-ederplan"}
+  ]
+ },
+ "Finsterkarspitze":{
+  group:"Lasörlinggruppe (Venedigergruppe)",profileStatus:"Quellenwerte weichen ab · hochalpiner Gipfelanstieg",
+  description:"Normalanstieg ab Ströden durch das Großbachtal zur Neuen Reichenberger Hütte und zum Bödensee. Der Gipfelaufbau verläuft teilweise weglos über Blockgelände und den Westgrat; eine Kletterstelle I ist beschrieben. Quellen nennen unterschiedliche Werte: 18 km / 6 h bei Alpintouren und 24,2 km / 9:20 h bei 3000er-Osttirol mit optionalem E-Bike-Abschnitt. Werte werden nicht gemittelt.",
+  sources:[
+   {label:"Alpintouren – Finsterkarspitze ab Ströden",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_26227.html"},
+   {label:"3000er-Osttirol – Finsterkarspitze",url:"https://3000er-osttirol.at/lasoerlinggruppe-touren/finsterkarspitze"},
+   {label:"Nature Classic – Bödensee-Umrahmung",url:"https://nature-classic.at/tourenbuch/archiv-bergsteigen/1653-finsterkarspitze-venedigergruppe.html"}
+  ],
+  routes:[
+   {name:"Ströden – Islitzeralm – Pebellalm – Umbalfälle – Daberlenke – Neue Reichenberger Hütte – Bödensee – Finsterkarspitze",start:"Parkplatz Ströden",distance:18,ascent:1650,descent:1650,total:360,up:null,down:null,difficulty:"Schwer · alpine Route / Kletterstelle I",type:"Hin- und Rückweg",description:"Über Islitzeralm und Pebellalm ins Umbaltal, weiter über Daberlenke und Sentenböden zur Neuen Reichenberger Hütte. Am Bödensee über Steigspuren und Steinmänner unter den Gipfelaufbau, über den Westgrat zum Vorgipfel und über eine kurze Kletterstelle I zum Gipfel. Alpintouren nennt 18 km, 1.650 hm im Auf- und Abstieg und 6 h; dieser ältere Quellenwert wird nicht mit anderen Veröffentlichungen kombiniert.",source:"Alpintouren.com (2011)",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_26227.html"},
+   {name:"Bödensee-Umrahmung über Hainzenspitze und Kesselpater",start:"Vordere Trojeralm (alternativ St. Jakob in Defereggen)",distance:null,ascent:null,descent:null,total:null,up:null,down:null,difficulty:"Sehr anspruchsvoll · Kletterstellen II und III",type:"Alpine Überschreitung · keine normale Wanderroute",description:"Über Kesselsee, Satteltiefe, Hainzenspitze und Kesselpater zur Finsterkarspitze und über den Normalweg zur Reichenberger Hütte. Quelle nennt 1.800 hm ab Vorderer Trojeralm beziehungsweise 2.200 hm ab St. Jakob, jedoch keine einheitliche Strecken- oder Zeitangabe. Wegen Kletterstellen II und III klar vom Normalanstieg getrennt.",source:"Nature Classic",url:"https://nature-classic.at/tourenbuch/archiv-bergsteigen/1653-finsterkarspitze-venedigergruppe.html"}
+  ]
  }
 };
 var summitCoords=[
