@@ -1,0 +1,75 @@
+(function(){
+"use strict";
+var records=[
+["Alkuser Rotspitze","Osttirol",3053,12.4,1350,540,"schwarz","Seichenbrunn",""],
+["Böses Weibl","Osttirol",3121,13.8,1240,480,"schwarz","Lucknerhaus",""],
+["Cima Frugnoni","Osttirol",2561,15.1,1200,420,"rot","Kartitsch / St. Oswald",""],
+["Degenhorn (Großes)","Osttirol",2946,13,1130,390,"schwarz","Volkzeiner Hütte",""],
+["Ederplan","Osttirol",2062,7.2,600,210,"rot","Parkplatz Stronach",""],
+["Finsterkarspitze","Osttirol",3029,24.2,1630,570,"schwarz / I+","Ströden",""],
+["Golzentipp","Osttirol",2317,5.6,270,150,"blau / rot","Bergstation Golzentippbahn","Ab Lift"],
+["Hochschober","Osttirol",3242,15.5,1600,540,"schwarz / I","Leibnitzbachbrücke",""],
+["Innerer Knorrkogel","Osttirol",2882,14.5,1250,480,"schwarz","Innergschlöß","Ab Innergschlöß"],
+["Jagdhausspitze (Südl.)","Osttirol",3165,26,1550,510,"schwarz / weglos","Erlsbach / Oberhausalm",""],
+["Kreuzspitze","Osttirol",3164,15.4,1540,480,"schwarz / I","Bodenalm / Hinterbichl",""],
+["Lasörling","Osttirol",3098,21,1940,690,"schwarz / I","Niedermauern",""],
+["Muntanitz (Großer)","Osttirol",3232,24.8,1940,660,"schwarz / I","Glanz","Ab Glanz"],
+["Nussingkogel","Osttirol",2989,13.6,1700,450,"schwarz / weglos","Parkplatz Stein / Glanz",""],
+["Ogasilspitze","Osttirol",3032,18,1650,510,"schwarz / I","Ströden",""],
+["Petzeck","Osttirol",3283,19,1850,630,"schwarz / I","Seichenbrunn",""],
+["Quirl","Osttirol",3251,20.6,1850,600,"schwarz / II","Ströden",""],
+["Regenstein","Osttirol",2891,10.2,1250,390,"rot / schwarz","Parkplatz Brunnalm",""],
+["Schleinitz","Osttirol",2904,8.5,700,270,"rot / schwarz","Zettersfeld / Steinermandl","Ab Lift"],
+["Törlspitze","Osttirol",3052,21,1650,540,"schwarz / weglos","Ströden / Clarahütte",""],
+["Umbalfälle (bis Ahrner Kopf)","Osttirol",1660,6,260,150,"blau / rot","Ströden","Sonderfall: Wasserfall-Ziel; Ahrner Kopf separat"],
+["Vordere Kendlspitze","Osttirol",3085,18.6,1700,540,"schwarz / I","Taurer / Großdorf",""],
+["Weiße Spitze","Osttirol",2962,9.3,1260,390,"schwarz / I","Oberstalleralm",""],
+["Xaveriberg (Alternative, Kärnten)","Osttirol",1258,8.8,650,210,"rot","St. Lorenzen im Lesachtal","Prüfen: Orts-/Wegziel, kein bestätigter Gipfel"],
+["Yirglkopf","Osttirol",3000,null,null,null,"weglos / hochalpin","Hohe Tauern / Osttirol","Ungeprüfte Identität; Werte fehlen"],
+["Zopetspitze","Osttirol",3198,8.4,1065,300,"schwarz / weglos","Hinterbichl / Johannishütte","Ab Johannishütte"],
+["Ankogel (Großer)","Oberkärnten",3252,7.5,750,270,"schwarz / I","Ankogelbahn Bergstation",""],
+["Brennkogel","Oberkärnten",3018,8,640,330,"rot","Hochtor",""],
+["Creta di Cianevate (Kellerspitzen)","Oberkärnten",2774,11.5,1400,450,"schwarz / I","Plöckenpass",""],
+["Dristallkofel","Oberkärnten",2094,14,1050,360,"rot","Gitschtal",""],
+["Eckkopf","Oberkärnten",2871,10,1200,390,"rot / schwarz","Großes Zirknitztal",""],
+["Feldseekopf","Oberkärnten",2864,7.5,650,240,"rot","Mölltaler Gletscher / Eissee",""],
+["Goldeck","Oberkärnten",2142,5.5,320,120,"blau","Parkplatz Seetal",""],
+["Hochtristen","Oberkärnten",2536,10.8,850,300,"rot","Emberger Alm",""],
+["Irschener Alm / Schatzbichl","Oberkärnten",2090,9.5,750,270,"rot","Mussen","Prüfen: Alm und Gipfelziel trennen"],
+["Jukbichl","Oberkärnten",1889,14.7,900,300,"rot","Lanz-Dobra / Gailbergsattel",""],
+["Kreuzeck","Oberkärnten",2701,13.5,1150,390,"rot / schwarz","Feldnerhütte",""],
+["Latschur","Oberkärnten",2236,16,1300,450,"rot","Neusach",""],
+["Mohar","Oberkärnten",2605,9.5,740,270,"rot","Sadnighaus",""],
+["Naßfeldriegel","Oberkärnten",2236,6.5,460,180,"blau / rot","Emberger Alm",""],
+["Obergailer Alm / Lesachtaler Mittagskofel","Oberkärnten",2251,18.9,1100,450,"schwarz","Obergail","Alm = Ausgangspunkt; Mittagskofel = Gipfel"],
+["Polinik (Mölltaler)","Oberkärnten",2784,9.5,950,300,"rot / schwarz","Polinikhaus",""],
+["Querlstein-Alternative: Hochweißstein","Oberkärnten",2693,14.5,1380,450,"schwarz / I","Frohntal","Querlstein nicht automatisch gleichsetzen"],
+["Reißkofel","Oberkärnten",2371,8,1000,330,"schwarz / seilversichert","Jochalm / Wurzenalm",""],
+["Spielmann","Oberkärnten",3027,9.5,1000,330,"schwarz / I","Glocknerhaus",""],
+["Törlkopf","Oberkärnten",2440,11.6,1000,390,"rot / schwarz","Speicher Wölla",""],
+["Untere Valentinalm / Gailtaler Polinik","Oberkärnten",2332,10.5,1050,330,"rot","Plöckenpass","Alm = Ausgangspunkt; Polinik = Gipfel"],
+["Vorderer Geiselkopf","Oberkärnten",2974,17.3,1350,510,"schwarz / I","Parkplatz Jamnigalm",""],
+["Weißsteinspitze (Alt.: Wolayersee)","Oberkärnten",2479,11.5,1150,360,"schwarz","Frohntal","Alternative Zielangabe prüfen"],
+["Xaveriberg","Oberkärnten",1258,8.8,650,210,"rot","St. Lorenzen im Lesachtal","Prüfen: Orts-/Wegziel, kein bestätigter Gipfel"],
+["Y-Weg-Alternative: Zietenkopf","Osttirol",2483,14.5,1080,330,"rot / schwarz","Zwischenberger Sattel","Ursprungseintrag aus Oberkärnten; Region korrigiert"],
+["Zellinkopf","Oberkärnten",2597,9,900,330,"rot / schwarz","Marterle",""]
+];
+var mode="summits",regions=["Osttirol","Oberkärnten"],sort="height";
+function byId(id){return document.getElementById(id)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function time(v){if(v==null)return "Nicht verfügbar";var h=Math.floor(v/60),m=v%60;return h? h+":"+String(m).padStart(2,"0")+" h":m+" min"}
+function val(v,u){return v==null?"Nicht verfügbar":String(v).replace(".",",")+" "+u}
+function renderRegions(){var el=byId("finder-regions");if(!el)return;el.innerHTML=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"].map(function(r){return '<button type="button" class="finder-region-chip '+(regions.indexOf(r)>=0?"is-selected":"")+'" data-region="'+r+'">'+r+'</button>'}).join("")}
+function render(){
+var host=byId("finder-results");if(!host)return;
+var q=(byId("finder-query").value||"").toLocaleLowerCase("de"),min=Number(byId("finder-min-height").value)||0,max=Number(byId("finder-max-height").value)||Infinity,dist=Number(byId("finder-max-distance").value)||Infinity,asc=Number(byId("finder-max-ascent").value)||Infinity;
+var rows=records.filter(function(r){if(regions.indexOf(r[1])<0)return false;if(q&&r.join(" ").toLocaleLowerCase("de").indexOf(q)<0)return false;if(r[2]<min||r[2]>max)return false;if(mode==="routes"&&(r[3]==null||r[3]>dist||r[4]==null||r[4]>asc))return false;return true});
+rows.sort(function(a,b){var x=sort==="height"?b[2]:sort==="distance"?(a[3]||Infinity)-(b[3]||Infinity):sort==="ascent"?(a[4]||Infinity)-(b[4]||Infinity):(a[5]||Infinity)-(b[5]||Infinity);return x});
+byId("finder-count").textContent=rows.length+" "+(mode==="routes"?"Routenvorschläge":"Gipfel-/Zieleinträge");
+host.innerHTML=rows.map(function(r){return '<article class="finder-result-card"><div class="finder-result-head"><div><strong>'+esc(r[0])+'</strong><small>'+esc(r[1])+' · '+val(r[2],"m")+'</small></div><span>Excel</span></div><div class="finder-metrics"><div><small>Strecke</small><b>'+val(r[3],"km")+'</b></div><div><small>Aufstieg</small><b>'+val(r[4],"hm")+'</b></div><div><small>Gehzeit</small><b>'+time(r[5])+'</b></div></div><div class="finder-meta">'+esc(r[6]||"Schwierigkeit nicht verfügbar")+' · Start: '+esc(r[7]||"Nicht verfügbar")+'</div>'+(r[8]?'<div class="finder-note">'+esc(r[8])+'</div>':'')+'</article>'}).join("")||'<div class="finder-empty">Keine passenden Einträge gefunden.</div>';
+}
+function setMode(m){mode=m;byId("finder-mode-summits").classList.toggle("is-active",m==="summits");byId("finder-mode-routes").classList.toggle("is-active",m==="routes");byId("finder-route-filters").hidden=m!=="routes";byId("finder-mode-hint").textContent=m==="routes"?"Routenfilter: Bei Wertebereichen wird für die Suche immer der obere Wert verwendet. Fehlende Angaben gelten nicht als Treffer.":"Dein ursprünglicher Excel-Gipfelbestand mit 52 Einträgen. Ungeklärte Sonderfälle bleiben sichtbar.";render()}
+function init(){var root=byId("finder-view");if(!root||root.dataset.ready)return;root.dataset.ready="1";renderRegions();byId("finder-regions").addEventListener("click",function(e){var b=e.target.closest("[data-region]");if(!b)return;var r=b.dataset.region;regions=regions.indexOf(r)>=0?regions.filter(function(x){return x!==r}):regions.concat([r]);renderRegions();render()});byId("finder-mode-summits").addEventListener("click",function(){setMode("summits")});byId("finder-mode-routes").addEventListener("click",function(){setMode("routes")});["finder-query","finder-min-height","finder-max-height","finder-max-distance","finder-max-ascent","finder-sort"].forEach(function(id){byId(id).addEventListener("input",function(){if(id==="finder-sort")sort=byId(id).value;render()})});byId("finder-reset").addEventListener("click",function(){["finder-query","finder-min-height","finder-max-height","finder-max-distance","finder-max-ascent"].forEach(function(id){byId(id).value=""});regions=["Osttirol","Oberkärnten"];sort="height";byId("finder-sort").value="height";renderRegions();render()});setMode("summits")}
+window.renderFinderView=function(){init();render()};
+document.addEventListener("DOMContentLoaded",init);
+})();
