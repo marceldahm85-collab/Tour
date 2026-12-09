@@ -372,11 +372,12 @@
       <div class="finder-filter-grid">
         <label class="finder-field">Höhe ab (m)<input id="finder-min-height" type="number" min="0" inputmode="numeric"></label>
         <label class="finder-field">Höhe bis (m)<input id="finder-max-height" type="number" min="0" inputmode="numeric"></label>
-        <label class="finder-field">Max. Strecke (km)<input id="finder-max-distance" type="number" min="0" step="0.1" inputmode="decimal"></label>
-        <label class="finder-field">Max. Aufstieg (hm)<input id="finder-max-ascent" type="number" min="0" inputmode="numeric"></label>
+        <div id="finder-route-filters" class="finder-route-filters">
+          <label class="finder-field">Max. Strecke (km)<input id="finder-max-distance" type="number" min="0" step="0.1" inputmode="decimal"></label>
+          <label class="finder-field">Max. Aufstieg (hm)<input id="finder-max-ascent" type="number" min="0" inputmode="numeric"></label>
+        </div>
         <label class="finder-field">Sortierung<select id="finder-sort"><option value="height">Höhe: hoch zuerst</option><option value="distance">Strecke: kurz zuerst</option><option value="ascent">Aufstieg: gering zuerst</option><option value="time">Gehzeit: kurz zuerst</option></select></label>
       </div>
-      <div id="finder-route-filters" hidden></div>
       <div class="finder-actions"><span id="finder-count" class="finder-count">52 Einträge</span><button id="finder-reset" class="finder-reset" type="button">Filter zurücksetzen</button></div>
       <div id="finder-mode-hint" class="finder-hint">Dein ursprünglicher Excel-Gipfelbestand.</div>
     </div>
