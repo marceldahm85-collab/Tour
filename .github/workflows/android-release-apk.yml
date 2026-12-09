@@ -11,6 +11,8 @@ on:
       - "fonts.css"
       - "theme-editor-unified.js"
       - "app-main-20261019.js"
+      - "finder-view.js"
+      - "finder-view.css"
       - "app-core.js"
       - ".github/workflows/android-release-apk.yml"
       - "index.html"
@@ -99,6 +101,7 @@ jobs:
             exit 1
           fi
           node --check app-main-20261019.js
+          node --check finder-view.js
           node --check pdf-magazine.js
           node --check android-backup-bridge.js
           node --check android-gallery-photos.js
