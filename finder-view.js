@@ -54,6 +54,21 @@ var records=[
 ["Y-Weg-Alternative: Zietenkopf","Osttirol",2483,14.5,1080,330,"rot / schwarz","Zwischenberger Sattel","Ursprungseintrag aus Oberkärnten; Region korrigiert"],
 ["Zellinkopf","Oberkärnten",2597,9,900,330,"rot / schwarz","Marterle",""]
 ];
+
+var summitProfiles={
+ "Petzeck":{
+  group:"Schobergruppe",profileStatus:"Quellengeprüft",
+  description:"Höchster Gipfel der Schobergruppe. Der offizielle Osttirol-Tourismus-Eintrag beschreibt den Anstieg über die Niedere Seescharte und die Wangenitzseehütte.",
+  sources:[
+   {label:"Osttirol Tourismus – Petzeck",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/petzeck"},
+   {label:"Rother – Wangenitzseehütte und Petzeck",url:"https://rother.app/trip/247208?lang=de"}
+  ],
+  routes:[
+   {name:"Seichenbrunn – Niedere Seescharte – Wangenitzseehütte – Petzeck",start:"Parkplatz Seichenbrunn",distance:16.6,ascent:1690,descent:137,total:600,up:360,down:240,difficulty:"Schwer",type:"Hin- und Rückweg",description:"Über den markierten Steig zur Niederen Seescharte und weiter zur Wangenitzseehütte. Von dort über den markierten Gipfelanstieg zum Petzeck.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/petzeck"},
+   {name:"Zustieg über Roaner Alm – Wangenitzseehütte – Petzeck",start:"Roaner Alm",distance:null,ascent:null,descent:null,total:null,up:null,down:null,difficulty:"Nicht verfügbar",type:"Hin- und Rückweg / Zustiegsvariante",description:"Als alternativer Zustieg zur Wangenitzseehütte beschrieben. Ab der Hütte folgt der Gipfelanstieg über den gemeinsamen Weg. Für diese Variante liegen in der Quelle keine belastbaren Gesamtwerte für Strecke, Höhenmeter und Zeit vor.",source:"Rother",url:"https://rother.app/trip/247208?lang=de"}
+  ]
+ }
+};
 var summitCoords=[
  ["Alkuser Rotspitze","Osttirol",3053,46.917222,12.731389],
  ["Hochschober","Osttirol",3242,46.942500,12.698333],
@@ -82,9 +97,22 @@ function render(){
 var host=byId("finder-results");if(!host)return;
 var rows=getRows();
 byId("finder-count").textContent=rows.length+" "+(mode==="routes"?"Routenvorschläge":"Gipfel-/Zieleinträge");
-host.innerHTML=rows.map(function(r){return '<article class="finder-result-card"><div class="finder-result-head"><div><strong>'+esc(r[0])+'</strong><small>'+esc(r[1])+' · '+val(r[2],"m")+'</small></div><span>Excel</span></div><div class="finder-metrics"><div><small>Strecke</small><b>'+val(r[3],"km")+'</b></div><div><small>Aufstieg</small><b>'+val(r[4],"hm")+'</b></div><div><small>Gehzeit</small><b>'+time(r[5])+'</b></div></div><div class="finder-meta">'+esc(r[6]||"Schwierigkeit nicht verfügbar")+' · Start: '+esc(r[7]||"Nicht verfügbar")+'</div>'+(r[8]?'<div class="finder-note">'+esc(r[8])+'</div>':'')+'</article>'}).join("")||'<div class="finder-empty">Keine passenden Einträge gefunden.</div>';
+host.innerHTML=rows.map(function(r){return '<article class="finder-result-card"><div class="finder-result-head"><div><strong>'+esc(r[0])+'</strong><small>'+esc(r[1])+' · '+val(r[2],"m")+'</small></div><span>Excel</span></div><div class="finder-metrics"><div><small>Strecke</small><b>'+val(r[3],"km")+'</b></div><div><small>Aufstieg</small><b>'+val(r[4],"hm")+'</b></div><div><small>Gehzeit</small><b>'+time(r[5])+'</b></div></div><div class="finder-meta">'+esc(r[6]||"Schwierigkeit nicht verfügbar")+' · Start: '+esc(r[7]||"Nicht verfügbar")+'</div>'+(r[8]?'<div class="finder-note">'+esc(r[8])+'</div>':'')+'<button type="button" class="finder-profile-btn" data-profile="'+esc(r[0])+'">Gipfelprofil &amp; Aufstiegsrouten ansehen</button></article>'}).join("")||'<div class="finder-empty">Keine passenden Einträge gefunden.</div>';
 updateFinderMap(rows);
 }
+
+function renderProfile(name){
+ var profile=summitProfiles[name],record=records.find(function(r){return r[0]===name;});
+ var panel=byId("finder-profile-panel");
+ if(!panel){panel=document.createElement("section");panel.id="finder-profile-panel";panel.className="finder-panel finder-profile-panel";var shell=document.querySelector("#finder-view .finder-shell");shell.insertBefore(panel,byId("finder-results"));}
+ if(!record)return;
+ var routes=profile&&profile.routes?profile.routes:[{name:"Ausgangsroute aus Excel",start:record[7],distance:record[3],ascent:record[4],descent:null,total:record[5],difficulty:record[6],type:"Nicht näher klassifiziert",description:"Diese Angaben stammen aus dem ursprünglichen Excel-Ausgangsbestand. Sie sind noch nicht unabhängig quellengeprüft.",source:"Excel-Ausgangsliste",url:null}];
+ var status=profile?profile.profileStatus:"Basisprofil · Quellenprüfung ausständig";
+ var group=profile&&profile.group?profile.group:"Noch nicht verifiziert";
+ panel.innerHTML='<div class="finder-profile-head"><div><div class="finder-panel-title">Gipfelprofil</div><h3>'+esc(name)+'</h3><div class="finder-profile-sub">'+esc(record[1])+' · '+val(record[2],"m")+' · '+esc(group)+'</div></div><button type="button" class="finder-profile-close" aria-label="Profil schließen">✕</button></div><div class="finder-profile-status">'+esc(status)+'</div>'+(profile&&profile.description?'<p class="finder-profile-description">'+esc(profile.description)+'</p>':'<p class="finder-profile-description">Die ursprünglichen Angaben bleiben erhalten. Weitere Gipfelgruppen, Koordinaten und Quellen werden erst nach Einzelprüfung ergänzt.</p>')+'<div class="finder-panel-title finder-profile-routes-title">Aufstiegsrouten ('+routes.length+')</div>'+routes.map(function(rt,i){return '<article class="finder-route-card"><div class="finder-route-title"><b>'+esc(rt.name)+'</b><span>Route '+(i+1)+'</span></div><div class="finder-route-start">Start: '+esc(rt.start||"Nicht verfügbar")+'</div><div class="finder-metrics"><div><small>Strecke</small><b>'+val(rt.distance,"km")+'</b></div><div><small>Aufstieg</small><b>'+val(rt.ascent,"hm")+'</b></div><div><small>Gehzeit</small><b>'+time(rt.total)+'</b></div></div><div class="finder-meta">Abstieg: '+val(rt.descent,"hm")+' · '+esc(rt.difficulty||"Schwierigkeit nicht verfügbar")+'</div><div class="finder-meta">'+esc(rt.type||"Routenart nicht verfügbar")+(rt.up!=null?' · Aufstieg '+time(rt.up):'')+(rt.down!=null?' · Abstieg '+time(rt.down):'')+'</div><p class="finder-profile-description">'+esc(rt.description||"Keine weitere Routenbeschreibung verfügbar.")+'</p><div class="finder-source-label">Quelle: '+esc(rt.source||"Nicht verfügbar")+(rt.url?' · <a href="'+esc(rt.url)+'" target="_blank" rel="noopener">Quelle öffnen</a>':'')+'</div></article>'}).join("")+(profile&&profile.sources?'<div class="finder-profile-sources"><b>Weitere Profilquellen</b>'+profile.sources.map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.label)+'</a>'}).join("")+'</div>':'')+'<div class="finder-note">Werte „Nicht verfügbar“ werden bewusst nicht geschätzt und zählen bei numerischen Filtern nicht als Treffer.</div>';
+ panel.hidden=false;panel.scrollIntoView({behavior:"smooth",block:"start"});
+}
+function closeProfile(){var panel=byId("finder-profile-panel");if(panel)panel.hidden=true;}
 function loadFinderLeaflet(){
 if(window.L&&typeof window.L.map==="function")return Promise.resolve();
 if(mapLoadPromise)return mapLoadPromise;
@@ -134,7 +162,7 @@ btn.setAttribute("aria-expanded",mapExpanded?"true":"false");
 if(mapExpanded)openFinderMap();
 }
 function setMode(m){mode=m;byId("finder-mode-summits").classList.toggle("is-active",m==="summits");byId("finder-mode-routes").classList.toggle("is-active",m==="routes");byId("finder-route-filters").hidden=m!=="routes";byId("finder-mode-hint").textContent=m==="routes"?"Routenfilter: Bei Wertebereichen wird für die Suche immer der obere Wert verwendet. Fehlende Angaben gelten nicht als Treffer.":"Dein ursprünglicher Excel-Gipfelbestand mit 52 Einträgen. Ungeklärte Sonderfälle bleiben sichtbar.";render()}
-function init(){var root=byId("finder-view");if(!root||root.dataset.ready)return;root.dataset.ready="1";renderRegions();byId("finder-regions").addEventListener("click",function(e){var b=e.target.closest("[data-region]");if(!b)return;var r=b.dataset.region;regions=regions.indexOf(r)>=0?regions.filter(function(x){return x!==r}):regions.concat([r]);renderRegions();render()});byId("finder-mode-summits").addEventListener("click",function(){setMode("summits");if(mapExpanded)openFinderMap()});byId("finder-mode-routes").addEventListener("click",function(){setMode("routes")});["finder-query","finder-min-height","finder-max-height","finder-max-distance","finder-max-ascent","finder-sort"].forEach(function(id){byId(id).addEventListener("input",function(){if(id==="finder-sort")sort=byId(id).value;render()})});byId("finder-map-toggle").addEventListener("click",toggleFinderMap);byId("finder-reset").addEventListener("click",function(){["finder-query","finder-min-height","finder-max-height","finder-max-distance","finder-max-ascent"].forEach(function(id){byId(id).value=""});regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"];sort="height";byId("finder-sort").value="height";renderRegions();render()});setMode("summits")}
+function init(){var root=byId("finder-view");if(!root||root.dataset.ready)return;root.dataset.ready="1";var resultHost=byId("finder-results");resultHost.addEventListener("click",function(e){var b=e.target.closest("[data-profile]");if(b)renderProfile(b.getAttribute("data-profile"));});var shell=byId("finder-view").querySelector(".finder-shell");shell.addEventListener("click",function(e){if(e.target.closest(".finder-profile-close"))closeProfile();});renderRegions();byId("finder-regions").addEventListener("click",function(e){var b=e.target.closest("[data-region]");if(!b)return;var r=b.dataset.region;regions=regions.indexOf(r)>=0?regions.filter(function(x){return x!==r}):regions.concat([r]);renderRegions();render()});byId("finder-mode-summits").addEventListener("click",function(){setMode("summits");if(mapExpanded)openFinderMap()});byId("finder-mode-routes").addEventListener("click",function(){setMode("routes")});["finder-query","finder-min-height","finder-max-height","finder-max-distance","finder-max-ascent","finder-sort"].forEach(function(id){byId(id).addEventListener("input",function(){if(id==="finder-sort")sort=byId(id).value;render()})});byId("finder-map-toggle").addEventListener("click",toggleFinderMap);byId("finder-reset").addEventListener("click",function(){["finder-query","finder-min-height","finder-max-height","finder-max-distance","finder-max-ascent"].forEach(function(id){byId(id).value=""});regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"];sort="height";byId("finder-sort").value="height";renderRegions();render()});setMode("summits")}
 window.renderFinderView=function(){init();render();if(mapExpanded)openFinderMap()};
 document.addEventListener("DOMContentLoaded",init);
 })();
