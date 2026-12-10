@@ -277,6 +277,21 @@ var summitProfiles={
   ]
  },
 
+
+ "Muntanitz (Großer)":{
+  group:"Granatspitzgruppe",profileStatus:"Zwei getrennte Varianten · Hüttenanstieg und Gesamttour",
+  description:"Der Große Muntanitz (3.232 m) ist der höchste Gipfel der Granatspitzgruppe. Der Normalweg führt von der Sudetendeutschen Hütte über die Wellachköpfe und den Kleinen Muntanitz zum Gipfel. Auf der Nordseite des Kleinen Muntanitz liegt eine steile, mit Stahlseil gesicherte Schlüsselstelle. Die kurze Hüttenvariante und die lange Gesamttour ab Glanz sind getrennt erfasst.",
+  sources:[
+   {label:"3000er Osttirol – Großer und Kleiner Muntanitz",url:"https://3000er-osttirol.at/granatspitzgruppe-touren/muntanitz"},
+   {label:"Sudetendeutsche Hütte – Gipfeltouren und Zustiege",url:"https://www.sudetendeutschehuette.com/dem-berg-entgegn"}
+  ],
+  routes:[
+   {name:"Parkplatz Glanz – Äußere Steiner Alm – Sudetendeutsche Hütte – Wellachköpfe – Kleiner Muntanitz – Großer Muntanitz – zurück",start:"Wanderparkplatz Glanz bei Matrei",distance:24.4,ascent:1690,descent:1690,total:600,up:340,down:260,difficulty:"Schwer · alpine Bergtour mit seilversicherter Schlüsselstelle",type:"Gesamttour ab Talparkplatz · Hin- und Rückweg",description:"Vom Parkplatz Glanz über die Äußere Steiner Alm zur Sudetendeutschen Hütte. Weiter über das Hochplateau und den Muntanitzkamm zu den Wellachköpfen und zum Kleinen Muntanitz. Auf dessen Nordseite folgt eine steile, etwa 8–10 m hohe, mit Stahlseil gesicherte Passage; danach über die Scharte zum Großen Muntanitz. Rückweg über denselben Weg. 3000er Osttirol nennt 24,4 km, 1.690 hm und 10:00 h gesamt (5:40 h Aufstieg, 4:20 h Abstieg).",
+    source:"3000er Osttirol",url:"https://3000er-osttirol.at/granatspitzgruppe-touren/muntanitz"},
+   {name:"Sudetendeutsche Hütte – Wellachköpfe – Kleiner Muntanitz – Großer Muntanitz – zurück",start:"Sudetendeutsche Hütte (2.656 m)",distance:3.7,ascent:690,descent:null,total:150,up:null,down:null,difficulty:"Schwer · alpine Bergtour mit seilversicherter Schlüsselstelle",type:"Hütten-Gipfeltour · Hin- und Rückweg",description:"Kurzer Gipfelanstieg ab der Sudetendeutschen Hütte über die Wellachköpfe und den Kleinen Muntanitz. Auf der Nordseite des Kleinen Muntanitz muss die steile, mit Stahlseil gesicherte Passage überwunden werden. Die Hüttenwebsite nennt 3,7 km, 690 hm und ca. 2:30 h. Die Zustiegszeit zur Hütte ist nicht enthalten.",
+    source:"Sudetendeutsche Hütte",url:"https://www.sudetendeutschehuette.com/dem-berg-entgegn"}
+  ]
+ },
 };
 var summitCoords=[
  ["Alkuser Rotspitze","Osttirol",3053,46.917222,12.731389],
