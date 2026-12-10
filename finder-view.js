@@ -1694,7 +1694,7 @@ var summitProfiles={
     "sources": [
       {
         "label": "Gemeinde Nikolsdorf – Gemeindezeitung, November 2025 (Zietenkopf)",
-        "url": "https://www.nikolsdorf.at/"
+        "url": "https://www.nikolsdorf.at/media/gemeindezeitung/Ausgabe_10_GZ_Nikolsdorf_100er_copy_2.pdf#page=49"
       }
     ],
     "routes": [
@@ -1711,7 +1711,7 @@ var summitProfiles={
         "type": "Einfacher Anstieg; Rückweg nicht in den Quelldaten enthalten",
         "description": "Vom Kollnighof auf der Forststraße etwa 100 m westwärts, über Wiese und Wald zum Girstner-Moos-Hüttl und weiter zur Straganzhütte (1.870 m). Anschließend nordostwärts oberhalb der Waldgrenze zum Damertörl (2.319 m) und über den Grat zum Zietenkopf (2.483 m). Die Gemeindezeitung nennt 4,8 km, 1.214 hm Aufstieg und 3:30 h Gehzeit (SAC-Norm). Sie weist 0 hm Abstieg aus, da nur der Anstieg zum Gipfel beschrieben wird; Rückwegstrecke, Abstiegs-Höhenmeter und Rückwegzeit sind nicht angegeben.",
         "source": "Gemeindezeitung Nikolsdorf, November 2025",
-        "url": "https://www.nikolsdorf.at/"
+        "url": "https://www.nikolsdorf.at/media/gemeindezeitung/Ausgabe_10_GZ_Nikolsdorf_100er_copy_2.pdf#page=49"
       }
     ]
   }
