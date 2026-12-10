@@ -13,8 +13,8 @@ android {
         applicationId = "at.marcel.bergtouren"
         minSdk = 26
         targetSdk = 35
-        versionCode = 96
-        versionName = "0.8.71"
+        versionCode = 97
+        versionName = "0.8.72"
         buildConfigField(
             "String",
             "WEB_APP_URL",

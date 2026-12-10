@@ -1658,6 +1658,34 @@ var summitProfiles={
         "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/polinik-2-332-m-gs-n18/"
       }
     ]
+  },
+  "Creta di Cianevate (Kellerspitzen)": {
+    "group": "Karnischer Hauptkamm",
+    "profileStatus": "Quellengeprüft · sehr schwierige, exponierte Route",
+    "description": "Die Route führt vom Plöckenpass über Weg 171 zur Creta di Cianevate (Kellerspitzen). Die Ausgangsliste führt den Gipfel mit 2.774 m; die verwendete Routenseite nennt 2.769 m. Der Listenwert bleibt unverändert. Die Quelle stuft den Weg als sehr schwierig ein und beschreibt ausgesetzte, steile Passagen mit mehreren seilversicherten Abschnitten. Ihre Zustandsbeschreibung und Bilddokumentation stammen aus 2018; der aktuelle Zustand der Sicherungen ist damit nicht bestätigt. Die angegebenen 1.409 Höhenmeter und 4:50 Stunden beziehen sich auf den dokumentierten Anstieg. Eine belastbare Rückwegzeit, Abstiegs-Höhenmeter und Streckenlänge sind in dieser Quelle nicht ausgewiesen und werden nicht ergänzt.",
+    "sources": [
+      {
+        "label": "Hike.uno – Plöckenpass: Creta della Chianevate / Kellerspitzen, Weg 171",
+        "url": "https://www.hike.uno/hiking_tour/plockenpass_creta_della_chianevate___kellerspitzen_path_171/27/3063/7247"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Plöckenpass – Weg 171 – Creta di Cianevate / Kellerspitzen",
+        "start": "Plöckenpass (1.360 m)",
+        "distance": null,
+        "ascent": 1409,
+        "descent": null,
+        "total": null,
+        "up": 290,
+        "down": null,
+        "difficulty": "Sehr schwierig · ausgesetzt · seilversichert",
+        "type": "Dokumentierter Gipfelanstieg · Rückwegwerte nicht ausgewiesen",
+        "description": "Vom Plöckenpass auf Weg 171 über steile und ausgesetzte Passagen Richtung Kellerspitzen. Laut Quelle sind mehrere Abschnitte mit Stahlseilen gesichert; Helm und Klettersteigset werden in der Tourenbeschreibung als Ausrüstung genannt. Die 4:50 Stunden sind die angegebene Gehzeit zum Gipfel, keine bestätigte Gesamtzeit für Hin- und Rückweg. Die Zustandsbeschreibung der Sicherungen bezieht sich auf den Stand der Quelle aus 2018; vor einer Begehung ist der aktuelle Zustand eigenständig zu prüfen.",
+        "source": "Hike.uno",
+        "url": "https://www.hike.uno/hiking_tour/plockenpass_creta_della_chianevate___kellerspitzen_path_171/27/3063/7247"
+      }
+    ]
   }
 };
 var summitCoords=[
