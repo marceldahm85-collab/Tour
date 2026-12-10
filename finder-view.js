@@ -1,4 +1,4 @@
-// Version 0.8.75: Osttirol 3000er control catalog; unknown route data remains null.
+// Version 0.8.79: Osttirol 3000er control catalog; unknown route data remains null.
 (function(){
 "use strict";
 var records=[
@@ -58,7 +58,7 @@ var records=[
 ["Toblacher Pfannhorn","Osttirol",2663,9.8,1020,270,"rot","Parkplatz Kalkstein","Tourentitel 2.663 m; höchster Punkt laut Quelle 2.650 m"],
 ["Hochgrabe","Osttirol",2951,11.2,1080,390,"rot","Parkplatz Volkzeiner Hütte","Tourentitel 2.951 m; höchster Punkt laut Quelle 2.925 m"],
 ["Marchkinkele","Osttirol",2545,9.2,900,240,"rot","Parkplatz Kalkstein",""],
-["Großer Leppleskofel","Osttirol",2881,3.8,440,120,"rot","Jausenstation Mooseralm","Zustieg ab Bergstation Mooserberg"],
+["Großer Leppleskofel","Osttirol",2811,3.8,440,120,"rot","Jausenstation Mooseralm","Gipfelhöhe 2.811 m laut topografischer Karte; Osttirol-Wanderseite nennt abweichend 2.881 m."],
 ["Südl. Gridenkarkopf","Osttirol",3031,null,null,null,"Nicht verfügbar","Nicht verfügbar","3000er-Verzeichnis · Gipfelhöhe 3031 m · Aufstiegsroute noch nicht geprüft","Schobergruppe"],
 ["Tschadinhorn","Osttirol",3017,null,null,null,"Nicht verfügbar","Nicht verfügbar","3000er-Verzeichnis · Gipfelhöhe 3017 m · Aufstiegsroute noch nicht geprüft","Schobergruppe"],
 ["Ruiskopf","Osttirol",3090,null,null,null,"Nicht verfügbar","Nicht verfügbar","3000er-Verzeichnis · Gipfelhöhe 3090 m · Aufstiegsroute noch nicht geprüft","Schobergruppe"],
