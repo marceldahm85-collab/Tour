@@ -1622,6 +1622,42 @@ var summitProfiles={
         "url": "https://www.nassfeld.at/de/Tour/Reisskofel-2371-m_t_35069"
       }
     ]
+  },
+  "Untere Valentinalm / Gailtaler Polinik": {
+    "group": "Gailtaler Alpen",
+    "profileStatus": "ÖAV-Routenbeschreibung · Kennwerte mit Quellenabweichungen",
+    "description": "Der Gailtaler Polinik (2.332 m) wird vom Plöckenhaus über das Angerbachtal, den Grünsee, die Spielbodenalmen und das Spielbodentörl bestiegen. Der Schlussanstieg folgt dem Südostgrat; dort wird das Gelände felsig und geröllig. Trittsicherheit und Schwindelfreiheit sind am Gipfelgrat erforderlich. Die Quellen weichen bei Strecke und Höhenmetern voneinander ab; die Tourdaten der regionalen Wanderplattform werden deshalb als konkrete Routendaten angezeigt und die Abweichung ausdrücklich dokumentiert.",
+    "sources": [
+      {
+        "label": "ÖAV Obergailtal-Lesachtal – Polinik von Süden",
+        "url": "https://www.oeav-obergailtal.at/2024/02/18/polinik-von-sueden/"
+      },
+      {
+        "label": "Österreichs Wanderdörfer – Polinik (2.332 m), GS_N18",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/polinik-2-332-m-gs-n18/"
+      },
+      {
+        "label": "Alpenverein Villach – Tourenbericht Gailtaler Polinik",
+        "url": "https://www.alpenverein.at/villach/alben/2023gal/2023_10_08_gailtaler-polinik/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Plöckenhaus – Grünsee – Spielbodenalm – Spielbodentörl – Gailtaler Polinik",
+        "start": "Plöckenhaus (1.244 m)",
+        "distance": 9.74,
+        "ascent": 1131,
+        "descent": 1131,
+        "total": 348,
+        "up": 180,
+        "down": null,
+        "difficulty": "Mittel bis anspruchsvoll",
+        "type": "Hin- und Rückweg · gleicher Weg",
+        "description": "Vom Plöckenhaus durch das Angerbachtal am Grünsee vorbei und über die Untere sowie Obere Spielbodenalm zum Spielbodentörl. Von dort über den Südostgrat zum Gipfel; der letzte Abschnitt ist felsig und geröllig. Die regionale Tourenplattform nennt 9,74 km, 1.131 hm im Auf- und Abstieg und 5,8 Stunden Gesamtzeit. Der ÖAV nennt für den Aufstieg rund 3 Stunden und 1.021 hm; ein weiterer ÖAV-Tourenbericht nennt ca. 10,5 km und 1.100 hm. Die Quellenwerte sind nicht identisch und bleiben deshalb als Quellenabweichung sichtbar.",
+        "source": "Österreichs Wanderdörfer / ÖAV",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/polinik-2-332-m-gs-n18/"
+      }
+    ]
   }
 };
 var summitCoords=[
