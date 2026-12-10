@@ -192,7 +192,62 @@ var summitProfiles={
   routes:[
    {name:"Neue Sajathütte – Schernerskopf – Kreuzspitze",start:"Neue Sajathütte (2.600 m)",distance:null,ascent:560,descent:560,total:210,up:150,down:90,difficulty:"Sehr anspruchsvoll · versicherter Kamin, Klettersteig A/B",type:"Hin- und Rückweg",description:"Von der Sajathütte etwa 30 Minuten zum Einstieg im nördlichen Sajatkar, vorbei am Knappenloch zum Schernerskopf. Ein rund 80 m langer Kamin ist durchgehend mit Stahlseilen versichert; anschließend über steilen, steinigen Hang zum Gipfel. Die Sajathütte nennt rund 2 Stunden Aufstieg; eine lokale Tourenbeschreibung nennt 2 bis 2:30 Stunden hinauf, etwa 1:30 Stunden zurück und rund 560 hm ab Hütte. Die Streckenlänge ist nicht veröffentlicht.",source:"Sajathütte / Hinterbichl",url:"https://www.sajathuette.at/kreuzspitze-3164-m/"}
   ]
- }
+ },
+
+ "Nussingkogel":{
+  group:"Granatspitzgruppe · Muntanitzkamm",profileStatus:"Zwei getrennte Süd-Anstiege · unterschiedliche Quellenwerte",
+  description:"Der Nussingkogel (2.989 m) wird von Süden über die Steiner Alm erreicht. Die Routen verlaufen ab der Alm teilweise weglos über steile Grashänge und anschließend über einen zunehmend scharfen, stellenweise ausgesetzten Grat am Trigenköpfl vorbei. Die beiden dokumentierten Startvarianten und ihre Werte werden getrennt geführt; die Höhenangabe 2.989 m aus der Gipfelliste bleibt maßgeblich.",
+  sources:[
+   {label:"Nature Classic – Nussingkogel ab Glanz",url:"https://www.nature-classic.at/tourenbuch/aktuell/1601-nussingkogel-granatspitzgruppe-2.html"},
+   {label:"Bergfex – Nussingkogel ab Äußerer Steiner Alm",url:"https://www.bergfex.com/sommer/tirol/touren/hochtour/2553773,nussingkogel-2991m-matrei-in-osttirol-tirol/"},
+   {label:"Alpintouren – Von Stein auf den Nussingkogel",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_18752.html"}
+  ],
+  routes:[
+   {name:"Glanz – Edelweißwiese – Äußere Steiner Alm – Südkamm – Trigenköpfl – Nussingkogel",start:"Parkplatz Glanz (ca. 1.520 m)",distance:null,ascent:1500,descent:null,total:null,up:null,down:null,difficulty:"Schwer / weglos",type:"Südroute ab Glanz · Werte teilweise nicht veröffentlicht",description:"Über Glanzer Berg und Edelweißwiese zur Äußeren Steiner Alm, anschließend über den Südkamm und das Trigenköpfl zum Gipfel. Nature Classic nennt rund 1.500 hm Aufstieg, veröffentlicht aber keine belastbare Streckenlänge oder Gehzeit. Der untere Teil ist stellenweise steil und weglos; der obere Kamm wird zunehmend scharf.",source:"Nature Classic",url:"https://www.nature-classic.at/tourenbuch/aktuell/1601-nussingkogel-granatspitzgruppe-2.html"},
+   {name:"Äußere Steiner Alm – Südkamm – Trigenköpfl – Nussingkogel – zurück",start:"Äußere Steiner Alm (ca. 1.908 m)",distance:11.84,ascent:1161,descent:null,total:302,up:null,down:null,difficulty:"Mittel (Bergfex)",type:"Hin- und Rückweg · Drittanbieterwerte",description:"Ab der Äußeren Steiner Alm zunächst Richtung Innere Steiner Alm, dann weglos über markierte Grasrücken und einen steinigen Rücken zum Gipfel; Rückweg über den Aufstiegsweg. Bergfex nennt 11,84 km, 1.161 hm Aufstieg und 5:02 h Gesamtzeit. Die Bergfex-Überschrift nennt 2.991 m, die Wegpunkte und die Gipfelliste 2.989 m; die Gipfelhöhe wird daher nicht geändert. Die Quelle weist ausdrücklich auf Schwindelfreiheit und Kondition hin.",source:"Bergfex",url:"https://www.bergfex.com/sommer/tirol/touren/hochtour/2553773,nussingkogel-2991m-matrei-in-osttirol-tirol/"}
+  ]
+ },
+ "Schleinitz":{
+  group:"Schobergruppe",profileStatus:"Offizielle Tourendaten · Bergbahn-Zustieg getrennt",
+  description:"Der aussichtsreiche Gipfel wird üblicherweise von Zettersfeld über Steinermandl, Goiselemandl-Nähe und die Neualplseen erreicht. Die offizielle Tourenbeschreibung nennt 2.905 m, während der ursprüngliche Gipfellistenwert 2.904 m beträgt; der Listenwert bleibt unverändert. Die Auffahrt mit Gondel und Sessellift ist vom eigentlichen Fußweg zu unterscheiden.",
+  sources:[
+   {label:"Osttirol Tourismus – Schleinitz",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/schleinitz-5091"}
+  ],
+  routes:[
+   {name:"Steinermandl – Neualplschneid – Neualplseen – Schleinitz",start:"Bergstation Steinermandl (2.213 m)",distance:9.1,ascent:750,descent:740,total:210,up:150,down:60,difficulty:"Schwer",type:"Gipfeltour ab Bergstation · Auffahrt separat",description:"Von Steinermandl über den AV-Weg 913 in Richtung Goiselemandl und Neualplschneid zu den Neualplseen. Über Moränengelände und Blockpassagen zum Südgrat und weiter zum Gipfel. Die offizielle Gehzeit beträgt 3:30 h (2:30 h Aufstieg, 1:00 h Abstieg). Gondel und Sessellift ab Zettersfeld-Talstation sind nicht in den Gehzeitwerten enthalten.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/schleinitz-5091"}
+  ]
+ },
+ "Regenstein":{
+  group:"Deferegger Alpen",profileStatus:"Offizielle Tourendaten",
+  description:"Der Normalanstieg führt von der Blosbrücke in das Zwenewaldtal, vorbei an Zwenewaldalm und Bloshütte über den Fenstersteig zum Geigensee und weiter zum Regenstein. Die offizielle Tourenseite weist die Runde als schwere Bergtour aus.",
+  sources:[
+   {label:"Osttirol Tourismus – Regenstein 2.891 m",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-regenstein-2891m-7171"}
+  ],
+  routes:[
+   {name:"Blosbrücke – Zwenewaldalm – Bloshütte – Fenstersteig – Geigensee – Regenstein – zurück",start:"Parkplatz Blosbrücke (ca. 1.100 m)",distance:9.6,ascent:1772,descent:1772,total:720,up:420,down:300,difficulty:"Schwer",type:"Hin- und Rückweg laut Start-/Endpunktangabe",description:"Von der Blosbrücke über den Fahrweg in das Zwenewaldtal, vorbei an der Zwenewaldalm zur Bloshütte. Weiter über den Fenstersteig (Nr. 58) zum Geigensee und zum Gipfel. Die offizielle Tourenseite nennt 9,6 km, 1.772 hm im Auf- und Abstieg sowie 12:00 h Gesamtgehzeit (7:00 h Aufstieg, 5:00 h Abstieg).",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-regenstein-2891m-7171"}
+  ]
+ },
+ "Weiße Spitze":{
+  group:"Villgrater Berge",profileStatus:"Offizielle Tourendaten · Endpunktangabe uneinheitlich",
+  description:"Der Anstieg führt von der Oberstalleralm über Steig Nr. 17 zur Schlötterlenke und anschließend über den Südgrat mit Blockgelände und Kletterstellen im I. Schwierigkeitsgrad zum Gipfel. Die offizielle Seite nennt 2.962 m in Titel und Beschreibung, führt in den Tourenmetadaten aber 2.935 m als höchsten Punkt; der ursprüngliche Gipfellistenwert 2.962 m bleibt erhalten. Die Quellseite nennt einen Gipfel-Endpunkt und zugleich Abstiegswerte, weshalb der Rundwegstatus nicht als gesichert dargestellt wird.",
+  sources:[
+   {label:"Osttirol Tourismus – Weiße Spitze 2.962 m",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-weisse-spitze-2962m-4865"}
+  ],
+  routes:[
+   {name:"Oberstalleralm – Schlötterlenke – Südgrat – Weiße Spitze",start:"Parkplatz Oberstalleralm (ca. 1.670 m)",distance:9.3,ascent:1260,descent:1240,total:420,up:240,down:180,difficulty:"Schwer / I",type:"Offizielle Tourendaten · Endpunkt laut Quelle: Gipfel",description:"Über den steilen Steig Nr. 17 durch Wald und Almwiesen zur Schlötterlenke (ca. 2.700 m). Weiter über den Südgrat, zunächst breit, dann über eine sperrende Felsplatte und Blockgelände. Im oberen schmalen Gratabschnitt sind Kletterstellen im I. Grad zu bewältigen. Die Quelle nennt 7:00 h gesamt (4:00 h Aufstieg, 3:00 h Abstieg), 9,3 km sowie 1.260 hm bergauf und 1.240 hm bergab; wegen der gleichzeitig angegebenen Gipfel-Endpunktangabe wird der Rückwegstatus nicht als eindeutig bestätigt.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-weisse-spitze-2962m-4865"}
+  ]
+ },
+ "Zopetspitze":{
+  group:"Venedigergruppe",profileStatus:"Offizielle Tourendaten · hochalpine Gipfelpassage",
+  description:"Von der Eisseehütte führt der markierte Weg zunächst zur Zopetscharte. Danach geht es auf der anderen Gratseite in Richtung Johannishütte, bevor der markierte Weg verlassen und über rund 200 Höhenmeter steil zum Gipfel aufgestiegen wird. Die Gipfelpassage ist schwer zu finden und verläuft im unmarkierten hochalpinen Gelände; die Tourismusquelle empfiehlt bei fehlender Erfahrung ausdrücklich eine Bergführerin oder einen Bergführer.",
+  sources:[
+   {label:"Osttirol Tourismus – Zopetspitze 3.198 m",url:"https://www.osttirol.com/en/active-outdoor/hiking/detail/zopetspitze-3198m"}
+  ],
+  routes:[
+   {name:"Eisseehütte – Zopetscharte – Gratweg Richtung Johannishütte – Zopetspitze – zurück",start:"Eisseehütte (2.521 m)",distance:4.67,ascent:710,descent:710,total:255,up:150,down:105,difficulty:"Schwer / weglos",type:"Hin- und Rückweg laut Start-/Endpunktangabe",description:"Von der Eisseehütte auf markiertem Weg zur Zopetscharte und auf der anderen Seite am Gratweg Richtung Johannishütte absteigen. Anschließend den markierten Weg verlassen und über eine steile, etwa 200 m hohe Passage zum Gipfel aufsteigen. Die Quelle nennt 4,67 km, 710 hm im Auf- und Abstieg sowie 4:15 h Gesamtgehzeit (2:30 h Aufstieg, 1:45 h Abstieg). Der Einstieg zur Gipfelpassage ist schwer zu erkennen; nur mit entsprechender hochalpiner Erfahrung oder Bergführung.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/en/active-outdoor/hiking/detail/zopetspitze-3198m"}
+  ]
+ },
+
 };
 var summitCoords=[
  ["Alkuser Rotspitze","Osttirol",3053,46.917222,12.731389],
