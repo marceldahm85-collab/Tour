@@ -1174,6 +1174,125 @@ var summitProfiles={
         "url": "https://www.alpenverein.at/steinnelke/berichte/2024/241012-Zellinkopf.php"
       }
     ]
+  },
+  "Ankogel (Großer)": {
+    "group": "Ankogelgruppe",
+    "profileStatus": "Quellengeprüft · hochalpine Gipfeltour",
+    "description": "Der Normalanstieg beginnt an der Bergstation der Ankogelbahn und führt über den Goslarerweg Nr. 502 und Weg Nr. 520 über das Lassacher Kees zur Radeckscharte. Über Blockhalden erreicht man den Kleinen Ankogel und anschließend über die Ostflanke den Großen Ankogel (3.252 m). Der Gipfelaufbau ist kein leichtes Gehgelände; Trittsicherheit und Schwindelfreiheit sind notwendig. Es handelt sich um eine hochalpine Tour mit Gletscher-/Firnquerung und leichten Kletterstellen.",
+    "sources": [
+      {
+        "label": "Nationalpark Hohe Tauern – Wandertipps 2024, Auf den Ankogel",
+        "url": "https://www.eggerhof-mallnitz.at/sites/default/files/anhaenge/2025/wanderfuhrernpk.pdf#page=23"
+      },
+      {
+        "label": "Ankogel Mallnitz – Gipfelwanderung Ankogel",
+        "url": "https://www.moelltaler-gletscher.at/fileadmin/resort_upload/moltaller/Content_pages/Folder/Sommerfolder_MGANK22.pdf#page=2"
+      },
+      {
+        "label": "Deine Berge – Ankogel, Koordinaten",
+        "url": "https://www.deine-berge.de/POI/Berg-Gipfel/Oesterreich/Ankogelgruppe/Hoehe-3252m/6778/Ankogel.html"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Bergstation Ankogelbahn – Lassacher Kees – Radeckscharte – Kleiner Ankogel – Großer Ankogel – zurück",
+        "start": "Bergstation Ankogelbahn",
+        "distance": 8.4,
+        "ascent": 800,
+        "descent": 800,
+        "total": 330,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer / hochalpin",
+        "type": "Hin- und Rückweg",
+        "description": "Von der Bergstation Richtung Goslarerweg Nr. 502 bis zur Abzweigung unterhalb des Lassacher Kees. Über Weg Nr. 520 und Blockhalden zur Radeckscharte, weiter zum Kleinen Ankogel und über die Ostflanke zum Hauptgipfel. Der Abstieg erfolgt auf demselben Weg. Der Nationalpark-Wanderführer nennt 8,4 km, 800 hm und 5,5 Stunden. Trittsicherheit und Schwindelfreiheit sind ausdrücklich erforderlich; die Tour ist hochalpin.",
+        "source": "Nationalpark Hohe Tauern – Wandertipps 2024",
+        "url": "https://www.eggerhof-mallnitz.at/sites/default/files/anhaenge/2025/wanderfuhrernpk.pdf#page=23"
+      }
+    ]
+  },
+  "Brennkogel": {
+    "group": "Glocknergruppe",
+    "profileStatus": "Quellengeprüft · hochalpine Bergtour",
+    "description": "Der Brennkogel (3.018 m) wird vom Hochtor-Südportal über den Hochtorsattel bestiegen. Die Route folgt zunächst dem Kelten-, Römer- und Säumerweg, anschließend über alpine Moränen- und Kammlandschaft zum Gipfel. Die Großglockner Hochalpenstraßen-Gesellschaft nennt 8,1 km, 680 Höhenmeter und 5,5 Stunden. Die Quelle gibt keine getrennte Abstiegsbilanz an; diese bleibt daher offen.",
+    "sources": [
+      {
+        "label": "Großglockner Hochalpenstraße – Wandern, Brennkogel",
+        "url": "https://www.grossglockner.at/de/naturerlebnis-grossglockner/wandern-spazieren"
+      },
+      {
+        "label": "Geofinder – Brennkogel, Gipfelkoordinaten",
+        "url": "https://geofinder.ch/12156"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Hochtor-Südportal – Hochtorsattel – Brennkogel – zurück",
+        "start": "Hochtor-Südportal",
+        "distance": 8.1,
+        "ascent": 680,
+        "descent": null,
+        "total": 330,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Hochtor-Südportal über teils stufige Abschnitte des Kelten-, Römer- und Säumer-Lehrwegs zum Hochtorsattel (2.575 m). Anschließend durch hochalpine Landschaft vorbei an Seen, Moränen und über Kämme zum Brennkogel. Die offizielle Quelle nennt 8,1 km, 680 hm und 5,5 Stunden, aber keine gesonderten Abstiegswerte. Der fehlende Wert wird nicht geschätzt.",
+        "source": "Großglockner Hochalpenstraße",
+        "url": "https://www.grossglockner.at/de/naturerlebnis-grossglockner/wandern-spazieren"
+      }
+    ]
+  },
+  "Spielmann": {
+    "group": "Glocknergruppe",
+    "profileStatus": "Quellengeprüft · zwei Routenvarianten / Hochtor-Überschreitung",
+    "description": "Der Spielmann (3.027 m) liegt auf der Grenze zwischen Kärnten und Salzburg. Der Gipfelanstieg führt vom Glocknerhaus über den Klagenfurter Jubiläumsweg in die Untere Pfandlscharte und über den zunehmend steilen Westkamm zum Gipfel. Der obere Abschnitt enthält kurze seilgesicherte Kletterstellen. Eine Verlängerung führt vom Gipfel über den Nordostkamm und die Brennkogelscharte zum Hochtor.",
+    "sources": [
+      {
+        "label": "Österreichs Wanderdörfer – Spielmann",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/spielmann/"
+      },
+      {
+        "label": "Alpenverein – Glocknerhaus, Gipfeltouren",
+        "url": "https://www.alpenverein.at/glocknerhaus/"
+      },
+      {
+        "label": "Deine Berge – Spielmann, Koordinaten",
+        "url": "https://www.deine-berge.de/POI/Berg%2C-Gipfel/Oesterreich/Glocknergruppe/Hoehe-3027m/2335/Spielmann.html"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Glocknerhaus – Untere Pfandlscharte – Spielmann – zurück",
+        "start": "Glocknerhaus",
+        "distance": 9.29,
+        "ascent": 1002,
+        "descent": 1002,
+        "total": 330,
+        "up": 180,
+        "down": 150,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Glocknerhaus auf dem Klagenfurter Jubiläumsweg (Weg Nr. 702) in die Untere Pfandlscharte. Von dort über den Westkamm, zuletzt über kurze seilgesicherte Kletterstellen, zum Gipfel. Die Quelle nennt für die Tour 9,29 km, 5,5 Stunden und 1.002 hm Aufstieg; für die Rückkehr wird derselbe Weg beschrieben. Die Abstiegs-Höhenmeter werden daher für die Hin- und Rückwegvariante mit dem Aufstieg gleichgesetzt.",
+        "source": "Österreichs Wanderdörfer",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/spielmann/"
+      },
+      {
+        "name": "Glocknerhaus – Untere Pfandlscharte – Spielmann – Brennkogelscharte – Hochtor",
+        "start": "Glocknerhaus",
+        "distance": 9.29,
+        "ascent": 1002,
+        "descent": 617,
+        "total": 330,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Punkt zu Punkt / Überschreitung",
+        "description": "Nach dem Gipfel weiter über den windgeschliffenen Nordostkamm bis unter den Kloben. Südlich des Hauptkammes am Rand des kleinen Keeses zur Brennkogelscharte und über den Kamm zum Hochtor an der Großglockner Hochalpenstraße. Die Tourenseite nennt 9,29 km, 1.002 hm Aufstieg und 617 hm Abstieg. Da die Seite auch die Rückkehr auf dem Aufstiegsweg als Grundvariante beschreibt, sind die Zahlen hier der Überschreitungsvariante zugeordnet und nicht mit der Rundtour zu vermischen.",
+        "source": "Österreichs Wanderdörfer",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/spielmann/"
+      }
+    ]
   }
 };
 var summitCoords=[
@@ -1195,7 +1314,9 @@ var summitCoords=[
  ["Mohar","Oberkärnten",2605,46.966360,12.946660],
  ["Hochtristen","Oberkärnten",2536,46.795420,13.135430],
  ["Naßfeldriegel","Oberkärnten",2236,46.784560,13.146760],
- ["Zellinkopf","Oberkärnten",2597,46.894260,12.951190]
+ ["Zellinkopf","Oberkärnten",2597,46.894260,12.951190],
+ ["Ankogel (Großer)","Oberkärnten",3252,47.051090,13.248632],
+ ["Spielmann","Oberkärnten",3027,47.092898,12.794942]
 ];
 var mode="summits",regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"],sort="height";
 var finderMap=null,finderMarkers=null,mapExpanded=true,mapLoadPromise=null;
