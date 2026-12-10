@@ -292,6 +292,18 @@ var summitProfiles={
     source:"Sudetendeutsche Hütte",url:"https://www.sudetendeutschehuette.com/dem-berg-entgegn"}
   ]
  },
+ "Umbalfälle (bis Ahrner Kopf)":{
+  group:"Venedigergruppe",profileStatus:"Zwei klar getrennte Ziele · Wasserfall-Rundweg und hochalpine Gipfeltour",
+  description:"Der ursprüngliche Excel-Eintrag bleibt unverändert. Er umfasst zwei sehr unterschiedliche Ziele ab Ströden: den leichten NaturKraftWeg zu den Umbalfällen (höchster Punkt 1.665 m) und als eigenständige, lange Bergtour den Ahrnerkopf (3.051 m). Die Kennwerte und Schwierigkeitsangaben werden nicht vermischt.",
+  sources:[
+   {label:"Osttirol Tourismus – NaturKraftWeg Umbalfälle",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/naturkraftweg-umbalfaelle"},
+   {label:"Alpintouren – Ahrnerkopf 3.051 m ab Ströden",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=26757&TourTypID=1"}
+  ],
+  routes:[
+   {name:"Parkplatz Ströden – NaturKraftWeg Umbalfälle – Parkplatz Ströden",start:"Parkplatz Ströden (ca. 1.400 m)",distance:6,ascent:257,descent:257,total:150,up:90,down:60,difficulty:"Leicht · Familienwanderung",type:"Rundtour · Wasserfall-Wanderweg, kein Gipfelanstieg",description:"Leichte Rundtour entlang der Isel durch das Umbaltal zu den Aussichtsplattformen an den Umbalfällen und zurück nach Ströden. Die offizielle Tourenangabe nennt 6,0 km, jeweils 257 hm im Auf- und Abstieg sowie 2:30 h Gesamtgehzeit (1:30 h Aufstieg, 1:00 h Abstieg). Höchster Punkt: 1.665 m. Der Zugang ist im Winter nicht möglich; im Sommer kann der Umbal-Shuttle die Wanderung abkürzen.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/naturkraftweg-umbalfaelle"},
+   {name:"Ströden – Umbaltal – Clarahütte – Kleine-Philipp-Reuter-Hütte – Vorderes Umbaltörl – Ahrnerkopf – zurück",start:"Gebührenpflichtiger Parkplatz Ströden (1.403 m)",distance:26,ascent:1650,descent:1650,total:540,up:null,down:null,difficulty:"Mittel · alpine Bergwanderung mit Blockkletterei bis UIAA I",type:"Lange Gipfeltour · Hin- und Rückweg",description:"Eigenständige hochalpine Gipfeltour auf den Ahrnerkopf (3.051 m). Von Ströden durch das Umbaltal über den Hüttenweg 911 und entlang der Umbalfälle zur Clarahütte. Weiter talein zur Kleinen-Philipp-Reuter-Hütte und zum Vorderen Umbaltörl. Von dort über den kurzen Südgrat mit leichter Blockkletterei bis UIAA I zum Gipfel. Die Quelle nennt 26 km, jeweils 1.650 hm im Auf- und Abstieg und 9:00 h Gesamtgehzeit. Diese Werte gehören ausschließlich zur Ahrnerkopf-Tour, nicht zum Wasserfall-Rundweg.",source:"Alpintouren",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=26757&TourTypID=1"}
+  ]
+ },
 };
 var summitCoords=[
  ["Alkuser Rotspitze","Osttirol",3053,46.917222,12.731389],
