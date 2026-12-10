@@ -1278,6 +1278,110 @@ var summitProfiles={
         "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/spielmann/"
       }
     ]
+  },
+  "Kreuzeck": {
+    "group": "Kreuzeckgruppe",
+    "profileStatus": "Quellengeprüft · Gipfelzustieg ab Feldnerhütte",
+    "description": "Das Kreuzeck (2.701 m) ist ein markanter Gipfel der Kreuzeckgruppe. Von der Feldnerhütte führt der Zustieg über den südseitigen Rücken zum Gipfel; der Weg verläuft teilweise über Blockgelände. Der Alpenvereinaktiv-Eintrag nennt für die Gipfelrunde ab der Hütte 3,8 km, 2:30 Stunden sowie jeweils 523 hm im Auf- und Abstieg.",
+    "sources": [
+      {
+        "label": "Alpenvereinaktiv – Kreuzeck ab Feldnerhütte",
+        "url": "https://www.outdooractive.com/en/route/mountain-hike/kreuzeck-gruppe/kreuzeck-from-feldnerhuette/10323533/"
+      },
+      {
+        "label": "Alpenverein – Feldnerhütte, Touren",
+        "url": "https://www.alpenverein.at/feldnerhuette/index.php"
+      },
+      {
+        "label": "Geofinder – Kreuzeck, Gipfelkoordinaten",
+        "url": "https://geofinder.ch/17219"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Feldnerhütte – Südgrat – Kreuzeck – zurück",
+        "start": "Feldnerhütte",
+        "distance": 3.8,
+        "ascent": 523,
+        "descent": 523,
+        "total": 150,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg",
+        "description": "Von der Feldnerhütte auf den südseitigen Rücken und über teilweise blockiges Gelände zum Gipfel. Der Alpenvereinaktiv-Eintrag nennt 3,8 km, 2:30 Stunden und jeweils 523 hm im Auf- und Abstieg. Die Tour ist als lokaler Gipfelzustieg ab der Hütte beschrieben.",
+        "source": "Alpenvereinaktiv / Alpenverein",
+        "url": "https://www.outdooractive.com/en/route/mountain-hike/kreuzeck-gruppe/kreuzeck-from-feldnerhuette/10323533/"
+      }
+    ]
+  },
+  "Törlkopf": {
+    "group": "Kreuzeckgruppe",
+    "profileStatus": "Quellengeprüft · Rundtour mit Orientierungsstellen",
+    "description": "Der Törlkopf (2.440 m) wird vom Parkplatz kurz vor dem Speicher Wölla bestiegen. Die Rundtour führt über die Oberen Gößnitzer Hütten, Bärenebenhütte und Tresdorfer Wölla zum Trögertörl und Gipfel. Der Abstieg verläuft über den Nordostgrat und die östlichen Wald- und Almflanken zurück zum Ausgangspunkt. Zwischen Tresdorfer Wölla und Griedelsee ist die Wegfindung laut Tourenbeschreibung schwierig; einzelne Abschnitte sind schlecht markiert.",
+    "sources": [
+      {
+        "label": "Tourenfex – Törlkopf",
+        "url": "https://www.tourenfex.at/bergtouren/toerlkopf/index.php"
+      },
+      {
+        "label": "Deine Berge – Törlkopf, Gipfelkoordinaten",
+        "url": "https://www.deine-berge.de/POI/Berg-Gipfel/Oesterreich/Kreuzeckgruppe/Hoehe-2440m/43968/Toerlkopf.html"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Speicher Wölla – Obere Gößnitzer Hütten – Bärenebenhütte – Tresdorfer Wölla – Trögertörl – Törlkopf – Nordostgrat – Speicher Wölla",
+        "start": "Parkplatz kurz vor dem Speicher Wölla",
+        "distance": 11.6,
+        "ascent": 1000,
+        "descent": 1000,
+        "total": 390,
+        "up": 210,
+        "down": 180,
+        "difficulty": "Mittel",
+        "type": "Rundtour",
+        "description": "Vom Parkplatz zum Speicher Wölla und über den Waldsteig zu den Oberen Gößnitzer Hütten. Weiter über Bärenebenhütte und Tresdorfer Wölla zum Trögertörl und über den Südostrücken zum Gipfel. Der Abstieg führt über den Nordostgrat und die östlichen Wald- und Almflanken zurück zu den Oberen Gößnitzer Hütten. Die Tourenfex-Daten nennen 11,6 km, 6:30 Stunden sowie 1.000 hm im Auf- und Abstieg. Zwischen Tresdorfer Wölla und Griedelsee ist die Orientierung erschwert.",
+        "source": "Tourenfex",
+        "url": "https://www.tourenfex.at/bergtouren/toerlkopf/index.php"
+      }
+    ]
+  },
+  "Vorderer Geiselkopf": {
+    "group": "Goldberggruppe",
+    "profileStatus": "Quellengeprüft · hochalpine Bergtour",
+    "description": "Der in der Excel-Liste als Vorderer Geiselkopf geführte Gipfel wird in regionalen Quellen auch als Vordere Geiselspitze bzw. Gesselkopf bezeichnet. Die Tour führt vom Parkplatz Jamnigalm über die Jamnighütte und den Tauernbach zur Hagener Hütte. Von dort über Westerfölke-Scharte zum Gipfel. Die regionale Tourismusquelle nennt 17,03 km, 8 Stunden und jeweils 1.300 hm im Auf- und Abstieg. Die Tour ist als schwer eingestuft; für weniger geübte Bergsteiger wird eine Führung empfohlen.",
+    "sources": [
+      {
+        "label": "Österreichs Wanderdörfer – Vordere Geiselspitze (Gesselkopf)",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/vordere-geiselspitze-gesselkopf/"
+      },
+      {
+        "label": "Outdooractive – Vordere Geiselspitze (Gesselkopf)",
+        "url": "https://www.outdooractive.com/de/route/bergtour/nationalpark-hohe-tauern/vordere-geiselspitze-gesselkopf-/1504688/"
+      },
+      {
+        "label": "Berge.info – Gipfelkoordinaten",
+        "url": "https://www.berge.info/berg/vordere_geislspitze___vorderer_gesselkopf/57/2989"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Parkplatz Jamnigalm – Jamnighütte – Hagener Hütte – Westerfölke-Scharte – Vorderer Geiselkopf – zurück",
+        "start": "Parkplatz Jamnigalm",
+        "distance": 17.03,
+        "ascent": 1300,
+        "descent": 1300,
+        "total": 480,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz über Serpentinen zur Jamnighütte und weiter auf Weg 113 zur Hagener Hütte. Anschließend auf Weg 135 an der Tauernglocke vorbei und über die Westerfölke-Scharte zum Gipfel. Die Tourismusquelle nennt 17,03 km, 8 Stunden sowie 1.300 hm im Auf- und Abstieg. Sie weist ausdrücklich auf die anspruchsvolle alpine Tour hin und empfiehlt weniger geübten Bergsteigern eine Führung.",
+        "source": "Österreichs Wanderdörfer",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/vordere-geiselspitze-gesselkopf/"
+      }
+    ]
   }
 };
 var summitCoords=[
@@ -1301,7 +1405,10 @@ var summitCoords=[
  ["Naßfeldriegel","Oberkärnten",2236,46.784560,13.146760],
  ["Zellinkopf","Oberkärnten",2597,46.894260,12.951190],
  ["Ankogel (Großer)","Oberkärnten",3252,47.051090,13.248632],
- ["Spielmann","Oberkärnten",3027,47.092898,12.794942]
+ ["Spielmann","Oberkärnten",3027,47.092898,12.794942],
+ ["Kreuzeck","Oberkärnten",2701,46.840251,13.111812],
+ ["Törlkopf","Oberkärnten",2440,46.853324,13.039806],
+ ["Vorderer Geiselkopf","Oberkärnten",2974,47.013500,13.073010]
 ];
 var mode="summits",regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"],sort="height";
 var finderMap=null,finderMarkers=null,mapExpanded=true,mapLoadPromise=null;
