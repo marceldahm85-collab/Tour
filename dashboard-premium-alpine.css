@@ -1,0 +1,825 @@
+/* =========================================================
+   PREMIUM ALPINE — Dashboard-Meilensteine
+   Dezente Bergsilhouetten und einheitliche, akzentfarbene SVG-Symbole.
+   Ausschließlich Darstellung; die bestehende Meilensteinlogik bleibt aktiv.
+   ========================================================= */
+
+#dashboard-view #dash-milestones-section .dash-section-title,
+#dashboard-view #dash-recent-section .dash-section-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#dashboard-view #dash-milestones-section .dash-section-mountain-mark,
+#dashboard-view #dash-recent-section .dash-section-mountain-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 20px;
+    width: 20px;
+    height: 18px;
+    color: var(--theme-palette-accent, var(--accent, #ad7d12));
+    opacity: .98;
+    filter:
+        drop-shadow(0 1px 0 color-mix(in srgb, white 18%, transparent))
+        drop-shadow(0 2px 3px color-mix(in srgb, var(--theme-palette-accent, var(--accent, #ad7d12)) 34%, transparent));
+}
+
+#dashboard-view #dash-milestones-section .dash-section-mountain-mark svg,
+#dashboard-view #dash-recent-section .dash-section-mountain-mark svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+#dashboard-view #dash-milestones-section .dash-milestone-tile {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 7px 10px;
+    /* Exakt dieselbe Rahmenwirkung wie die oberen Dashboard-Statistikkacheln. */
+    border-color: var(--premium-border) !important;
+    box-shadow: inset 3px 0 0 var(--accent), var(--premium-shadow-card) !important;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-watermark {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    display: block;
+    width: auto;
+    height: auto;
+    color: var(--theme-palette-accent, var(--accent, #ad7d12));
+    pointer-events: none;
+    overflow: hidden;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-watermark > img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 68% center;
+    opacity: .92;
+    filter: saturate(1.12) contrast(1.22) brightness(1.10);
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-watermark::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    background:
+        linear-gradient(90deg,
+            rgba(2,9,12,.92) 0%,
+            rgba(2,9,12,.72) 34%,
+            rgba(2,9,12,.38) 68%,
+            rgba(2,9,12,.20) 100%),
+        linear-gradient(0deg, rgba(2,8,10,.28), transparent 74%),
+        radial-gradient(
+            ellipse at 78% 22%,
+            color-mix(in srgb, var(--theme-palette-accent, var(--accent, #ad7d12)) 30%, transparent),
+            transparent 62%
+        );
+    opacity: 1;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-top,
+#dashboard-view #dash-milestones-section .dash-ms-progress-wrap,
+#dashboard-view #dash-milestones-section .dash-ms-progress-text {
+    position: relative;
+    z-index: 1;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-top {
+    gap: 8px;
+    margin-bottom: 0;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-info {
+    min-width: 0;
+    gap: 1px;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-info .dash-ms-progress-wrap {
+    width: 100%;
+    height: 4px;
+    flex: 0 0 4px;
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    color: var(--theme-palette-accent, var(--accent, #ad7d12));
+    font-size: 0 !important;
+    line-height: 1;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-symbol-svg {
+    display: block;
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 1px color-mix(in srgb, var(--theme-palette-accent, var(--accent, #ad7d12)) 42%, transparent),
+        0 2px 7px rgba(0,0,0,.52),
+        0 0 10px color-mix(in srgb, var(--theme-palette-accent, var(--accent, #ad7d12)) 22%, transparent);
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-label {
+    color: #fff !important;
+    font-weight: 800;
+    letter-spacing: .01em;
+    text-shadow: 0 1px 2px rgba(0,0,0,.72);
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-current {
+    color: #fff !important;
+    font-variant-numeric: tabular-nums;
+    font-weight: 750;
+    text-shadow: 0 1px 2px rgba(0,0,0,.72);
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-progress-text {
+    color: rgba(255,255,255,.98) !important;
+    opacity: 1;
+    font-variant-numeric: tabular-nums;
+    font-weight: 650;
+    text-shadow: 0 1px 2px rgba(0,0,0,.72);
+}
+
+/* Fortschrittstext liegt oben rechts und belegt keinen Platz in der Wert-Zeile. */
+#dashboard-view #dash-milestones-section .dash-ms-progress-text {
+    position: absolute;
+    top: 0;
+    right: 18px;
+    align-self: flex-start;
+    margin-top: 0;
+    white-space: nowrap;
+}
+
+/* Der aktuelle Messwert bleibt immer einzeilig und nutzt die freigewordene Breite. */
+#dashboard-view #dash-milestones-section .dash-ms-current {
+    white-space: nowrap;
+    max-width: none;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-progress-wrap {
+    border: 1px solid color-mix(in srgb, var(--theme-palette-accent, var(--accent, #ad7d12)) 13%, transparent);
+    background: color-mix(in srgb, var(--theme-palette-accent, var(--accent, #ad7d12)) 7%, transparent);
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-progress-bar {
+    background: var(--theme-palette-accent-gradient, var(--accent-gradient));
+}
+
+
+/* Individuelle Bildausschnitte für die fünf fotografischen Alpenmotive. */
+#dashboard-view #dash-milestones-section .dash-ms-watermark--asc > img {
+    object-position: 68% 57%;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-watermark--dist > img {
+    object-position: 54% center;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-watermark--peaks > img {
+    object-position: 56% 38%;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-watermark--steps > img {
+    object-position: 52% center;
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-watermark--time > img {
+    object-position: 66% 76%;
+}
+
+@media (max-width: 380px) {
+    #dashboard-view #dash-milestones-section .dash-ms-icon {
+        flex-basis: 38px;
+        width: 38px;
+        height: 38px;
+    }
+
+    #dashboard-view #dash-milestones-section .dash-ms-symbol-svg {
+        width: 38px;
+        height: 38px;
+    }
+
+    #dashboard-view #dash-milestones-section .dash-ms-label {
+        font-size: 12px;
+        line-height: 1.15;
+    }
+
+    #dashboard-view #dash-milestones-section .dash-ms-current {
+        font-size: 10px;
+        line-height: 1.15;
+    }
+
+    #dashboard-view #dash-milestones-section .dash-ms-progress-wrap {
+        margin-top: 4px;
+    }
+
+    #dashboard-view #dash-milestones-section .dash-ms-watermark > img {
+        opacity: .86;
+        object-position: 72% center;
+    }
+
+    #dashboard-view #dash-milestones-section .dash-ms-watermark::before {
+        background:
+            linear-gradient(90deg, rgba(2,9,12,.93) 0%, rgba(2,9,12,.72) 44%, rgba(2,9,12,.30) 100%),
+            linear-gradient(0deg, rgba(2,8,10,.24), transparent 74%),
+            radial-gradient(ellipse at 78% 22%, color-mix(in srgb, var(--theme-palette-accent, var(--accent, #ad7d12)) 28%, transparent), transparent 62%);
+    }
+}
+
+@media (max-width: 1024px) and (orientation: landscape) and (pointer: coarse) {
+    #dashboard-view #dash-milestones-section .dash-ms-icon {
+        flex-basis: 36px;
+        width: 36px;
+        height: 36px;
+    }
+
+    #dashboard-view #dash-milestones-section .dash-ms-symbol-svg {
+        width: 36px;
+        height: 36px;
+    }
+
+    #dashboard-view #dash-milestones-section .dash-ms-label {
+        font-size: 11px;
+    }
+
+    #dashboard-view #dash-milestones-section .dash-ms-current {
+        font-size: 9px;
+    }
+
+    #dashboard-view #dash-milestones-section .dash-ms-watermark > img {
+        opacity: .80;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #dashboard-view #dash-milestones-section .dash-ms-symbol-svg {
+        filter: none;
+    }
+}
+
+
+/* Premium-Alpine-Line-Art: Akzentfarbe explizit aus dem Editor übernehmen.
+   Nicht --theme-palette-accent verwenden: das kann je nach Theme hell/weiß sein. */
+#dashboard-view .dash-stat-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 22px;
+    width: 22px;
+    height: 22px;
+    color: var(--accent, #D5A64C) !important;
+    font-size: 0 !important;
+    line-height: 1;
+    opacity: 1;
+    filter:
+        drop-shadow(0 0 1px color-mix(in srgb, var(--accent, #D5A64C) 45%, transparent))
+        drop-shadow(0 2px 4px color-mix(in srgb, var(--accent, #D5A64C) 28%, transparent));
+}
+
+#dashboard-view .dash-stat-icon svg {
+    display: block;
+    flex: 0 0 auto;
+    width: 22px;
+    height: 22px;
+    fill: none !important;
+    stroke: var(--accent, #D5A64C) !important;
+    stroke-width: 1.65 !important;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    overflow: visible;
+}
+
+/* Accent marks remain filled; they do not introduce a thinner, inconsistent outline. */
+#dashboard-view .dash-stat-icon svg .icon-accent-fill {
+    fill: color-mix(in srgb, var(--accent, #D5A64C) 24%, transparent) !important;
+    stroke: none !important;
+    stroke-width: 0 !important;
+}
+
+@media (max-width: 768px), (max-width: 1024px) and (orientation: landscape) and (pointer: coarse) {
+    #dashboard-view .dash-stat-icon {
+        flex-basis: 18px;
+        width: 18px;
+        height: 18px;
+    }
+
+    #dashboard-view .dash-stat-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+
+
+
+
+/* Meilenstein-Fortschritt: platzsparend rechts neben dem Symbol,
+   aber unabhängig von Textbreite und Prozentangabe bis zur rechten Kachel-Innenkante. */
+#dashboard-view #dash-milestones-section .dash-milestone-tile .dash-ms-top {
+    --dash-ms-track-icon-size: 44px;
+    --dash-ms-track-gap: 8px;
+    position: relative !important;
+    width: 100%;
+    min-width: 0;
+}
+
+#dashboard-view #dash-milestones-section .dash-milestone-tile .dash-ms-top > .dash-ms-progress-wrap {
+    display: block !important;
+    position: absolute !important;
+    left: calc(var(--dash-ms-track-icon-size) + var(--dash-ms-track-gap)) !important;
+    right: 0 !important;
+    bottom: 4px !important;
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: 4px !important;
+    margin: 0 !important;
+    flex: none !important;
+    box-sizing: border-box !important;
+    border: 1px solid rgba(255, 255, 255, .24) !important;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .16) !important;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .22) !important;
+}
+
+#dashboard-view #dash-milestones-section .dash-milestone-tile .dash-ms-top > .dash-ms-progress-wrap > .dash-ms-progress-bar {
+    display: block;
+    max-width: none;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+/* Match the horizontal offset to the smaller Alpine symbol on narrow screens. */
+@media (max-width: 380px) {
+    #dashboard-view #dash-milestones-section .dash-ms-top {
+        --dash-ms-track-icon-size: 38px;
+    }
+}
+
+@media (max-width: 1024px) and (orientation: landscape) and (pointer: coarse) {
+    #dashboard-view #dash-milestones-section .dash-ms-top {
+        --dash-ms-track-icon-size: 36px;
+    }
+}
+
+
+/* Mobiles Querformat: fünf Touren in der verfügbaren linken Dashboard-Spalte.
+   Die Liste füllt den bestehenden Bereich; zusätzliche Zeilen erzeugen keinen
+   neuen Seitenabschnitt und verändern die Meilensteine rechts nicht. */
+@media (max-width: 1024px) and (orientation: landscape) and (pointer: coarse) {
+    #dashboard-view #dash-recent-section {
+        display: flex;
+        flex-direction: column;
+        align-self: stretch;
+        height: 100%;
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    #dashboard-view #dash-recent-section .dash-section-title {
+        flex: 0 0 auto;
+    }
+
+    #dashboard-view #dash-recent-section .dash-section-body {
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow: hidden;
+        box-sizing: border-box;
+        padding: 0 6px 4px;
+    }
+
+    #dashboard-view #dash-recent-section .dash-tour-list {
+        display: grid;
+        grid-template-rows: repeat(var(--dashboard-recent-count, 3), minmax(0, 1fr));
+        gap: 2px;
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    #dashboard-view #dash-recent-section .dash-tour-list > .dash-recent-item {
+        display: grid !important;
+        /* Einheitliche Datumsbreite für das längste Format YYYY-MM-DD. */
+        grid-template-columns: 54px minmax(0, 1fr);
+        align-items: center;
+        align-content: center;
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        margin: 0;
+        padding: 2px 3px;
+        column-gap: 5px;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    #dashboard-view #dash-recent-section .dash-tour-list > .dash-recent-item:nth-child(n + 4) {
+        display: grid !important;
+    }
+
+    #dashboard-view #dash-recent-section .dash-tour-list .tour-date,
+    #dashboard-view #dash-recent-section .dash-tour-list .tour-name {
+        min-width: 0;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        line-height: 1.05;
+    }
+
+    #dashboard-view #dash-recent-section .dash-tour-list .tour-date {
+        font-size: 9px;
+    }
+
+    #dashboard-view #dash-recent-section .dash-tour-list .tour-name {
+        font-size: 10px;
+    }
+}
+
+/* Dashboard-Meilenstein-Modal: Abzeichen im Titel und passendes Alpenmotiv über der gesamten Modalfläche.
+   Die globale Modalpositionierung und das Scrollverhalten aus styles.css bleiben unberührt. */
+/* Die Bildschicht ist ein eigenes Pseudo-Element. So kann die globale
+   Theme-Editor-Regel mit ihrem background-Gradient das Motiv nicht überdecken. */
+#milestone-modal .modal-card {
+    isolation: isolate;
+}
+#milestone-modal .modal-card::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    border-radius: inherit;
+    background-color: rgba(2, 9, 12, .78);
+    background-image:
+        linear-gradient(90deg,
+            rgba(2, 9, 12, .72) 0%,
+            rgba(2, 9, 12, .52) 42%,
+            rgba(2, 9, 12, .30) 100%),
+        linear-gradient(0deg, rgba(2, 8, 10, .24), rgba(2, 8, 10, .04)),
+        var(--milestone-modal-image, none);
+    background-repeat: no-repeat;
+    background-size: 100% 100%, 100% 100%, cover;
+    background-position:
+        0 0,
+        0 0,
+        var(--milestone-modal-image-position, center);
+    background-origin: border-box;
+    background-clip: border-box;
+    pointer-events: none;
+}
+#milestone-modal .modal-card > .modal-header,
+#milestone-modal .modal-card > .modal-body {
+    position: relative;
+    z-index: 1;
+}
+#milestone-modal .modal-card > .modal-header {
+    position: relative !important;
+    z-index: 1 !important;
+    display: block !important;
+    box-sizing: border-box !important;
+    height: 108px !important;
+    min-height: 108px !important;
+    margin: 0 0 2px !important;
+    padding: 0 !important;
+}
+
+#milestone-modal #milestone-modal-title {
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 112px !important;
+    height: 104px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    text-align: center !important;
+    line-height: 1 !important;
+    z-index: 1 !important;
+}
+
+#milestone-modal .milestone-modal-title-badge {
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    display: block !important;
+    width: 100px !important;
+    height: 100px !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    opacity: 1 !important;
+    filter: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    pointer-events: none !important;
+    user-select: none !important;
+    z-index: 0 !important;
+}
+
+#milestone-modal .milestone-modal-title-text {
+    position: relative !important;
+    z-index: 1 !important;
+    display: block !important;
+    max-width: 84px !important;
+    padding: 3px 5px !important;
+    border-radius: 5px !important;
+    color: #ffffff !important;
+    font-size: 13px !important;
+    font-weight: 850 !important;
+    line-height: 1.15 !important;
+    text-align: center !important;
+    overflow-wrap: anywhere;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, .98), 0 0 6px rgba(0, 0, 0, .95) !important;
+    -webkit-text-stroke: .2px rgba(0, 0, 0, .55);
+}
+
+#milestone-modal #milestone-modal-close {
+    position: absolute !important;
+    top: 0 !important;
+    right: 0 !important;
+    z-index: 3 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 34px !important;
+    height: 34px !important;
+    margin: 0 !important;
+    padding: 7px !important;
+    flex-shrink: 0 !important;
+}
+
+#milestone-modal .modal-card > .modal-body {
+    position: relative;
+    z-index: 1;
+    margin-top: 0;
+    isolation: isolate;
+    border-radius: 13px;
+}
+
+
+/* Fotomotive für die Dashboard-Statistikkacheln.
+   Die Bilder werden rein per CSS dargestellt: keine zusätzlichen DOM-Umbauten,
+   MutationObserver oder Bild-Elemente im Dashboard-JavaScript. */
+#dashboard-view .dash-stat-tile[data-tile-type] .dash-stat-icon {
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--accent, #D5A64C) 72%, rgba(255,255,255,.55));
+    border-radius: 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    box-shadow:
+        0 1px 3px rgba(0,0,0,.42),
+        0 0 5px color-mix(in srgb, var(--accent, #D5A64C) 30%, transparent);
+}
+#dashboard-view .dash-stat-tile[data-tile-type] .dash-stat-icon svg {
+    visibility: hidden;
+}
+#dashboard-view .dash-stat-tile[data-tile-type="touren"] .dash-stat-icon {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Alp18-148_Alpenwanderung.jpg/1280px-Alp18-148_Alpenwanderung.jpg");
+}
+#dashboard-view .dash-stat-tile[data-tile-type="steps"] .dash-stat-icon {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mointain_Boot_with_Crampons.jpg/1280px-Mointain_Boot_with_Crampons.jpg");
+}
+#dashboard-view .dash-stat-tile[data-tile-type="gipfel"] .dash-stat-icon {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Grossglockner_-_at_the_top_of_the_hill.jpg/1280px-Grossglockner_-_at_the_top_of_the_hill.jpg");
+}
+#dashboard-view .dash-stat-tile[data-tile-type="bigTours"] .dash-stat-icon {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dolomites.jpg/1280px-Dolomites.jpg");
+}
+#dashboard-view .dash-stat-tile[data-tile-type="strecke"] .dash-stat-icon {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/20-06-2020_-_Alps_panorama.jpg/1280px-20-06-2020_-_Alps_panorama.jpg");
+}
+#dashboard-view .dash-stat-tile[data-tile-type="aufstieg"] .dash-stat-icon {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Hiking_signs_in_Austria_3.jpg/1280px-Hiking_signs_in_Austria_3.jpg");
+}
+#dashboard-view .dash-stat-tile[data-tile-type="gehzeit"] .dash-stat-icon {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Alpenpanorama_bei_Sonnenuntergang.jpg/1280px-Alpenpanorama_bei_Sonnenuntergang.jpg");
+}
+#dashboard-view .dash-stat-tile[data-tile-type="speed"] .dash-stat-icon {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Living_in_wonderland._-_Flickr_-_simon_berger.jpg/1280px-Living_in_wonderland._-_Flickr_-_simon_berger.jpg");
+}
+#dashboard-view .dash-stat-tile[data-tile-type="steigung"] .dash-stat-icon {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Trail_in_Geigenkamm.jpg/1280px-Trail_in_Geigenkamm.jpg");
+}
+#dashboard-view .dash-stat-tile[data-tile-type="anstieg"] .dash-stat-icon {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tyrol_-_hiking_trail.jpg/1280px-Tyrol_-_hiking_trail.jpg");
+}
+
+/* Alpenmotiv ersetzt das bisherige Symbol ausschließlich im Titel "Letzte Touren". */
+#dashboard-view #dash-recent-section > .dash-section-title::before {
+    content: "";
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin-right: 7px;
+    vertical-align: -4px;
+    border: 1px solid color-mix(in srgb, var(--accent, #D5A64C) 70%, rgba(255,255,255,.5));
+    border-radius: 50%;
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Alp18-148_Alpenwanderung.jpg/1280px-Alp18-148_Alpenwanderung.jpg");
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 1px 4px rgba(0,0,0,.42);
+}
+
+/* Letzte Touren: kompakte Premium-Glass-Einträge, ohne die bestehende
+   Listen-Geometrie oder die mobile Zeilenhöhe zu verändern. */
+#dashboard-view #dash-recent-section .dash-tour-list > li {
+    background: rgba(7, 13, 20, .58) !important;
+    border: 1px solid color-mix(in srgb, var(--accent, #D5A64C) 24%, rgba(255,255,255,.10)) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.045),
+        0 2px 5px rgba(0,0,0,.16) !important;
+}
+
+#dashboard-view #dash-recent-section .dash-tour-list .tour-name {
+    font-weight: 700 !important;
+    color: var(--text-main, #fff) !important;
+    opacity: 1 !important;
+}
+
+/* Letzte Touren: dieselbe vollständige Premium-Kartenoberfläche wie .dash-stat-tile.
+   Rahmen, Rundung, Akzent-Inset, Verlauf und Schatten werden 1:1 übernommen;
+   ausschließlich die Listen-Geometrie (Padding/Zeilenhöhe/Grid) bleibt separat. */
+#dashboard-view #dash-recent-section .dash-tour-list > li {
+    border: 1px solid var(--premium-border) !important;
+    border-radius: var(--premium-radius-card) !important;
+    box-shadow: inset 3px 0 0 var(--accent), var(--premium-shadow-card) !important;
+    background: linear-gradient(
+        145deg,
+        var(--premium-surface-1) 0%,
+        var(--premium-surface-2) 100%
+    ) !important;
+    transition:
+        border-color var(--premium-motion-standard) ease,
+        box-shadow var(--premium-motion-standard) ease,
+        transform var(--premium-motion-fast) ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    body:not(.touch-mode) #dashboard-view #dash-recent-section .dash-tour-list > li:hover {
+        border-color: var(--premium-border-strong) !important;
+        box-shadow: inset 3px 0 0 var(--accent), var(--premium-shadow-hover) !important;
+        transform: translateY(-2px);
+    }
+}
+
+
+/* Letzte Touren: dieselbe gerade, inset gesetzte 1-px-Trennlinie wie
+   der geöffnete Statistik-Header. Die alte ::after-Flexlinie ist vollständig deaktiviert. */
+#dashboard-view #dash-recent-section > .dash-section-title {
+    border-bottom: 0 !important;
+    border-radius: 0 !important;
+    background-color: transparent !important;
+    background-image: linear-gradient(
+        to bottom,
+        var(--premium-border, rgba(255,255,255,.12)),
+        var(--premium-border, rgba(255,255,255,.12))
+    ) !important;
+    background-size: calc(100% - 24px) 1px !important;
+    background-position: center bottom !important;
+    background-repeat: no-repeat !important;
+    box-shadow: none !important;
+    filter: none !important;
+}
+
+#dashboard-view #dash-recent-section > .dash-section-title::after {
+    content: none !important;
+    display: none !important;
+}
+
+
+/* Dashboard: etwas kleinere Bezeichnungen in den Statistik-Kacheln.
+   Die globale Editor-Skalierung wird weiterhin durch die zentrale Font-Scale
+   auf diese Basisgröße angewendet. Werte und Meilenstein-Kacheln bleiben unverändert. */
+#dashboard-view .dash-stat-tile .dash-stat-label {
+    font-size: clamp(8px, 2.45vw, 9.5px);
+}
+
+
+/* =========================================================
+   RANG-MEILENSTEINE — realistische Metalloberflächen
+   Die Rangtönung liegt ausschließlich auf der Innenfläche.
+   Persönliche Akzentfarbe bleibt als Außenrahmen erhalten.
+   ========================================================= */
+
+.milestone-rank-bronze {
+    --ms-metal-dark: #633b27;
+    --ms-metal-mid: #A66A42;
+    --ms-metal-light: #E1B18A;
+}
+.milestone-rank-silver {
+    --ms-metal-dark: #59636d;
+    --ms-metal-mid: #AEB9C4;
+    --ms-metal-light: #F0F4F7;
+}
+.milestone-rank-gold {
+    --ms-metal-dark: #785719;
+    --ms-metal-mid: #D6AA45;
+    --ms-metal-light: #FFE6A0;
+}
+.milestone-rank-platinum {
+    --ms-metal-dark: #42677d;
+    --ms-metal-mid: #83B6D5;
+    --ms-metal-light: #D8F1FF;
+}
+.milestone-rank-diamond {
+    --ms-metal-dark: #59417e;
+    --ms-metal-mid: #AE91E8;
+    --ms-metal-light: #E8DCFF;
+}
+
+/* Meilenstein-Modal: nur Rang-auslösende Listeneinträge werden metallisch. */
+#milestone-modal .stats-list li[class*="milestone-rank-"] {
+    background:
+        linear-gradient(180deg,
+            rgba(255,255,255,.34) 0%,
+            rgba(255,255,255,.08) 24%,
+            rgba(0,0,0,.10) 68%,
+            rgba(0,0,0,.25) 100%),
+        linear-gradient(108deg,
+            var(--ms-metal-dark) 0%,
+            var(--ms-metal-mid) 22%,
+            var(--ms-metal-light) 39%,
+            var(--ms-metal-mid) 56%,
+            var(--ms-metal-dark) 78%,
+            var(--ms-metal-light) 100%) !important;
+    border-color: var(--accent, #ad7d12) !important;
+    color: #171411 !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.58),
+        inset 0 -2px 4px rgba(0,0,0,.30),
+        0 2px 8px rgba(0,0,0,.22) !important;
+}
+
+#milestone-modal .stats-list li[class*="milestone-rank-"] * {
+    color: #171411 !important;
+    text-shadow:
+        0 1px 0 rgba(255,255,255,.28),
+        0 0 2px rgba(255,255,255,.16);
+}
+
+/* Dashboard-Fortschrittsbalken: derselbe metallische Materialaufbau. */
+#dashboard-view #dash-milestones-section .dash-ms-progress-bar[class*="milestone-rank-"] {
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(180deg,
+            rgba(255,255,255,.62) 0%,
+            rgba(255,255,255,.14) 35%,
+            rgba(0,0,0,.12) 72%,
+            rgba(0,0,0,.30) 100%),
+        linear-gradient(108deg,
+            var(--ms-metal-dark) 0%,
+            var(--ms-metal-mid) 22%,
+            var(--ms-metal-light) 39%,
+            var(--ms-metal-mid) 56%,
+            var(--ms-metal-dark) 78%,
+            var(--ms-metal-light) 100%) !important;
+    box-shadow:
+        inset 0 1px 1px rgba(255,255,255,.72),
+        inset 0 -1px 2px rgba(0,0,0,.42),
+        0 0 7px color-mix(in srgb, var(--ms-metal-mid) 42%, transparent);
+}
+
+#dashboard-view #dash-milestones-section .dash-ms-progress-bar[class*="milestone-rank-"]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(
+        180deg,
+        rgba(255,255,255,.38) 0%,
+        rgba(255,255,255,.10) 42%,
+        transparent 66%,
+        rgba(0,0,0,.16) 100%
+    );
+    pointer-events: none;
+}
