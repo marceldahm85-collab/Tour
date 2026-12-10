@@ -1514,6 +1514,114 @@ var summitProfiles={
         "url": "https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/lesachtaler-mittagskofel-2251-m-von-obergail/19876643/"
       }
     ]
+  },
+  "Feldseekopf": {
+    "group": "Goldberggruppe",
+    "profileStatus": "Quellengeprüft · Gipfelanstieg ab Flattach",
+    "description": "Der Feldseekopf (2.864 m) liegt in der Goldberggruppe oberhalb von Flattach. Eine dokumentierte Bergtour führt von Flattach zum Gipfel und zurück. Die aktuelle Bergfex-Tourenaufzeichnung weist 11,6 km, 4:52 Stunden und 1.184 hm Aufstieg aus; die Tour wird als schwer eingestuft. Eine alternative Überschreitung über Feldseescharte und Hagenerhütte ist separat beschrieben und wird hier nicht mit der Flattach-Route vermischt.",
+    "sources": [
+      {
+        "label": "Bergfex – Flattach – Feldseekopf",
+        "url": "https://www.bergfex.at/sommer/kaernten/touren/wanderung/3177475%2Cflattach--feldseekopf/"
+      },
+      {
+        "label": "Alpintouren – Jamnighütte – Feldseekopf – Hagenerhütte",
+        "url": "https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_19631.html"
+      },
+      {
+        "label": "Bergtouren.net – Gipfelkoordinaten",
+        "url": "https://bergtouren.net/poi/feldseekopf"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Flattach – Feldseekopf – zurück",
+        "start": "Flattach",
+        "distance": 11.6,
+        "ascent": 1184,
+        "descent": null,
+        "total": 292,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg",
+        "description": "Die Bergfex-Aufzeichnung führt von Flattach zum Feldseekopf und weist 11,6 km, 4:52 Stunden und 1.184 hm Aufstieg aus. Ein separater, belastbarer Abstiegswert wird in dieser Quelle nicht ausgewiesen und bleibt daher offen.",
+        "source": "Bergfex Tour Generator",
+        "url": "https://www.bergfex.at/sommer/kaernten/touren/wanderung/3177475%2Cflattach--feldseekopf/"
+      }
+    ]
+  },
+  "Polinik (Mölltaler)": {
+    "group": "Kreuzeckgruppe",
+    "profileStatus": "Quellengeprüft · Gipfelzustieg ab Polinikhütte",
+    "description": "Der Mölltaler Polinik (2.784 m) ist der höchste Gipfel der Kreuzeckgruppe. Ein gut markierter Zustieg führt von der Polinikhütte (1.873 m) über Steig 326 in alpines Gelände, durch ein steiles Geröllkar und eine teilweise seilversicherte Gipfelrinne zum Grat. Der Alpenverein nennt rund 2½ Stunden von der Hütte zum Gipfel. Die Höhendifferenz beträgt 911 hm; eine belastbare Streckenlänge für genau diese Hüttenvariante ist in den verwendeten Quellen nicht angegeben.",
+    "sources": [
+      {
+        "label": "Alpenverein – Polinikhütte und Gipfelzustieg",
+        "url": "https://www.alpenverein.at/moelltal/huetten/index.php"
+      },
+      {
+        "label": "Tourenfex – Mölltaler Polinik",
+        "url": "https://www.tourenfex.at/bergtouren/moelltaler_polinik/"
+      },
+      {
+        "label": "Alpintouren – Polinik ab Gh. Alpenheim",
+        "url": "https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_18784.html"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Polinikhütte – Steig 326 – Mölltaler Polinik – zurück",
+        "start": "Polinikhütte (1.873 m)",
+        "distance": null,
+        "ascent": 911,
+        "descent": 911,
+        "total": 300,
+        "up": 150,
+        "down": 150,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg",
+        "description": "Von der Polinikhütte auf markiertem Steig zum Wegweiser Polinik und über Steig 326 durch Geröllgelände in die steile, teilweise seilversicherte Gipfelrinne. Weiter über den ausgesetzten Gipfelgrat zum Gipfel. Der Alpenverein nennt etwa 2½ Stunden für den Anstieg. Die 911 hm ergeben sich aus der dokumentierten Hütten- und Gipfelhöhe; eine Streckenlänge ist für diese Variante nicht ausgewiesen.",
+        "source": "Alpenverein / Tourenfex",
+        "url": "https://www.alpenverein.at/moelltal/huetten/index.php"
+      }
+    ]
+  },
+  "Reißkofel": {
+    "group": "Gailtaler Alpen",
+    "profileStatus": "Quellengeprüft · Gipfelrunde ab Jochalm",
+    "description": "Der Reißkofel (2.371 m) ist der höchste Berg der Gailtaler Alpen. Der dokumentierte Zustieg ab Jochalm führt über die Jagdhütte Wurzen und den Alplspitz zum ausgesetzten Gipfelgrat. Die Nassfeld-Tourenbeschreibung nennt für die Rundtour 8 km, 4,8 Stunden und jeweils 1.013 hm im Auf- und Abstieg. Am Hochfleck und am Gipfelgrat sind Trittsicherheit und Schwindelfreiheit erforderlich; einzelne Passagen sind seilversichert.",
+    "sources": [
+      {
+        "label": "Nassfeld – Reißkofel 2.371 m",
+        "url": "https://www.nassfeld.at/de/Tour/Reisskofel-2371-m_t_35069"
+      },
+      {
+        "label": "BergsteigerDörfer – Reißkofel ab Jochalm",
+        "url": "https://www.bergsteigerdoerfer.org/1061-0-Mauthen-Reisskofel-2371m.html"
+      },
+      {
+        "label": "ÖAV Obergailtal-Lesachtal – Reißkofel",
+        "url": "https://www.oeav-obergailtal.at/2024/02/18/reisskofel/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Jochalm – Jagdhütte Wurzen – Alplspitz – Reißkofel – Rundweg zurück",
+        "start": "Jochalm / Jagdhütte Wurzen",
+        "distance": 8,
+        "ascent": 1013,
+        "descent": 1013,
+        "total": 288,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Rundtour",
+        "description": "Von der Jochalm zur Jagdhütte Wurzen und über steile Kehren zum Alplspitz. Anschließend über den teils seilversicherten Steig und den ausgesetzten Gipfelgrat zum Gipfel. Der Abstieg erfolgt über den Gailtaler Höhenweg und den weiteren Rundweg zurück. Die Nassfeld-Quelle nennt 8 km, 4,8 Stunden und jeweils 1.013 hm im Auf- und Abstieg.",
+        "source": "Nassfeld",
+        "url": "https://www.nassfeld.at/de/Tour/Reisskofel-2371-m_t_35069"
+      }
+    ]
   }
 };
 var summitCoords=[
