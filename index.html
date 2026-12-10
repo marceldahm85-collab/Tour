@@ -368,13 +368,18 @@
     </div>
     <div class="finder-panel">
       <div class="finder-panel-title">Suche &amp; Filter</div>
-      <input id="finder-query" class="finder-search" type="search" placeholder="Gipfel, Startpunkt oder Schwierigkeit …">
+      <input id="finder-query" class="finder-search" type="search" placeholder="Gipfel, Route, Startpunkt, Schwierigkeit …">
       <div class="finder-filter-grid">
         <label class="finder-field">Höhe ab (m)<input id="finder-min-height" type="number" min="0" inputmode="numeric"></label>
         <label class="finder-field">Höhe bis (m)<input id="finder-max-height" type="number" min="0" inputmode="numeric"></label>
         <div id="finder-route-filters" class="finder-route-filters">
           <label class="finder-field">Max. Strecke (km)<input id="finder-max-distance" type="number" min="0" step="0.1" inputmode="decimal"></label>
           <label class="finder-field">Max. Aufstieg (hm)<input id="finder-max-ascent" type="number" min="0" inputmode="numeric"></label>
+          <label class="finder-field">Max. Abstieg (hm)<input id="finder-max-descent" type="number" min="0" inputmode="numeric"></label>
+          <label class="finder-field">Max. Gehzeit (Min.)<input id="finder-max-time" type="number" min="0" inputmode="numeric"></label>
+          <label class="finder-field">Schwierigkeit<select id="finder-difficulty"><option value="all">Alle</option><option value="leicht">Leicht</option><option value="mittel">Mittel</option><option value="schwer">Schwer</option><option value="alpin">Alpin / technisch</option></select></label>
+          <label class="finder-field">Routenart<select id="finder-route-kind"><option value="all">Alle</option><option value="round">Rundtour</option><option value="return">Hin- und Rückweg</option><option value="point">Punkt zu Punkt</option><option value="approach">Zustieg / Variante</option></select></label>
+          <label class="finder-field">Start / Infrastruktur<select id="finder-infrastructure"><option value="all">Alle</option><option value="parking">Parkplatz</option><option value="hut">Hütte</option><option value="lift">Bergbahn / Lift</option><option value="shuttle">Shuttle</option></select></label>
         </div>
         <label class="finder-field">Sortierung<select id="finder-sort"><option value="height">Höhe: hoch zuerst</option><option value="distance">Strecke: kurz zuerst</option><option value="ascent">Aufstieg: gering zuerst</option><option value="time">Gehzeit: kurz zuerst</option></select></label>
       </div>
@@ -2610,7 +2615,7 @@
 <script src="./android-backup-bridge.js?v=5" defer></script>
 <script src="./premium-tour-header-icons.js?v=1" defer></script>
 <script src="./app-main-20261019.js?v=169" defer></script>
-<script src="./finder-view.js?v=11" defer></script>
+<script src="./finder-view.js?v=12" defer></script>
 <script src="./premium-tour-header-positioning.js?v=1" defer></script>
 <script>
 /* Ordnet die vorhandenen Header-Elemente in Identitäts- und Symbolzeile.
