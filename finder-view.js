@@ -161,6 +161,17 @@ var summitProfiles={
    {name:"Badener Hütte – Innerer Knorrkogel",start:"Badener Hütte (2.608 m)",distance:null,ascent:null,descent:null,total:null,up:120,down:null,difficulty:"Alpin · Blockgelände und steile Bergwiesen",type:"Gipfelanstieg ab Hüttenstützpunkt · keine vollständige Talrunde",description:"Die Alpenvereinsseite nennt für den Inneren Knorrkogel ab der Badener Hütte 2 Stunden Gehzeit. Streckenlänge und Höhenmeter dieser Etappe werden dort nicht ausgewiesen. Der Hüttenzustieg ist separat angegeben: 7 Stunden ab Matreier Tauernhaus oder 5:30 Stunden ab Innergschlöß; diese Zeiten sind nicht Bestandteil des Gipfelanstiegs.",source:"Alpenverein – Badener Hütte",url:"https://www.alpenverein.at/badenerhuette/index.php"}
   ]
  },
+ "Jagdhausspitze (Südl.)":{
+  group:"Venedigergruppe · Glockhauskamm",profileStatus:"Hauptgipfel eindeutig zugeordnet · Normalweg mit ausgesetztem Schlussgrat",
+  description:"Ziel dieses Eintrags ist der Hauptgipfel der Jagdhausspitze auf 3.165 m (Große Jagdhausspitze), nicht der eigenständige Südgipfel auf 3.129 m. Der Normalweg führt von der Jagdhausalm über die Westflanke zunächst zum Südgipfel und anschließend über den kurzen, ausgesetzten Südgrat (UIAA I) zum Hauptgipfel. Der Südgipfel ist damit ein Zwischenpunkt der Route. Die ursprüngliche Excel-Bezeichnung „Jagdhausspitze (Südl.)“ und ihre Zahlen bleiben im Finder unverändert; die dort hinterlegten Tourwerte sind für diese Gipfelroute nicht unabhängig bestätigt.",
+  sources:[
+   {label:"AustriaWiki – Jagdhausspitze (Normalweg und Gipfelunterscheidung)",url:"https://austria-forum.org/af/AustriaWiki/Jagdhausspitze"},
+   {label:"Osttirol Tourismus – Wanderung zur Jagdhausalm (Zustieg ab Oberhausalm)",url:"https://www.osttirol.com/region-orte/alle-orte/obertilliach/wandern/detail/wanderung-zur-jagdhausalm-2009m"}
+  ],
+  routes:[
+   {name:"Jagdhausalm – Westflanke – Südgipfel – Hauptgipfel",start:"Jagdhausalm (2.009 m)",distance:null,ascent:null,descent:null,total:null,up:null,down:null,difficulty:"Schwer · ausgesetzter Schlussgrat UIAA I",type:"Normalweg · Hin- und Rückweg",description:"Von der Jagdhausalm über die Grashänge der Westflanke zunächst zum Südgipfel (3.129 m). Von dort führt der kurze, ausgesetzte Südgrat im I. Schwierigkeitsgrad zum Nordost- bzw. Hauptgipfel (3.165 m). Die Jagdhausalm ist von Osttirol über das Alpengasthaus Oberhaus und von Südtirol über das Klammljoch erreichbar. Für den Zustieg und den Gipfelanstieg werden in den verwendeten Quellen keine belastbaren gemeinsamen Strecken-, Höhenmeter- oder Zeitwerte ausgewiesen; deshalb bleiben diese Felder leer.",source:"AustriaWiki / Osttirol Tourismus",url:"https://austria-forum.org/af/AustriaWiki/Jagdhausspitze"}
+  ]
+ },
  "Kreuzspitze":{
   group:"Venedigergruppe · Sajatkamm",profileStatus:"Hochalpine Gipfeltour mit versichertem Kamin",
   description:"Die Kreuzspitze auf 3.164 m liegt oberhalb des Sajatkars. Der übliche Zustieg führt von der Neuen Sajathütte zum Schernerskopf und weiter über einen rund 80 m langen, durchgehend stahlseilgesicherten Kamin sowie einen steilen Schutthang zum Gipfel. Das ist eine ernste hochalpine Tour und keine gewöhnliche Wanderung: Trittsicherheit, Schwindelfreiheit und Erfahrung mit ausgesetzten Passagen sind zwingend; Klettersteigausrüstung und Helm werden empfohlen.",
@@ -173,6 +184,7 @@ var summitProfiles={
 var summitCoords=[
  ["Alkuser Rotspitze","Osttirol",3053,46.917222,12.731389],
  ["Hochschober","Osttirol",3242,46.942500,12.698333],
+ ["Jagdhausspitze (Südl.)","Osttirol",3165,47.009444,12.163056],
  ["Kreuzspitze","Osttirol",3164,47.046667,12.359444],
  ["Muntanitz (Großer)","Osttirol",3232,47.073611,12.589167],
  ["Petzeck","Osttirol",3283,46.948056,12.804722],
