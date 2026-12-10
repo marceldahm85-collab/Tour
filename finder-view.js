@@ -56,254 +56,1125 @@ var records=[
 ];
 
 var summitProfiles={
- "Petzeck":{
-  group:"Schobergruppe",profileStatus:"Offizielle Tourendaten · Quellenhinweise",
-  description:"Höchster Gipfel der Schobergruppe. Der Normalanstieg führt vom Parkplatz Seichenbrunn über die Niedere Seescharte und die Wangenitzseehütte zum Gipfel. Die Tourenseite nennt 3.270 m als höchsten Punkt, während die Gipfelhöhe in der Ausgangsliste und beim Alpenverein 3.283 m beträgt. Die Quelle nennt außerdem den Gipfel als Endpunkt, führt aber zugleich eine Abstiegsteilzeit auf; die Weg- und Zeitlogik ist deshalb nicht eindeutig.",
-  sources:[
-   {label:"Osttirol Tourismus – Petzeck (Tourendaten)",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/petzeck"},
-   {label:"Alpenverein – Wangenitzseehütte (Zustiege und Gipfel)",url:"https://www.alpenverein.at/wangenitzseehuette/"}
-  ],
-  routes:[
-   {name:"Seichenbrunn – Niedere Seescharte – Wangenitzseehütte – Petzeck",start:"Parkplatz Seichenbrunn",distance:16.6,ascent:1690,descent:137,total:600,up:360,down:240,difficulty:"Schwer",type:"Offizielle Tourenangabe; Endpunkt laut Quelle: Gipfel",description:"Über den Steig zur Niederen Seescharte, zwischen Kreuzsee und Wangenitzsee zur Wangenitzseehütte und anschließend über den markierten, teilweise steilen Gipfelanstieg. Die Quelle führt 10 Stunden Gesamtzeit (6 Stunden Aufstieg, 4 Stunden Abstieg) an, obwohl als Endpunkt der Gipfel genannt wird. Werte daher mit diesem Quellenhinweis verwenden.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/petzeck"},
-   {name:"Iselsberg – Wangenitzseehütte – Petzeck",start:"Iselsberg",distance:null,ascent:null,descent:null,total:null,up:null,down:null,difficulty:"Nicht separat ausgewiesen",type:"Alternativer Hütten-Zustieg",description:"Der Alpenverein nennt für den Hütten-Zustieg ab Iselsberg 5 Stunden und ab Wangenitzseehütte zum Petzeck weitere 2:30 Stunden. Eine belastbare Gesamtstrecke, Höhenmeterbilanz und Gesamtgehzeit für diese Kombination sind in der Quelle nicht angegeben und werden daher nicht addiert.",source:"Alpenverein – Wangenitzseehütte",url:"https://www.alpenverein.at/wangenitzseehuette/"}
-  ]
- },
- "Alkuser Rotspitze":{
-  group:"Schobergruppe",profileStatus:"Offizielle Tourendaten · Höhenangabe uneinheitlich",
-  description:"Die offizielle Tourenbeschreibung führt vom Parkplatz Seichenbrunn über Trelebitschalm und Trelebitschsee. Im oberen Bereich verlässt die beschriebene Route den markierten Weg; der Gipfelanstieg verläuft über felsiges Blockgelände und verlangt gute Orientierung. Die Tourenseite nennt in den Metadaten 3.020 m, in der Beschreibung aber 3.053 m. Der Excel-Gipfelwert 3.053 m bleibt erhalten.",
-  sources:[
-   {label:"Osttirol Tourismus – Alkuser Rotspitze",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/alkuser-rotspitze"}
-  ],
-  routes:[
-   {name:"Seichenbrunn – Trelebitschalm – Trelebitschsee – Alkuser Rotspitze",start:"Parkplatz Seichenbrunn",distance:12.2,ascent:1200,descent:1350,total:540,up:300,down:240,difficulty:"Schwer",type:"Offizielle Tourenangabe; Rückwegstatus auf Quellseite nicht eindeutig",description:"Über Weg 942 zur Trelebitschalm und weiter zum Trelebitschsee. Oberhalb des Sees wird die markierte Route verlassen; der weitere Anstieg führt über teils schlecht markierte Passagen und felsiges Blockgelände zum Gipfel. Gute Orientierung, Trittsicherheit und alpine Erfahrung sind erforderlich.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/alkuser-rotspitze"}
-  ]
- },
- "Böses Weibl":{
-  group:"Schobergruppe",profileStatus:"Offizielle Tourendaten · Höhenangabe uneinheitlich",
-  description:"Der Anstieg führt vom Parkplatz Glocknerwinkel über Metoizalm (Nigglalm) und Peischlachtörl auf das Böse Weibl. Die Tourenseite nennt in den Metadaten 3.112 m, die Beschreibung 3.121 m. Der ursprüngliche Listenwert 3.121 m bleibt erhalten.",
-  sources:[
-   {label:"Osttirol Tourismus – Böses Weibl",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/boeses-weibl-6557"}
-  ],
-  routes:[
-   {name:"Glocknerwinkel – Metoizalm – Peischlachtörl – Böses Weibl",start:"Parkplatz Glocknerwinkel",distance:14.1,ascent:1193,descent:1203,total:480,up:240,down:null,difficulty:"Schwer",type:"Rundweg laut Ausgangs- und Endpunktangabe",description:"Etwa 150 m vor dem Parkplatz zweigt der Weg Richtung Peischlachtörl ab. Über die Metoizalm (Nigglalm) zur Unterstandshütte am Peischlachtörl und anschließend über AV-Weg 911, zuletzt steil und geröllreich, zum Gipfel. Die Quelle nennt 8 Stunden Gesamtzeit und 4 Stunden Aufstiegszeit; eine separate Abstiegszeit ist nicht angegeben.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/boeses-weibl-6557"},
-   {name:"Abstieg über Lesachtal – Lesachalm – Glödis Refugium",start:"Böses Weibl",distance:null,ascent:null,descent:null,total:null,up:null,down:null,difficulty:"Nicht separat ausgewiesen",type:"Alternative Abstiegsvariante · Punkt zu Punkt",description:"Osttirol Tourismus beschreibt diese Abstiegsvariante über Lesachtal und Lesachalm zum Glödis Refugium und weiter nach Kals/Lesach. Für diese Variante werden keine separaten Strecken-, Höhenmeter- oder Zeitwerte veröffentlicht.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/boeses-weibl-6557"}
-  ]
- },
- "Hochschober":{
-  group:"Schobergruppe",profileStatus:"Offizielle Tourendaten",
-  description:"Namensgebender Gipfel der Schobergruppe. Die Route führt von der Leibnitzbachbrücke über die Hochschoberhütte und Schoberlacke zur Staniskascharte. Danach über den steilen Westrücken und den Verbindungsgrat zum Gipfel. Die Quelle weist auf brüchiges, steinschlaggefährdetes Gelände sowie ausgesetzte und seilversicherte Passagen hin.",
-  sources:[
-   {label:"Osttirol Tourismus – Hochschober 3.242 m",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-hochschober-3242m-8882"},
-   {label:"Österreichs Wanderdörfer – Hochschober",url:"https://www.wanderdoerfer.at/wanderweg/wanderung-hochschober-3-242m/"}
-  ],
-  routes:[
-   {name:"Leibnitzbachbrücke – Hochschoberhütte – Staniskascharte – Hochschober",start:"Parkplatz Leibnitzbachbrücke",distance:14.4,ascent:1590,descent:1590,total:600,up:330,down:270,difficulty:"Schwer",type:"Hin- und Rückweg auf gleichem Weg",description:"Vom Parkplatz zur Hochschoberhütte, weiter zur Schoberlacke und durch ein Blockkar zur Staniskascharte (2.930 m). Über den steilen Westrücken zum Vorgipfel und über den Verbindungsgrat zum Hauptgipfel. Der Abstieg erfolgt laut Quelle auf demselben Weg. Die Tourenseite nennt als höchsten Punkt 3.240 m; der ursprüngliche Gipfelwert 3.242 m bleibt erhalten.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-hochschober-3242m-8882"}
-  ]
- },
- "Cima Frugnoni":{
-  group:"Karnischer Hauptkamm",profileStatus:"Quellengeprüft · Alpenvereinaktiv-Tour",
-  description:"Vom Freizeitzentrum Kartitsch durch das Winklertal zur Obstanserseehütte und weiter über den Obstanser Sattel am Grat zum Gipfel. Entlang der Route finden sich Relikte des Gebirgskriegs im Ersten Weltkrieg.",
-  sources:[{label:"Alpenvereinaktiv – Cima Frugnoni ab Kartitsch",url:"https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/cima-frugnoni-von-kartitsch-ueber-oberstansersattel/14549974/"}],
-  routes:[{name:"Kartitsch – Winklertal – Obstanserseehütte – Oberstanser Sattel – Cima Frugnoni",start:"Freizeitzentrum Kartitsch",distance:15.1,ascent:1195,descent:1195,total:420,up:null,down:null,difficulty:"Mittel",type:"Hin- und Rückweg",description:"Über das Winklertal und den Obstanser Boden zur Obstanserseehütte, danach über den Obstanser Sattel und den Grat zum Gipfel. Abstieg entlang des Aufstiegs. Quelle nennt 7 Stunden gesamt, ohne getrennte Auf-/Abstiegszeiten.",source:"Alpenvereinaktiv / verifizierter Partner",url:"https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/cima-frugnoni-von-kartitsch-ueber-oberstansersattel/14549974/"}]
- },
- "Degenhorn (Großes)":{
-  group:"Villgrater Berge",profileStatus:"Zwei getrennt dokumentierte Wanderanstiege",
-  description:"Zwei eigenständige Zugänge: ein längerer Anstieg ab Volkzeiner Hütte und eine bergbahnabhängige Variante ab Bergstation Brunnalmbahn. Messwerte werden nicht vermischt. Die direkte Gratabstiegsvariante ist eine Klettertour.",
-  sources:[
-   {label:"Osttirol Tourismus – ab Volkzeiner Hütte",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-gr-degenhorn-2946-m"},
-   {label:"Osttirol Tourismus – ab Bergstation Brunnalmbahn",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-grossen-degenhorn-2946m"}
-  ],
-  routes:[
-   {name:"Volkzeiner Hütte – Heimkaralm – Schrentenbachboden – Degenhornsee – Kleines Degenhorn – Großes Degenhorn",start:"Parkplatz / Volkzeiner Hütte (1.880 m)",distance:13,ascent:1130,descent:1130,total:390,up:210,down:180,difficulty:"Schwer",type:"Hin- und Rückweg; alternativ Abstieg über Oberstalleralm",description:"Über Heimkaralm und Schrentenbachböden zur Ochsenlenke, weiter zum Degenhornsee und über das Kleine Degenhorn auf schmalem Grat zum Gipfel. Quelle: 6:30 h gesamt, 3:30 h Aufstieg, 3 h Abstieg. Höchster Punkt der Tourenseite 2.920 m; Gipfelhöhe 2.946 m bleibt separat.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-gr-degenhorn-2946-m"},
-   {name:"Bergstation Brunnalmbahn – Ochsenlenke – Degenhornsee – Kleines Degenhorn – Großes Degenhorn",start:"Bergstation Brunnalmbahn / Mooserberg I",distance:10.2,ascent:623,descent:623,total:285,up:165,down:120,difficulty:"Mittel",type:"Bergbahn-Zustieg; Rückweg zur Bergstation",description:"Mit der Brunnalmbahn zu den oberen Ausgangshöhen, dann markiert zur Ochsenlenke, zum Degenhornsee und über das Kleine Degenhorn zum Gipfel. Quelle: 4:45 h gesamt, 2:45 h Aufstieg, 2 h Abstieg. Direkter Gratweg ist eine Klettervariante und nicht in diesen Gehzeiten enthalten.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-grossen-degenhorn-2946m"}
-  ]
- },
- "Ederplan":{
-  group:"Kreuzeckgruppe",profileStatus:"Gipfelrunde und Talzustieg getrennt ausgewiesen",
-  description:"Der Ederplan ist der westlichste Eckpfeiler der Kreuzeckgruppe. Der Rundweg ab Zwischenberger Sattel führt zum Gipfel. Ein längerer Talzustieg ab Schwimmbad Dölsach ist ebenfalls dokumentiert, endet laut Quelle aber am Anna-Schutzhaus (1.985 m), nicht am Gipfelkreuz auf 2.062 m.",
-  sources:[
-   {label:"Osttirol Tourismus – Rundwanderung Ederplan",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/rundwanderung-ederplan-2062m"},
-   {label:"Tirol – Anna Schutzhaus am Ederplan",url:"https://www.tirol.at/aktivitaeten/sport/wandern/wandertouren/anna-schutzhaus-am-ederplan"}
-  ],
-  routes:[
-   {name:"Zwischenberger Sattel – Anna-Schutzhaus – Ederplan – Zwischenberger Sattel",start:"Parkplatz Zwischenberger Sattel (1.474 m)",distance:7.27,ascent:603,descent:603,total:240,up:null,down:null,difficulty:"Mittel",type:"Rundtour",description:"Waldweg stetig bergauf, über Lichtungen zum Anna-Schutzhaus und weiter zum Gipfelkreuz; Rückkehr zum Zwischenberger Sattel. Quelle nennt 4 h gesamt, ohne Auf-/Abstiegsaufteilung.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/rundwanderung-ederplan-2062m"},
-   {name:"Schwimmbad Dölsach – Görtschach – Anna-Schutzhaus",start:"Parkplatz Schwimmbad Dölsach",distance:20.5,ascent:1338,descent:1253,total:540,up:null,down:null,difficulty:"Leicht",type:"Talzustieg · Endpunkt Hütte, nicht Gipfel",description:"Langer Forstwegzustieg über Görtschach zum Anna-Schutzhaus. Die Quelle nennt als Endpunkt die Hütte auf 1.985 m; der Gipfelabstecher ist nicht eindeutig in den 20,5 km und 9 h enthalten. Werte sind daher keine bestätigten Gipfel-Rundtourdaten.",source:"Tirol / TVB Osttirol",url:"https://www.tirol.at/aktivitaeten/sport/wandern/wandertouren/anna-schutzhaus-am-ederplan"}
-  ]
- },
- "Finsterkarspitze":{
-  group:"Lasörlinggruppe (Venedigergruppe)",profileStatus:"Quellenwerte weichen ab · hochalpiner Gipfelanstieg",
-  description:"Normalanstieg ab Ströden durch das Großbachtal zur Neuen Reichenberger Hütte und zum Bödensee. Der Gipfelaufbau verläuft teilweise weglos über Blockgelände und den Westgrat; eine Kletterstelle I ist beschrieben. Quellen nennen unterschiedliche Werte: 18 km / 6 h bei Alpintouren und 24,2 km / 9:20 h bei 3000er-Osttirol mit optionalem E-Bike-Abschnitt. Werte werden nicht gemittelt.",
-  sources:[
-   {label:"Alpintouren – Finsterkarspitze ab Ströden",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_26227.html"},
-   {label:"3000er-Osttirol – Finsterkarspitze",url:"https://3000er-osttirol.at/lasoerlinggruppe-touren/finsterkarspitze"},
-   {label:"Nature Classic – Bödensee-Umrahmung",url:"https://nature-classic.at/tourenbuch/archiv-bergsteigen/1653-finsterkarspitze-venedigergruppe.html"}
-  ],
-  routes:[
-   {name:"Ströden – Islitzeralm – Pebellalm – Umbalfälle – Daberlenke – Neue Reichenberger Hütte – Bödensee – Finsterkarspitze",start:"Parkplatz Ströden",distance:18,ascent:1650,descent:1650,total:360,up:null,down:null,difficulty:"Schwer · alpine Route / Kletterstelle I",type:"Hin- und Rückweg",description:"Über Islitzeralm und Pebellalm ins Umbaltal, weiter über Daberlenke und Sentenböden zur Neuen Reichenberger Hütte. Am Bödensee über Steigspuren und Steinmänner unter den Gipfelaufbau, über den Westgrat zum Vorgipfel und über eine kurze Kletterstelle I zum Gipfel. Alpintouren nennt 18 km, 1.650 hm im Auf- und Abstieg und 6 h; dieser ältere Quellenwert wird nicht mit anderen Veröffentlichungen kombiniert.",source:"Alpintouren.com (2011)",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_26227.html"},
-   {name:"Bödensee-Umrahmung über Hainzenspitze und Kesselpater",start:"Vordere Trojeralm (alternativ St. Jakob in Defereggen)",distance:null,ascent:null,descent:null,total:null,up:null,down:null,difficulty:"Sehr anspruchsvoll · Kletterstellen II und III",type:"Alpine Überschreitung · keine normale Wanderroute",description:"Über Kesselsee, Satteltiefe, Hainzenspitze und Kesselpater zur Finsterkarspitze und über den Normalweg zur Reichenberger Hütte. Quelle nennt 1.800 hm ab Vorderer Trojeralm beziehungsweise 2.200 hm ab St. Jakob, jedoch keine einheitliche Strecken- oder Zeitangabe. Wegen Kletterstellen II und III klar vom Normalanstieg getrennt.",source:"Nature Classic",url:"https://nature-classic.at/tourenbuch/archiv-bergsteigen/1653-finsterkarspitze-venedigergruppe.html"}
-  ]
- },
- "Golzentipp":{
-  group:"Gailtaler Alpen",profileStatus:"Zwei Sommerzustiege quellengeprüft",
-  description:"Zwei klar getrennte Sommerzugänge: die kurze Gipfelwanderung ab Bergstation der Golzentippbahn und der Fußaufstieg ab Dorfzentrum Obertilliach über Gripp. Die Gondelfahrt ist nicht Teil der Gehzeit.",
-  sources:[{label:"Osttirol Tourismus – Genusswanderung ab Bergstation",url:"https://www.osttirol.com/region-orte/alle-orte/obertilliach/wandern/detail/genusswanderung-zum-golzentipp"},{label:"Osttirol Tourismus – Aufstieg über Gripp",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-golzentipp-ueber-gripp-nr-47-2317m-7564"}],
-  routes:[
-   {name:"Bergstation Golzentippbahn – Jochsee – Golzentipp",start:"Bergstation Golzentippbahn",distance:5.6,ascent:267,descent:267,total:120,up:60,down:45,difficulty:"Leicht",type:"Hin- und Rückweg · Bergbahn-Zustieg",description:"Von der Bergstation über die Kindermeile und am Speicherteich vorbei zum Jochsee, anschließend über Kutteschupfen zum Gipfel. Die Gondelfahrt ab Obertilliach ist nicht in den Tourendaten enthalten. Quelle nennt 2 Stunden gesamt, 1 Stunde Aufstieg und 45 Minuten Abstieg.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/region-orte/alle-orte/obertilliach/wandern/detail/genusswanderung-zum-golzentipp"},
-   {name:"Obertilliach – Gripp – Golzentipp (Weg Nr. 47)",start:"Zentrum Obertilliach",distance:5.6,ascent:860,descent:null,total:150,up:150,down:null,difficulty:"Mittel",type:"Einfacher Gipfelaufstieg · Rückwegdaten nicht separat veröffentlicht",description:"Vom Dorfzentrum zum nördlichen Ortsrand und über Weg Nr. 47 durch Wald und über Bergwiesen zum Sattel westlich des Gipfels; zuletzt steiler zum Gipfel. Quelle veröffentlicht 2:30 Stunden als Aufstiegszeit und 860 hm bergauf, aber keine Abstiegswerte. Die 5,6 km werden nicht eigenständig verdoppelt.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-golzentipp-ueber-gripp-nr-47-2317m-7564"}
-  ]
- },
- "Innerer Knorrkogel":{
-  group:"Venedigergruppe · Gschlößkamm",profileStatus:"Lange Talroute und Hüttenanstieg getrennt",
-  description:"Der Innere Knorrkogel (2.882 m) liegt im Gschlößkamm der Venedigergruppe. Eine lange Tour führt aus dem Frosnitztal über die Badener Hütte und den teils seilgesicherten Venediger Höhenweg zum Löbbentörl und über den Südwestgrat zum Gipfel. Alternativ kann die Badener Hütte als Stützpunkt genutzt werden; Hüttenzustieg und Gipfelanstieg bleiben getrennte Etappen.",
-  sources:[{label:"Alpenvereinaktiv – Innerer Knorrkogel aus dem Frosnitztal",url:"https://www.outdooractive.com/de/route/bergtour/venediger-gruppe/innerer-knorrkogel-2882m-aus-dem-frosnitztal/32589408/"},{label:"Alpenverein – Badener Hütte",url:"https://www.alpenverein.at/badenerhuette/index.php"},{label:"Alpintouren – Innerer Knorrkogel",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_29864.html"}],
-  routes:[
-   {name:"Gruben – Frosnitztal – Badener Hütte – Löbbentörl – Innerer Knorrkogel",start:"Gruben im Tauerntal",distance:29.8,ascent:1700,descent:1700,total:720,up:null,down:null,difficulty:"Mittel · T4, teils ausgesetzt und seilgesichert",type:"Hin- und Rückweg",description:"Durch das Frosnitztal über Mitteldorfer Alm und Zedlacher Alm zur Badener Hütte. Danach auf dem Venediger Höhenweg teils ausgesetzt und seilgesichert durch die Ostflanke der Kristallwand zum Löbbentörl und über den Südwestgrat zum Gipfel. Abstieg entlang des Anstiegs. Quelle nennt 29,8 km, 1.700 hm Auf- und Abstieg und 12 Stunden.",source:"Alpenvereinaktiv / Alpenverein Braunau",url:"https://www.outdooractive.com/de/route/bergtour/venediger-gruppe/innerer-knorrkogel-2882m-aus-dem-frosnitztal/32589408/"},
-   {name:"Badener Hütte – Innerer Knorrkogel",start:"Badener Hütte (2.608 m)",distance:null,ascent:null,descent:null,total:null,up:120,down:null,difficulty:"Alpin · Blockgelände und steile Bergwiesen",type:"Gipfelanstieg ab Hüttenstützpunkt · keine vollständige Talrunde",description:"Die Alpenvereinsseite nennt für den Inneren Knorrkogel ab der Badener Hütte 2 Stunden Gehzeit. Streckenlänge und Höhenmeter dieser Etappe werden dort nicht ausgewiesen. Der Hüttenzustieg ist separat angegeben: 7 Stunden ab Matreier Tauernhaus oder 5:30 Stunden ab Innergschlöß; diese Zeiten sind nicht Bestandteil des Gipfelanstiegs.",source:"Alpenverein – Badener Hütte",url:"https://www.alpenverein.at/badenerhuette/index.php"}
-  ]
- },
- "Jagdhausspitze (Südl.)":{
-  group:"Venedigergruppe · Glockhauskamm",profileStatus:"Hauptgipfel eindeutig zugeordnet · Normalweg mit ausgesetztem Schlussgrat",
-  description:"Ziel dieses Eintrags ist der Hauptgipfel der Jagdhausspitze auf 3.165 m (Große Jagdhausspitze), nicht der eigenständige Südgipfel auf 3.129 m. Der Normalweg führt von der Jagdhausalm über die Westflanke zunächst zum Südgipfel und anschließend über den kurzen, ausgesetzten Südgrat (UIAA I) zum Hauptgipfel. Der Südgipfel ist damit ein Zwischenpunkt der Route. Die ursprüngliche Excel-Bezeichnung „Jagdhausspitze (Südl.)“ und ihre Zahlen bleiben im Finder unverändert; die dort hinterlegten Tourwerte sind für diese Gipfelroute nicht unabhängig bestätigt.",
-  sources:[
-   {label:"AustriaWiki – Jagdhausspitze (Normalweg und Gipfelunterscheidung)",url:"https://austria-forum.org/af/AustriaWiki/Jagdhausspitze"},
-   {label:"Osttirol Tourismus – Wanderung zur Jagdhausalm (Zustieg ab Oberhausalm)",url:"https://www.osttirol.com/region-orte/alle-orte/obertilliach/wandern/detail/wanderung-zur-jagdhausalm-2009m"}
-  ],
-  routes:[
-   {name:"Jagdhausalm – Westflanke – Südgipfel – Hauptgipfel",start:"Jagdhausalm (2.009 m)",distance:null,ascent:null,descent:null,total:null,up:null,down:null,difficulty:"Schwer · ausgesetzter Schlussgrat UIAA I",type:"Normalweg · Hin- und Rückweg",description:"Von der Jagdhausalm über die Grashänge der Westflanke zunächst zum Südgipfel (3.129 m). Von dort führt der kurze, ausgesetzte Südgrat im I. Schwierigkeitsgrad zum Nordost- bzw. Hauptgipfel (3.165 m). Die Jagdhausalm ist von Osttirol über das Alpengasthaus Oberhaus und von Südtirol über das Klammljoch erreichbar. Für den Zustieg und den Gipfelanstieg werden in den verwendeten Quellen keine belastbaren gemeinsamen Strecken-, Höhenmeter- oder Zeitwerte ausgewiesen; deshalb bleiben diese Felder leer.",source:"AustriaWiki / Osttirol Tourismus",url:"https://austria-forum.org/af/AustriaWiki/Jagdhausspitze"}
-  ]
- },
- "Lasörling":{
-  group:"Venedigergruppe · Lasörlinggruppe",profileStatus:"Zwei offizielle Zustiegsvarianten · Rundtour und Gipfelanstieg",
-  description:"Der Lasörling ist mit 3.098 m der höchste Gipfel der Lasörlinggruppe. Die Gruppe bildet nach Alpenvereinseinteilung den südöstlichen Teil der Venedigergruppe. Der Gipfelanstieg ab der Lasörlinghütte führt über den Lasörling Höhenweg Richtung Prägrater Törl und anschließend über steileres Geröll- und Blockgelände zum Gipfel. Trittsicherheit und Schwindelfreiheit sind erforderlich; die Tour ist als schwer eingestuft.",
-  sources:[
-   {label:"Osttirol Tourismus – Lasörling ab Virgen/Niedermauern",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-lasoerling-3098m-aufstieg-virgen"},
-   {label:"Osttirol Tourismus – Lasörling ab Prägraten",url:"https://www.osttirol.com/natur/nationalpark-hohe-tauern/detail/wanderung-lasoerling-3098m-aufstieg-praegraten-ag"},
-   {label:"AustriaWiki – Lasörling (Gipfel, Gruppe und Normalweg)",url:"https://austria-forum.org/af/AustriaWiki/Las%C3%B6rling"}
-  ],
-  routes:[
-   {name:"Niedermauern – Lasörlinghütte – Lasörling – zurück",start:"Parkplatz Lasörlinghütte, Niedermauern (ca. 1.150 m)",distance:22,ascent:1940,descent:1940,total:720,up:450,down:null,difficulty:"Schwer · steiler Geröll- und Blockanstieg",type:"Hin- und Rückweg · Rundtour",description:"Vom Parkplatz durch das Mullitztal zur Lasörlinghütte. Von dort auf dem Lasörling Höhenweg Nr. 90 westwärts und kurz vor dem Prägrater Törl rechts über eine steile Geröllflanke und Blockgelände zum Gipfel. Osttirol Tourismus nennt 22 km, 1.940 hm im Auf- und Abstieg, 12 Stunden Gesamtgehzeit und 7:30 Stunden im Aufstieg. Eine separate Abstiegszeit ist nicht angegeben.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-lasoerling-3098m-aufstieg-virgen"},
-   {name:"Prägraten – Lasnitzenhütte – Lasörlingscharte – Lasörling",start:"Parkplatz Freizeitzentrum Gries, Prägraten (ca. 1.300 m)",distance:18.6,ascent:1823,descent:22,total:720,up:435,down:null,difficulty:"Schwer · schwarzer Bergweg, letzte Höhenmeter zur Lasörlingscharte seilversichert",type:"Gipfelanstieg · Quellenangabe endet am Gipfel; keine bestätigte Rundtour",description:"Vom Freizeitzentrum Gries über den Zustieg zur Lasnitzenhütte und Weg Nr. 314. Weiter auf dem teilweise markierten schwarzen Bergweg Nr. 82 zur Lasörlingscharte; die letzten Höhenmeter zur Scharte sind seilversichert. Dort treffen die Virgen- und Prägraten-Varianten zusammen. Osttirol Tourismus veröffentlicht 18,6 km, 1.823 hm Aufstieg, 22 hm Abstieg und 12 Stunden Gesamtgehzeit. Da die Quelle den Gipfel als Endpunkt nennt und die Abstiegshöhenmeter auffällig gering sind, werden diese Werte nicht als bestätigte Rundtour interpretiert.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/natur/nationalpark-hohe-tauern/detail/wanderung-lasoerling-3098m-aufstieg-praegraten-ag"}
-  ]
- },
- "Kreuzspitze":{
-  group:"Venedigergruppe · Sajatkamm",profileStatus:"Hochalpine Gipfeltour mit versichertem Kamin",
-  description:"Die Kreuzspitze auf 3.164 m liegt oberhalb des Sajatkars. Der übliche Zustieg führt von der Neuen Sajathütte zum Schernerskopf und weiter über einen rund 80 m langen, durchgehend stahlseilgesicherten Kamin sowie einen steilen Schutthang zum Gipfel. Das ist eine ernste hochalpine Tour und keine gewöhnliche Wanderung: Trittsicherheit, Schwindelfreiheit und Erfahrung mit ausgesetzten Passagen sind zwingend; Klettersteigausrüstung und Helm werden empfohlen.",
-  sources:[{label:"Sajathütte – Kreuzspitze 3.164 m",url:"https://www.sajathuette.at/kreuzspitze-3164-m/"},{label:"Osttirol Tourismus – Neue Sajathütte",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/neue-sajathuette-2600m"},{label:"Hinterbichl – Tourenbeschreibung Kreuzspitze",url:"https://www.hinterbichl.at/touren/gipfeltouren/kreuzspitze/"}],
-  routes:[
-   {name:"Neue Sajathütte – Schernerskopf – Kreuzspitze",start:"Neue Sajathütte (2.600 m)",distance:null,ascent:560,descent:560,total:210,up:150,down:90,difficulty:"Sehr anspruchsvoll · versicherter Kamin, Klettersteig A/B",type:"Hin- und Rückweg",description:"Von der Sajathütte etwa 30 Minuten zum Einstieg im nördlichen Sajatkar, vorbei am Knappenloch zum Schernerskopf. Ein rund 80 m langer Kamin ist durchgehend mit Stahlseilen versichert; anschließend über steilen, steinigen Hang zum Gipfel. Die Sajathütte nennt rund 2 Stunden Aufstieg; eine lokale Tourenbeschreibung nennt 2 bis 2:30 Stunden hinauf, etwa 1:30 Stunden zurück und rund 560 hm ab Hütte. Die Streckenlänge ist nicht veröffentlicht.",source:"Sajathütte / Hinterbichl",url:"https://www.sajathuette.at/kreuzspitze-3164-m/"}
-  ]
- },
-
- "Nussingkogel":{
-  group:"Granatspitzgruppe · Muntanitzkamm",profileStatus:"Zwei getrennte Süd-Anstiege · unterschiedliche Quellenwerte",
-  description:"Der Nussingkogel (2.989 m) wird von Süden über die Steiner Alm erreicht. Die Routen verlaufen ab der Alm teilweise weglos über steile Grashänge und anschließend über einen zunehmend scharfen, stellenweise ausgesetzten Grat am Trigenköpfl vorbei. Die beiden dokumentierten Startvarianten und ihre Werte werden getrennt geführt; die Höhenangabe 2.989 m aus der Gipfelliste bleibt maßgeblich.",
-  sources:[
-   {label:"Nature Classic – Nussingkogel ab Glanz",url:"https://www.nature-classic.at/tourenbuch/aktuell/1601-nussingkogel-granatspitzgruppe-2.html"},
-   {label:"Bergfex – Nussingkogel ab Äußerer Steiner Alm",url:"https://www.bergfex.com/sommer/tirol/touren/hochtour/2553773,nussingkogel-2991m-matrei-in-osttirol-tirol/"},
-   {label:"Alpintouren – Von Stein auf den Nussingkogel",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_18752.html"}
-  ],
-  routes:[
-   {name:"Glanz – Edelweißwiese – Äußere Steiner Alm – Südkamm – Trigenköpfl – Nussingkogel",start:"Parkplatz Glanz (ca. 1.520 m)",distance:null,ascent:1500,descent:null,total:null,up:null,down:null,difficulty:"Schwer / weglos",type:"Südroute ab Glanz · Werte teilweise nicht veröffentlicht",description:"Über Glanzer Berg und Edelweißwiese zur Äußeren Steiner Alm, anschließend über den Südkamm und das Trigenköpfl zum Gipfel. Nature Classic nennt rund 1.500 hm Aufstieg, veröffentlicht aber keine belastbare Streckenlänge oder Gehzeit. Der untere Teil ist stellenweise steil und weglos; der obere Kamm wird zunehmend scharf.",source:"Nature Classic",url:"https://www.nature-classic.at/tourenbuch/aktuell/1601-nussingkogel-granatspitzgruppe-2.html"},
-   {name:"Äußere Steiner Alm – Südkamm – Trigenköpfl – Nussingkogel – zurück",start:"Äußere Steiner Alm (ca. 1.908 m)",distance:11.84,ascent:1161,descent:null,total:302,up:null,down:null,difficulty:"Mittel (Bergfex)",type:"Hin- und Rückweg · Drittanbieterwerte",description:"Ab der Äußeren Steiner Alm zunächst Richtung Innere Steiner Alm, dann weglos über markierte Grasrücken und einen steinigen Rücken zum Gipfel; Rückweg über den Aufstiegsweg. Bergfex nennt 11,84 km, 1.161 hm Aufstieg und 5:02 h Gesamtzeit. Die Bergfex-Überschrift nennt 2.991 m, die Wegpunkte und die Gipfelliste 2.989 m; die Gipfelhöhe wird daher nicht geändert. Die Quelle weist ausdrücklich auf Schwindelfreiheit und Kondition hin.",source:"Bergfex",url:"https://www.bergfex.com/sommer/tirol/touren/hochtour/2553773,nussingkogel-2991m-matrei-in-osttirol-tirol/"}
-  ]
- },
- "Schleinitz":{
-  group:"Schobergruppe",profileStatus:"Offizielle Tourendaten · Bergbahn-Zustieg getrennt",
-  description:"Der aussichtsreiche Gipfel wird üblicherweise von Zettersfeld über Steinermandl, Goiselemandl-Nähe und die Neualplseen erreicht. Die offizielle Tourenbeschreibung nennt 2.905 m, während der ursprüngliche Gipfellistenwert 2.904 m beträgt; der Listenwert bleibt unverändert. Die Auffahrt mit Gondel und Sessellift ist vom eigentlichen Fußweg zu unterscheiden.",
-  sources:[
-   {label:"Osttirol Tourismus – Schleinitz",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/schleinitz-5091"}
-  ],
-  routes:[
-   {name:"Steinermandl – Neualplschneid – Neualplseen – Schleinitz",start:"Bergstation Steinermandl (2.213 m)",distance:9.1,ascent:750,descent:740,total:210,up:150,down:60,difficulty:"Schwer",type:"Gipfeltour ab Bergstation · Auffahrt separat",description:"Von Steinermandl über den AV-Weg 913 in Richtung Goiselemandl und Neualplschneid zu den Neualplseen. Über Moränengelände und Blockpassagen zum Südgrat und weiter zum Gipfel. Die offizielle Gehzeit beträgt 3:30 h (2:30 h Aufstieg, 1:00 h Abstieg). Gondel und Sessellift ab Zettersfeld-Talstation sind nicht in den Gehzeitwerten enthalten.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/schleinitz-5091"}
-  ]
- },
- "Regenstein":{
-  group:"Deferegger Alpen",profileStatus:"Offizielle Tourendaten",
-  description:"Der Normalanstieg führt von der Blosbrücke in das Zwenewaldtal, vorbei an Zwenewaldalm und Bloshütte über den Fenstersteig zum Geigensee und weiter zum Regenstein. Die offizielle Tourenseite weist die Runde als schwere Bergtour aus.",
-  sources:[
-   {label:"Osttirol Tourismus – Regenstein 2.891 m",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-regenstein-2891m-7171"}
-  ],
-  routes:[
-   {name:"Blosbrücke – Zwenewaldalm – Bloshütte – Fenstersteig – Geigensee – Regenstein – zurück",start:"Parkplatz Blosbrücke (ca. 1.100 m)",distance:9.6,ascent:1772,descent:1772,total:720,up:420,down:300,difficulty:"Schwer",type:"Hin- und Rückweg laut Start-/Endpunktangabe",description:"Von der Blosbrücke über den Fahrweg in das Zwenewaldtal, vorbei an der Zwenewaldalm zur Bloshütte. Weiter über den Fenstersteig (Nr. 58) zum Geigensee und zum Gipfel. Die offizielle Tourenseite nennt 9,6 km, 1.772 hm im Auf- und Abstieg sowie 12:00 h Gesamtgehzeit (7:00 h Aufstieg, 5:00 h Abstieg).",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-regenstein-2891m-7171"}
-  ]
- },
- "Weiße Spitze":{
-  group:"Villgrater Berge",profileStatus:"Offizielle Tourendaten · Endpunktangabe uneinheitlich",
-  description:"Der Anstieg führt von der Oberstalleralm über Steig Nr. 17 zur Schlötterlenke und anschließend über den Südgrat mit Blockgelände und Kletterstellen im I. Schwierigkeitsgrad zum Gipfel. Die offizielle Seite nennt 2.962 m in Titel und Beschreibung, führt in den Tourenmetadaten aber 2.935 m als höchsten Punkt; der ursprüngliche Gipfellistenwert 2.962 m bleibt erhalten. Die Quellseite nennt einen Gipfel-Endpunkt und zugleich Abstiegswerte, weshalb der Rundwegstatus nicht als gesichert dargestellt wird.",
-  sources:[
-   {label:"Osttirol Tourismus – Weiße Spitze 2.962 m",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-weisse-spitze-2962m-4865"}
-  ],
-  routes:[
-   {name:"Oberstalleralm – Schlötterlenke – Südgrat – Weiße Spitze",start:"Parkplatz Oberstalleralm (ca. 1.670 m)",distance:9.3,ascent:1260,descent:1240,total:420,up:240,down:180,difficulty:"Schwer / I",type:"Offizielle Tourendaten · Endpunkt laut Quelle: Gipfel",description:"Über den steilen Steig Nr. 17 durch Wald und Almwiesen zur Schlötterlenke (ca. 2.700 m). Weiter über den Südgrat, zunächst breit, dann über eine sperrende Felsplatte und Blockgelände. Im oberen schmalen Gratabschnitt sind Kletterstellen im I. Grad zu bewältigen. Die Quelle nennt 7:00 h gesamt (4:00 h Aufstieg, 3:00 h Abstieg), 9,3 km sowie 1.260 hm bergauf und 1.240 hm bergab; wegen der gleichzeitig angegebenen Gipfel-Endpunktangabe wird der Rückwegstatus nicht als eindeutig bestätigt.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-weisse-spitze-2962m-4865"}
-  ]
- },
- "Zopetspitze":{
-  group:"Venedigergruppe",profileStatus:"Offizielle Tourendaten · hochalpine Gipfelpassage",
-  description:"Von der Eisseehütte führt der markierte Weg zunächst zur Zopetscharte. Danach geht es auf der anderen Gratseite in Richtung Johannishütte, bevor der markierte Weg verlassen und über rund 200 Höhenmeter steil zum Gipfel aufgestiegen wird. Die Gipfelpassage ist schwer zu finden und verläuft im unmarkierten hochalpinen Gelände; die Tourismusquelle empfiehlt bei fehlender Erfahrung ausdrücklich eine Bergführerin oder einen Bergführer.",
-  sources:[
-   {label:"Osttirol Tourismus – Zopetspitze 3.198 m",url:"https://www.osttirol.com/en/active-outdoor/hiking/detail/zopetspitze-3198m"}
-  ],
-  routes:[
-   {name:"Eisseehütte – Zopetscharte – Gratweg Richtung Johannishütte – Zopetspitze – zurück",start:"Eisseehütte (2.521 m)",distance:4.67,ascent:710,descent:710,total:255,up:150,down:105,difficulty:"Schwer / weglos",type:"Hin- und Rückweg laut Start-/Endpunktangabe",description:"Von der Eisseehütte auf markiertem Weg zur Zopetscharte und auf der anderen Seite am Gratweg Richtung Johannishütte absteigen. Anschließend den markierten Weg verlassen und über eine steile, etwa 200 m hohe Passage zum Gipfel aufsteigen. Die Quelle nennt 4,67 km, 710 hm im Auf- und Abstieg sowie 4:15 h Gesamtgehzeit (2:30 h Aufstieg, 1:45 h Abstieg). Der Einstieg zur Gipfelpassage ist schwer zu erkennen; nur mit entsprechender hochalpiner Erfahrung oder Bergführung.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/en/active-outdoor/hiking/detail/zopetspitze-3198m"}
-  ]
- },
-
-
- "Ogasilspitze":{
-  group:"Venedigergruppe · Maurerkamm",profileStatus:"Dokumentierte Nordgratroute · Bike-Zufahrt separat ausgewiesen",
-  description:"Der Ogasil (3.032 m) wird von Ströden über die Islitzer Alm und den Steig Richtung Hochkarscharte bestiegen. Oberhalb der markierten Route geht es weglos durch das Kar und über eine Schuttflanke zum Nordgrat. Die Quelle beschreibt den Nordgrat als technisch nicht besonders schwierig, verlangt aber alpine Erfahrung und gute Orientierung.",
-  sources:[{label:"3000er Osttirol – Ogasil",url:"https://3000er-osttirol.at/venedigergruppe-touren/ogasil"}],
-  routes:[{name:"Ströden – Islitzer Alm – Umbalfälle – Hochkarscharte – Nordgrat – Ogasil – zurück",start:"Parkplatz Ströden",distance:22.0,ascent:1630,descent:null,total:540,up:300,down:220,difficulty:"Mittel · weglos im oberen Teil",type:"Hin- und Rückweg · Bike-Zufahrt optional",description:"Von Ströden zur Islitzer Alm (zu Fuß ca. 25 Minuten oder per Bike). Entlang der Umbalfälle Richtung Clarahütte, bei 1.945 m Abzweigung zur Wiesbauerspitze. Über den steilen Steig und das ostseitige Kar bis knapp unter die Hochkarscharte, dann weglos über Schuttflanke zum Nordgrat und zum Gipfel. Die Quelle nennt 22,0 km, 1.630 hm und 9:00 h gesamt; davon 5:00 h Aufstieg und 3:40 h Abstieg. Zusätzlich weist sie je 10 Minuten Bike-Zufahrt und -Rückfahrt aus. Die Gehzeitanteile ergeben zusammen 8:40 h; die Zeitwerte werden daher nicht künstlich zu einer reinen Gehzeit umgerechnet.",source:"3000er Osttirol",url:"https://3000er-osttirol.at/venedigergruppe-touren/ogasil"}]
- },
- "Quirl":{
-  group:"Venedigergruppe · Maurerkamm",profileStatus:"Dokumentierte Route · oberhalb 2.400 m teilweise weglos",
-  description:"Der Quirl (3.251 m) besitzt einen Doppelgipfel; die Quelle bezeichnet Ostgipfel und Hauptgipfel. Der Anstieg führt von Ströden über die Islitzer Alm und den Bereich der Umbalfälle zur Hohen Grube. Oberhalb von etwa 2.400 m gibt es nur noch Steigspuren; der Gipfelanstieg führt durch steile Rasen- und Schuttflanken. Die Tour ist wegen ihrer Länge konditionell anspruchsvoll, technisch laut Quelle mittel.",
-  sources:[{label:"3000er Osttirol – Quirl",url:"https://3000er-osttirol.at/venedigergruppe-touren/quirl"}],
-  routes:[{name:"Ströden – Islitzer Alm – Umbalfälle – Hohe Grube – Quirl – zurück",start:"Parkplatz Ströden",distance:20.6,ascent:1850,descent:null,total:585,up:325,down:240,difficulty:"Mittel · weglos / Steigspuren",type:"Hin- und Rückweg · Bike-Zufahrt optional",description:"Von Ströden mit dem Bike zur Islitzer Alm (zu Fuß ca. 25 Minuten), weiter entlang der Umbalfälle bis zur Abzweigung Wiesbauerspitze. Durch steile Hänge und weglos über Rasenhänge zur Hohen Grube. Anschließend über sandige und steile Schuttflanken in den Sattel und zum Gipfelbereich. Die Quelle nennt 20,6 km, 1.850 hm und 9:45 h Gesamtzeit (5:25 h Aufstieg, 4:00 h Abstieg); zusätzlich sind je 10 Minuten Bike-Zufahrt und Rückfahrt angegeben. Die oberen Passagen sind nur durch Steigspuren erschlossen; Trittsicherheit ist notwendig.",source:"3000er Osttirol",url:"https://3000er-osttirol.at/venedigergruppe-touren/quirl"}]
- },
- "Törlspitze":{
-  group:"Venedigergruppe · Umbalkamm",profileStatus:"Dokumentierte Route · Bike-Zufahrt ins Schwarzachtal",
-  description:"Der Normalanstieg auf die Törlspitze (3.052 m) führt vom Schwarzachtal über das Törler Kreuz und das Schwarze Törl zum Gipfel. Die Route ist einsam und oberhalb des Törler Kreuzes unmarkiert; Steinmänner dienen der Orientierung. Einige felsige Passagen am Grat lassen sich meist umgehen, eine Stelle verlangt Trittsicherheit.",
-  sources:[{label:"3000er Osttirol – Törlspitze",url:"https://3000er-osttirol.at/venedigergruppe-touren/toerlspitze"}],
-  routes:[{name:"Oberhausalm – Jagdhausalm – Schwarzachtal – Törler Kreuz – Schwarzes Törl – Törlspitze – zurück",start:"Parkplatz Alpengasthaus Oberhausalm",distance:25.6,ascent:1280,descent:null,total:375,up:175,down:125,difficulty:"Leicht laut Quelle · weglos / Trittsicherheit",type:"Hin- und Rückweg · Bike-Zufahrt empfohlen",description:"Von der Oberhausalm über die Jagdhausalm ins Schwarzachtal. Die Quelle empfiehlt ausdrücklich die Bike-Zufahrt: 9,5 km und rund 40 Minuten bis zum Abstellplatz; Rückfahrt rund 35 Minuten. Zu Fuß über einen schwer auffindbaren Steig zum Törler Kreuz, danach weglos über Rasenhänge zum Schwarzen Törl und links über den Grat zum Gipfel. Die Quelle nennt 25,6 km, 1.280 hm und 6:15 h Gesamtzeit (2:55 h Aufstieg, 2:05 h Abstieg), zusätzlich 40 Minuten Bike-Auf- und 35 Minuten Bike-Abfahrt. Die Gesamtzeit enthält somit Bike-Anteile.",source:"3000er Osttirol",url:"https://3000er-osttirol.at/venedigergruppe-touren/toerlspitze"}]
- },
- "Vordere Kendlspitze":{
-  group:"Granatspitzgruppe · Gradötzkamm",profileStatus:"Zwei getrennte Zustiegsvarianten · Bike und Bergbahn nicht vermischt",
-  description:"Die Vordere Kendlspitze (3.085 m) besitzt mehrere Zustiege. Der Anstieg von der Goldriedbahn über das Kals-Matreier Törl und die Kalser Höhe führt über schwarze Bergwege und kurze seilversicherte Passagen. Die Variante ab Großdorf über Kehreralm und Kehrers Hochalm nutzt ein E-Bike bis auf etwa 2.240 m; anschließend folgen steile Schutt- und Geröllpassagen sowie eine seilversicherte Gipfelstelle. Diese Zustiege und ihre Zeitangaben bleiben getrennt.",
-  sources:[{label:"Almenrausch – Vordere Kendlspitze ab Goldriedbahn",url:"https://www.almenrausch.at/touren/detail/vordere-kendlspitze-3085-m-von-der-goldriedbahn/"},{label:"3000er Osttirol – Vordere Kendlspitze ab Kehrers Hochalm",url:"https://3000er-osttirol.at/granatspitzgruppe-touren/vordere-kendlspitze1"}],
-  routes:[
-   {name:"Goldried-Bergstation – Kals-Matreier Törl – Kalser Höhe – Nordwestflanke – Vordere Kendlspitze – zurück",start:"Bergstation Goldriedbahn (2.146 m)",distance:19.6,ascent:1338,descent:1338,total:420,up:240,down:180,difficulty:"Schwer · schwarze Bergwege / versicherte Passagen",type:"Hin- und Rückweg · Bergbahnauffahrt separat",description:"Von der Bergstation über das Kals-Matreier Törl und die Kalser Höhe zur Abzweigung Kendlspitze. Durch eine steile Schuttflanke und über zwei kurze drahtseilversicherte Passagen zum Gipfel; Rückweg über dieselbe Route. Almenrausch nennt 19,6 km, 1.338 hm im Auf- und Abstieg und 6:30–7:00 h Gesamtgehzeit (3:30–4:00 h bis zum Gipfel). Für Filter und Berechnungen wird der obere Zeitwert 7:00 h verwendet; die Auffahrt mit der Goldriedbahn ist nicht enthalten.",source:"Almenrausch",url:"https://www.almenrausch.at/touren/detail/vordere-kendlspitze-3085-m-von-der-goldriedbahn/"},
-   {name:"Großdorf – Kehreralm – Kehrers Hochalm – Hohes Törl – Vordere Kendlspitze – zurück",start:"Parkplatz Gondelbahn Großdorf",distance:25.6,ascent:1740,descent:null,total:385,up:165,down:110,difficulty:"Schwer · seilversicherte Gipfelpassage",type:"E-Bike & Hike · kombinierte Zeitangabe",description:"Mit dem E-Bike über Temblerhof und Kehreralm zur Kehrers Hochalm (2.240 m); anschließend zu Fuß über das Hohe Törl und das Dürrenfeld zur steilen Rinne und seilversicherten Gipfelpassage. Die Quelle nennt 25,6 km, 1.740 hm und 6:25 h gesamt, davon 2:45 h Aufstieg und 1:50 h Abstieg zu Fuß; zusätzlich 60 Minuten Bike-Auffahrt und 50 Minuten Bike-Abfahrt. Die Gesamtzeit enthält somit 1:50 h Bike-Anteil.",source:"3000er Osttirol",url:"https://3000er-osttirol.at/granatspitzgruppe-touren/vordere-kendlspitze1"}
-  ]
- },
-
-
- "Muntanitz (Großer)":{
-  group:"Granatspitzgruppe",profileStatus:"Zwei getrennte Varianten · Hüttenanstieg und Gesamttour",
-  description:"Der Große Muntanitz (3.232 m) ist der höchste Gipfel der Granatspitzgruppe. Der Normalweg führt von der Sudetendeutschen Hütte über die Wellachköpfe und den Kleinen Muntanitz zum Gipfel. Auf der Nordseite des Kleinen Muntanitz liegt eine steile, mit Stahlseil gesicherte Schlüsselstelle. Die kurze Hüttenvariante und die lange Gesamttour ab Glanz sind getrennt erfasst.",
-  sources:[
-   {label:"3000er Osttirol – Großer und Kleiner Muntanitz",url:"https://3000er-osttirol.at/granatspitzgruppe-touren/muntanitz"},
-   {label:"Sudetendeutsche Hütte – Gipfeltouren und Zustiege",url:"https://www.sudetendeutschehuette.com/dem-berg-entgegn"}
-  ],
-  routes:[
-   {name:"Parkplatz Glanz – Äußere Steiner Alm – Sudetendeutsche Hütte – Wellachköpfe – Kleiner Muntanitz – Großer Muntanitz – zurück",start:"Wanderparkplatz Glanz bei Matrei",distance:24.4,ascent:1690,descent:1690,total:600,up:340,down:260,difficulty:"Schwer · alpine Bergtour mit seilversicherter Schlüsselstelle",type:"Gesamttour ab Talparkplatz · Hin- und Rückweg",description:"Vom Parkplatz Glanz über die Äußere Steiner Alm zur Sudetendeutschen Hütte. Weiter über das Hochplateau und den Muntanitzkamm zu den Wellachköpfen und zum Kleinen Muntanitz. Auf dessen Nordseite folgt eine steile, etwa 8–10 m hohe, mit Stahlseil gesicherte Passage; danach über die Scharte zum Großen Muntanitz. Rückweg über denselben Weg. 3000er Osttirol nennt 24,4 km, 1.690 hm und 10:00 h gesamt (5:40 h Aufstieg, 4:20 h Abstieg).",
-    source:"3000er Osttirol",url:"https://3000er-osttirol.at/granatspitzgruppe-touren/muntanitz"},
-   {name:"Sudetendeutsche Hütte – Wellachköpfe – Kleiner Muntanitz – Großer Muntanitz – zurück",start:"Sudetendeutsche Hütte (2.656 m)",distance:3.7,ascent:690,descent:null,total:150,up:null,down:null,difficulty:"Schwer · alpine Bergtour mit seilversicherter Schlüsselstelle",type:"Hütten-Gipfeltour · Hin- und Rückweg",description:"Kurzer Gipfelanstieg ab der Sudetendeutschen Hütte über die Wellachköpfe und den Kleinen Muntanitz. Auf der Nordseite des Kleinen Muntanitz muss die steile, mit Stahlseil gesicherte Passage überwunden werden. Die Hüttenwebsite nennt 3,7 km, 690 hm und ca. 2:30 h. Die Zustiegszeit zur Hütte ist nicht enthalten.",
-    source:"Sudetendeutsche Hütte",url:"https://www.sudetendeutschehuette.com/dem-berg-entgegn"}
-  ]
- },
- "Umbalfälle (bis Ahrner Kopf)":{
-  group:"Venedigergruppe",profileStatus:"Zwei klar getrennte Ziele · Wasserfall-Rundweg und hochalpine Gipfeltour",
-  description:"Der ursprüngliche Excel-Eintrag bleibt unverändert. Er umfasst zwei sehr unterschiedliche Ziele ab Ströden: den leichten NaturKraftWeg zu den Umbalfällen (höchster Punkt 1.665 m) und als eigenständige, lange Bergtour den Ahrnerkopf (3.051 m). Die Kennwerte und Schwierigkeitsangaben werden nicht vermischt.",
-  sources:[
-   {label:"Osttirol Tourismus – NaturKraftWeg Umbalfälle",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/naturkraftweg-umbalfaelle"},
-   {label:"Alpintouren – Ahrnerkopf 3.051 m ab Ströden",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=26757&TourTypID=1"}
-  ],
-  routes:[
-   {name:"Parkplatz Ströden – NaturKraftWeg Umbalfälle – Parkplatz Ströden",start:"Parkplatz Ströden (ca. 1.400 m)",distance:6,ascent:257,descent:257,total:150,up:90,down:60,difficulty:"Leicht · Familienwanderung",type:"Rundtour · Wasserfall-Wanderweg, kein Gipfelanstieg",description:"Leichte Rundtour entlang der Isel durch das Umbaltal zu den Aussichtsplattformen an den Umbalfällen und zurück nach Ströden. Die offizielle Tourenangabe nennt 6,0 km, jeweils 257 hm im Auf- und Abstieg sowie 2:30 h Gesamtgehzeit (1:30 h Aufstieg, 1:00 h Abstieg). Höchster Punkt: 1.665 m. Der Zugang ist im Winter nicht möglich; im Sommer kann der Umbal-Shuttle die Wanderung abkürzen.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/naturkraftweg-umbalfaelle"},
-   {name:"Ströden – Umbaltal – Clarahütte – Kleine-Philipp-Reuter-Hütte – Vorderes Umbaltörl – Ahrnerkopf – zurück",start:"Gebührenpflichtiger Parkplatz Ströden (1.403 m)",distance:26,ascent:1650,descent:1650,total:540,up:null,down:null,difficulty:"Mittel · alpine Bergwanderung mit Blockkletterei bis UIAA I",type:"Lange Gipfeltour · Hin- und Rückweg",description:"Eigenständige hochalpine Gipfeltour auf den Ahrnerkopf (3.051 m). Von Ströden durch das Umbaltal über den Hüttenweg 911 und entlang der Umbalfälle zur Clarahütte. Weiter talein zur Kleinen-Philipp-Reuter-Hütte und zum Vorderen Umbaltörl. Von dort über den kurzen Südgrat mit leichter Blockkletterei bis UIAA I zum Gipfel. Die Quelle nennt 26 km, jeweils 1.650 hm im Auf- und Abstieg und 9:00 h Gesamtgehzeit. Diese Werte gehören ausschließlich zur Ahrnerkopf-Tour, nicht zum Wasserfall-Rundweg.",source:"Alpintouren",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=26757&TourTypID=1"}
-  ]
- },
+  "Petzeck": {
+    "group": "Schobergruppe",
+    "profileStatus": "Offizielle Tourendaten · Quellenhinweise",
+    "description": "Höchster Gipfel der Schobergruppe. Der Normalanstieg führt vom Parkplatz Seichenbrunn über die Niedere Seescharte und die Wangenitzseehütte zum Gipfel. Die Tourenseite nennt 3.270 m als höchsten Punkt, während die Gipfelhöhe in der Ausgangsliste und beim Alpenverein 3.283 m beträgt. Die Quelle nennt außerdem den Gipfel als Endpunkt, führt aber zugleich eine Abstiegsteilzeit auf; die Weg- und Zeitlogik ist deshalb nicht eindeutig.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Petzeck (Tourendaten)",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/petzeck"
+      },
+      {
+        "label": "Alpenverein – Wangenitzseehütte (Zustiege und Gipfel)",
+        "url": "https://www.alpenverein.at/wangenitzseehuette/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Seichenbrunn – Niedere Seescharte – Wangenitzseehütte – Petzeck",
+        "start": "Parkplatz Seichenbrunn",
+        "distance": 16.6,
+        "ascent": 1690,
+        "descent": 137,
+        "total": 600,
+        "up": 360,
+        "down": 240,
+        "difficulty": "Schwer",
+        "type": "Offizielle Tourenangabe; Endpunkt laut Quelle: Gipfel",
+        "description": "Über den Steig zur Niederen Seescharte, zwischen Kreuzsee und Wangenitzsee zur Wangenitzseehütte und anschließend über den markierten, teilweise steilen Gipfelanstieg. Die Quelle führt 10 Stunden Gesamtzeit (6 Stunden Aufstieg, 4 Stunden Abstieg) an, obwohl als Endpunkt der Gipfel genannt wird. Werte daher mit diesem Quellenhinweis verwenden.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/petzeck"
+      },
+      {
+        "name": "Iselsberg – Wangenitzseehütte – Petzeck",
+        "start": "Iselsberg",
+        "distance": null,
+        "ascent": null,
+        "descent": null,
+        "total": null,
+        "up": null,
+        "down": null,
+        "difficulty": "Nicht separat ausgewiesen",
+        "type": "Alternativer Hütten-Zustieg",
+        "description": "Der Alpenverein nennt für den Hütten-Zustieg ab Iselsberg 5 Stunden und ab Wangenitzseehütte zum Petzeck weitere 2:30 Stunden. Eine belastbare Gesamtstrecke, Höhenmeterbilanz und Gesamtgehzeit für diese Kombination sind in der Quelle nicht angegeben und werden daher nicht addiert.",
+        "source": "Alpenverein – Wangenitzseehütte",
+        "url": "https://www.alpenverein.at/wangenitzseehuette/"
+      }
+    ]
+  },
+  "Alkuser Rotspitze": {
+    "group": "Schobergruppe",
+    "profileStatus": "Offizielle Tourendaten · Höhenangabe uneinheitlich",
+    "description": "Die offizielle Tourenbeschreibung führt vom Parkplatz Seichenbrunn über Trelebitschalm und Trelebitschsee. Im oberen Bereich verlässt die beschriebene Route den markierten Weg; der Gipfelanstieg verläuft über felsiges Blockgelände und verlangt gute Orientierung. Die Tourenseite nennt in den Metadaten 3.020 m, in der Beschreibung aber 3.053 m. Der Excel-Gipfelwert 3.053 m bleibt erhalten.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Alkuser Rotspitze",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/alkuser-rotspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Seichenbrunn – Trelebitschalm – Trelebitschsee – Alkuser Rotspitze",
+        "start": "Parkplatz Seichenbrunn",
+        "distance": 12.2,
+        "ascent": 1200,
+        "descent": 1350,
+        "total": 540,
+        "up": 300,
+        "down": 240,
+        "difficulty": "Schwer",
+        "type": "Offizielle Tourenangabe; Rückwegstatus auf Quellseite nicht eindeutig",
+        "description": "Über Weg 942 zur Trelebitschalm und weiter zum Trelebitschsee. Oberhalb des Sees wird die markierte Route verlassen; der weitere Anstieg führt über teils schlecht markierte Passagen und felsiges Blockgelände zum Gipfel. Gute Orientierung, Trittsicherheit und alpine Erfahrung sind erforderlich.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/alkuser-rotspitze"
+      }
+    ]
+  },
+  "Böses Weibl": {
+    "group": "Schobergruppe",
+    "profileStatus": "Offizielle Tourendaten · Höhenangabe uneinheitlich",
+    "description": "Der Anstieg führt vom Parkplatz Glocknerwinkel über Metoizalm (Nigglalm) und Peischlachtörl auf das Böse Weibl. Die Tourenseite nennt in den Metadaten 3.112 m, die Beschreibung 3.121 m. Der ursprüngliche Listenwert 3.121 m bleibt erhalten.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Böses Weibl",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/boeses-weibl-6557"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Glocknerwinkel – Metoizalm – Peischlachtörl – Böses Weibl",
+        "start": "Parkplatz Glocknerwinkel",
+        "distance": 14.1,
+        "ascent": 1193,
+        "descent": 1203,
+        "total": 480,
+        "up": 240,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Rundweg laut Ausgangs- und Endpunktangabe",
+        "description": "Etwa 150 m vor dem Parkplatz zweigt der Weg Richtung Peischlachtörl ab. Über die Metoizalm (Nigglalm) zur Unterstandshütte am Peischlachtörl und anschließend über AV-Weg 911, zuletzt steil und geröllreich, zum Gipfel. Die Quelle nennt 8 Stunden Gesamtzeit und 4 Stunden Aufstiegszeit; eine separate Abstiegszeit ist nicht angegeben.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/boeses-weibl-6557"
+      },
+      {
+        "name": "Abstieg über Lesachtal – Lesachalm – Glödis Refugium",
+        "start": "Böses Weibl",
+        "distance": null,
+        "ascent": null,
+        "descent": null,
+        "total": null,
+        "up": null,
+        "down": null,
+        "difficulty": "Nicht separat ausgewiesen",
+        "type": "Alternative Abstiegsvariante · Punkt zu Punkt",
+        "description": "Osttirol Tourismus beschreibt diese Abstiegsvariante über Lesachtal und Lesachalm zum Glödis Refugium und weiter nach Kals/Lesach. Für diese Variante werden keine separaten Strecken-, Höhenmeter- oder Zeitwerte veröffentlicht.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/boeses-weibl-6557"
+      }
+    ]
+  },
+  "Hochschober": {
+    "group": "Schobergruppe",
+    "profileStatus": "Offizielle Tourendaten",
+    "description": "Namensgebender Gipfel der Schobergruppe. Die Route führt von der Leibnitzbachbrücke über die Hochschoberhütte und Schoberlacke zur Staniskascharte. Danach über den steilen Westrücken und den Verbindungsgrat zum Gipfel. Die Quelle weist auf brüchiges, steinschlaggefährdetes Gelände sowie ausgesetzte und seilversicherte Passagen hin.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Hochschober 3.242 m",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-hochschober-3242m-8882"
+      },
+      {
+        "label": "Österreichs Wanderdörfer – Hochschober",
+        "url": "https://www.wanderdoerfer.at/wanderweg/wanderung-hochschober-3-242m/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Leibnitzbachbrücke – Hochschoberhütte – Staniskascharte – Hochschober",
+        "start": "Parkplatz Leibnitzbachbrücke",
+        "distance": 14.4,
+        "ascent": 1590,
+        "descent": 1590,
+        "total": 600,
+        "up": 330,
+        "down": 270,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg auf gleichem Weg",
+        "description": "Vom Parkplatz zur Hochschoberhütte, weiter zur Schoberlacke und durch ein Blockkar zur Staniskascharte (2.930 m). Über den steilen Westrücken zum Vorgipfel und über den Verbindungsgrat zum Hauptgipfel. Der Abstieg erfolgt laut Quelle auf demselben Weg. Die Tourenseite nennt als höchsten Punkt 3.240 m; der ursprüngliche Gipfelwert 3.242 m bleibt erhalten.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-hochschober-3242m-8882"
+      }
+    ]
+  },
+  "Cima Frugnoni": {
+    "group": "Karnischer Hauptkamm",
+    "profileStatus": "Quellengeprüft · Alpenvereinaktiv-Tour",
+    "description": "Vom Freizeitzentrum Kartitsch durch das Winklertal zur Obstanserseehütte und weiter über den Obstanser Sattel am Grat zum Gipfel. Entlang der Route finden sich Relikte des Gebirgskriegs im Ersten Weltkrieg.",
+    "sources": [
+      {
+        "label": "Alpenvereinaktiv – Cima Frugnoni ab Kartitsch",
+        "url": "https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/cima-frugnoni-von-kartitsch-ueber-oberstansersattel/14549974/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Kartitsch – Winklertal – Obstanserseehütte – Oberstanser Sattel – Cima Frugnoni",
+        "start": "Freizeitzentrum Kartitsch",
+        "distance": 15.1,
+        "ascent": 1195,
+        "descent": 1195,
+        "total": 420,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg",
+        "description": "Über das Winklertal und den Obstanser Boden zur Obstanserseehütte, danach über den Obstanser Sattel und den Grat zum Gipfel. Abstieg entlang des Aufstiegs. Quelle nennt 7 Stunden gesamt, ohne getrennte Auf-/Abstiegszeiten.",
+        "source": "Alpenvereinaktiv / verifizierter Partner",
+        "url": "https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/cima-frugnoni-von-kartitsch-ueber-oberstansersattel/14549974/"
+      }
+    ]
+  },
+  "Degenhorn (Großes)": {
+    "group": "Villgrater Berge",
+    "profileStatus": "Zwei getrennt dokumentierte Wanderanstiege",
+    "description": "Zwei eigenständige Zugänge: ein längerer Anstieg ab Volkzeiner Hütte und eine bergbahnabhängige Variante ab Bergstation Brunnalmbahn. Messwerte werden nicht vermischt. Die direkte Gratabstiegsvariante ist eine Klettertour.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – ab Volkzeiner Hütte",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-gr-degenhorn-2946-m"
+      },
+      {
+        "label": "Osttirol Tourismus – ab Bergstation Brunnalmbahn",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-grossen-degenhorn-2946m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Volkzeiner Hütte – Heimkaralm – Schrentenbachboden – Degenhornsee – Kleines Degenhorn – Großes Degenhorn",
+        "start": "Parkplatz / Volkzeiner Hütte (1.880 m)",
+        "distance": 13,
+        "ascent": 1130,
+        "descent": 1130,
+        "total": 390,
+        "up": 210,
+        "down": 180,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg; alternativ Abstieg über Oberstalleralm",
+        "description": "Über Heimkaralm und Schrentenbachböden zur Ochsenlenke, weiter zum Degenhornsee und über das Kleine Degenhorn auf schmalem Grat zum Gipfel. Quelle: 6:30 h gesamt, 3:30 h Aufstieg, 3 h Abstieg. Höchster Punkt der Tourenseite 2.920 m; Gipfelhöhe 2.946 m bleibt separat.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-gr-degenhorn-2946-m"
+      },
+      {
+        "name": "Bergstation Brunnalmbahn – Ochsenlenke – Degenhornsee – Kleines Degenhorn – Großes Degenhorn",
+        "start": "Bergstation Brunnalmbahn / Mooserberg I",
+        "distance": 10.2,
+        "ascent": 623,
+        "descent": 623,
+        "total": 285,
+        "up": 165,
+        "down": 120,
+        "difficulty": "Mittel",
+        "type": "Bergbahn-Zustieg; Rückweg zur Bergstation",
+        "description": "Mit der Brunnalmbahn zu den oberen Ausgangshöhen, dann markiert zur Ochsenlenke, zum Degenhornsee und über das Kleine Degenhorn zum Gipfel. Quelle: 4:45 h gesamt, 2:45 h Aufstieg, 2 h Abstieg. Direkter Gratweg ist eine Klettervariante und nicht in diesen Gehzeiten enthalten.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-grossen-degenhorn-2946m"
+      }
+    ]
+  },
+  "Ederplan": {
+    "group": "Kreuzeckgruppe",
+    "profileStatus": "Gipfelrunde und Talzustieg getrennt ausgewiesen",
+    "description": "Der Ederplan ist der westlichste Eckpfeiler der Kreuzeckgruppe. Der Rundweg ab Zwischenberger Sattel führt zum Gipfel. Ein längerer Talzustieg ab Schwimmbad Dölsach ist ebenfalls dokumentiert, endet laut Quelle aber am Anna-Schutzhaus (1.985 m), nicht am Gipfelkreuz auf 2.062 m.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Rundwanderung Ederplan",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/rundwanderung-ederplan-2062m"
+      },
+      {
+        "label": "Tirol – Anna Schutzhaus am Ederplan",
+        "url": "https://www.tirol.at/aktivitaeten/sport/wandern/wandertouren/anna-schutzhaus-am-ederplan"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Zwischenberger Sattel – Anna-Schutzhaus – Ederplan – Zwischenberger Sattel",
+        "start": "Parkplatz Zwischenberger Sattel (1.474 m)",
+        "distance": 7.27,
+        "ascent": 603,
+        "descent": 603,
+        "total": 240,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Rundtour",
+        "description": "Waldweg stetig bergauf, über Lichtungen zum Anna-Schutzhaus und weiter zum Gipfelkreuz; Rückkehr zum Zwischenberger Sattel. Quelle nennt 4 h gesamt, ohne Auf-/Abstiegsaufteilung.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/rundwanderung-ederplan-2062m"
+      },
+      {
+        "name": "Schwimmbad Dölsach – Görtschach – Anna-Schutzhaus",
+        "start": "Parkplatz Schwimmbad Dölsach",
+        "distance": 20.5,
+        "ascent": 1338,
+        "descent": 1253,
+        "total": 540,
+        "up": null,
+        "down": null,
+        "difficulty": "Leicht",
+        "type": "Talzustieg · Endpunkt Hütte, nicht Gipfel",
+        "description": "Langer Forstwegzustieg über Görtschach zum Anna-Schutzhaus. Die Quelle nennt als Endpunkt die Hütte auf 1.985 m; der Gipfelabstecher ist nicht eindeutig in den 20,5 km und 9 h enthalten. Werte sind daher keine bestätigten Gipfel-Rundtourdaten.",
+        "source": "Tirol / TVB Osttirol",
+        "url": "https://www.tirol.at/aktivitaeten/sport/wandern/wandertouren/anna-schutzhaus-am-ederplan"
+      }
+    ]
+  },
+  "Finsterkarspitze": {
+    "group": "Lasörlinggruppe (Venedigergruppe)",
+    "profileStatus": "Quellenwerte weichen ab · hochalpiner Gipfelanstieg",
+    "description": "Normalanstieg ab Ströden durch das Großbachtal zur Neuen Reichenberger Hütte und zum Bödensee. Der Gipfelaufbau verläuft teilweise weglos über Blockgelände und den Westgrat; eine Kletterstelle I ist beschrieben. Quellen nennen unterschiedliche Werte: 18 km / 6 h bei Alpintouren und 24,2 km / 9:20 h bei 3000er-Osttirol mit optionalem E-Bike-Abschnitt. Werte werden nicht gemittelt.",
+    "sources": [
+      {
+        "label": "Alpintouren – Finsterkarspitze ab Ströden",
+        "url": "https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_26227.html"
+      },
+      {
+        "label": "3000er-Osttirol – Finsterkarspitze",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/finsterkarspitze"
+      },
+      {
+        "label": "Nature Classic – Bödensee-Umrahmung",
+        "url": "https://nature-classic.at/tourenbuch/archiv-bergsteigen/1653-finsterkarspitze-venedigergruppe.html"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ströden – Islitzeralm – Pebellalm – Umbalfälle – Daberlenke – Neue Reichenberger Hütte – Bödensee – Finsterkarspitze",
+        "start": "Parkplatz Ströden",
+        "distance": 18,
+        "ascent": 1650,
+        "descent": 1650,
+        "total": 360,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer · alpine Route / Kletterstelle I",
+        "type": "Hin- und Rückweg",
+        "description": "Über Islitzeralm und Pebellalm ins Umbaltal, weiter über Daberlenke und Sentenböden zur Neuen Reichenberger Hütte. Am Bödensee über Steigspuren und Steinmänner unter den Gipfelaufbau, über den Westgrat zum Vorgipfel und über eine kurze Kletterstelle I zum Gipfel. Alpintouren nennt 18 km, 1.650 hm im Auf- und Abstieg und 6 h; dieser ältere Quellenwert wird nicht mit anderen Veröffentlichungen kombiniert.",
+        "source": "Alpintouren.com (2011)",
+        "url": "https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_26227.html"
+      },
+      {
+        "name": "Bödensee-Umrahmung über Hainzenspitze und Kesselpater",
+        "start": "Vordere Trojeralm (alternativ St. Jakob in Defereggen)",
+        "distance": null,
+        "ascent": null,
+        "descent": null,
+        "total": null,
+        "up": null,
+        "down": null,
+        "difficulty": "Sehr anspruchsvoll · Kletterstellen II und III",
+        "type": "Alpine Überschreitung · keine normale Wanderroute",
+        "description": "Über Kesselsee, Satteltiefe, Hainzenspitze und Kesselpater zur Finsterkarspitze und über den Normalweg zur Reichenberger Hütte. Quelle nennt 1.800 hm ab Vorderer Trojeralm beziehungsweise 2.200 hm ab St. Jakob, jedoch keine einheitliche Strecken- oder Zeitangabe. Wegen Kletterstellen II und III klar vom Normalanstieg getrennt.",
+        "source": "Nature Classic",
+        "url": "https://nature-classic.at/tourenbuch/archiv-bergsteigen/1653-finsterkarspitze-venedigergruppe.html"
+      }
+    ]
+  },
+  "Golzentipp": {
+    "group": "Gailtaler Alpen",
+    "profileStatus": "Zwei Sommerzustiege quellengeprüft",
+    "description": "Zwei klar getrennte Sommerzugänge: die kurze Gipfelwanderung ab Bergstation der Golzentippbahn und der Fußaufstieg ab Dorfzentrum Obertilliach über Gripp. Die Gondelfahrt ist nicht Teil der Gehzeit.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Genusswanderung ab Bergstation",
+        "url": "https://www.osttirol.com/region-orte/alle-orte/obertilliach/wandern/detail/genusswanderung-zum-golzentipp"
+      },
+      {
+        "label": "Osttirol Tourismus – Aufstieg über Gripp",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-golzentipp-ueber-gripp-nr-47-2317m-7564"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Bergstation Golzentippbahn – Jochsee – Golzentipp",
+        "start": "Bergstation Golzentippbahn",
+        "distance": 5.6,
+        "ascent": 267,
+        "descent": 267,
+        "total": 120,
+        "up": 60,
+        "down": 45,
+        "difficulty": "Leicht",
+        "type": "Hin- und Rückweg · Bergbahn-Zustieg",
+        "description": "Von der Bergstation über die Kindermeile und am Speicherteich vorbei zum Jochsee, anschließend über Kutteschupfen zum Gipfel. Die Gondelfahrt ab Obertilliach ist nicht in den Tourendaten enthalten. Quelle nennt 2 Stunden gesamt, 1 Stunde Aufstieg und 45 Minuten Abstieg.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/region-orte/alle-orte/obertilliach/wandern/detail/genusswanderung-zum-golzentipp"
+      },
+      {
+        "name": "Obertilliach – Gripp – Golzentipp (Weg Nr. 47)",
+        "start": "Zentrum Obertilliach",
+        "distance": 5.6,
+        "ascent": 860,
+        "descent": null,
+        "total": 150,
+        "up": 150,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Einfacher Gipfelaufstieg · Rückwegdaten nicht separat veröffentlicht",
+        "description": "Vom Dorfzentrum zum nördlichen Ortsrand und über Weg Nr. 47 durch Wald und über Bergwiesen zum Sattel westlich des Gipfels; zuletzt steiler zum Gipfel. Quelle veröffentlicht 2:30 Stunden als Aufstiegszeit und 860 hm bergauf, aber keine Abstiegswerte. Die 5,6 km werden nicht eigenständig verdoppelt.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-golzentipp-ueber-gripp-nr-47-2317m-7564"
+      }
+    ]
+  },
+  "Innerer Knorrkogel": {
+    "group": "Venedigergruppe · Gschlößkamm",
+    "profileStatus": "Lange Talroute und Hüttenanstieg getrennt",
+    "description": "Der Innere Knorrkogel (2.882 m) liegt im Gschlößkamm der Venedigergruppe. Eine lange Tour führt aus dem Frosnitztal über die Badener Hütte und den teils seilgesicherten Venediger Höhenweg zum Löbbentörl und über den Südwestgrat zum Gipfel. Alternativ kann die Badener Hütte als Stützpunkt genutzt werden; Hüttenzustieg und Gipfelanstieg bleiben getrennte Etappen.",
+    "sources": [
+      {
+        "label": "Alpenvereinaktiv – Innerer Knorrkogel aus dem Frosnitztal",
+        "url": "https://www.outdooractive.com/de/route/bergtour/venediger-gruppe/innerer-knorrkogel-2882m-aus-dem-frosnitztal/32589408/"
+      },
+      {
+        "label": "Alpenverein – Badener Hütte",
+        "url": "https://www.alpenverein.at/badenerhuette/index.php"
+      },
+      {
+        "label": "Alpintouren – Innerer Knorrkogel",
+        "url": "https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_29864.html"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Gruben – Frosnitztal – Badener Hütte – Löbbentörl – Innerer Knorrkogel",
+        "start": "Gruben im Tauerntal",
+        "distance": 29.8,
+        "ascent": 1700,
+        "descent": 1700,
+        "total": 720,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel · T4, teils ausgesetzt und seilgesichert",
+        "type": "Hin- und Rückweg",
+        "description": "Durch das Frosnitztal über Mitteldorfer Alm und Zedlacher Alm zur Badener Hütte. Danach auf dem Venediger Höhenweg teils ausgesetzt und seilgesichert durch die Ostflanke der Kristallwand zum Löbbentörl und über den Südwestgrat zum Gipfel. Abstieg entlang des Anstiegs. Quelle nennt 29,8 km, 1.700 hm Auf- und Abstieg und 12 Stunden.",
+        "source": "Alpenvereinaktiv / Alpenverein Braunau",
+        "url": "https://www.outdooractive.com/de/route/bergtour/venediger-gruppe/innerer-knorrkogel-2882m-aus-dem-frosnitztal/32589408/"
+      },
+      {
+        "name": "Badener Hütte – Innerer Knorrkogel",
+        "start": "Badener Hütte (2.608 m)",
+        "distance": null,
+        "ascent": null,
+        "descent": null,
+        "total": null,
+        "up": 120,
+        "down": null,
+        "difficulty": "Alpin · Blockgelände und steile Bergwiesen",
+        "type": "Gipfelanstieg ab Hüttenstützpunkt · keine vollständige Talrunde",
+        "description": "Die Alpenvereinsseite nennt für den Inneren Knorrkogel ab der Badener Hütte 2 Stunden Gehzeit. Streckenlänge und Höhenmeter dieser Etappe werden dort nicht ausgewiesen. Der Hüttenzustieg ist separat angegeben: 7 Stunden ab Matreier Tauernhaus oder 5:30 Stunden ab Innergschlöß; diese Zeiten sind nicht Bestandteil des Gipfelanstiegs.",
+        "source": "Alpenverein – Badener Hütte",
+        "url": "https://www.alpenverein.at/badenerhuette/index.php"
+      }
+    ]
+  },
+  "Jagdhausspitze (Südl.)": {
+    "group": "Venedigergruppe · Glockhauskamm",
+    "profileStatus": "Hauptgipfel eindeutig zugeordnet · Normalweg mit ausgesetztem Schlussgrat",
+    "description": "Ziel dieses Eintrags ist der Hauptgipfel der Jagdhausspitze auf 3.165 m (Große Jagdhausspitze), nicht der eigenständige Südgipfel auf 3.129 m. Der Normalweg führt von der Jagdhausalm über die Westflanke zunächst zum Südgipfel und anschließend über den kurzen, ausgesetzten Südgrat (UIAA I) zum Hauptgipfel. Der Südgipfel ist damit ein Zwischenpunkt der Route. Die ursprüngliche Excel-Bezeichnung „Jagdhausspitze (Südl.)“ und ihre Zahlen bleiben im Finder unverändert; die dort hinterlegten Tourwerte sind für diese Gipfelroute nicht unabhängig bestätigt.",
+    "sources": [
+      {
+        "label": "AustriaWiki – Jagdhausspitze (Normalweg und Gipfelunterscheidung)",
+        "url": "https://austria-forum.org/af/AustriaWiki/Jagdhausspitze"
+      },
+      {
+        "label": "Osttirol Tourismus – Wanderung zur Jagdhausalm (Zustieg ab Oberhausalm)",
+        "url": "https://www.osttirol.com/region-orte/alle-orte/obertilliach/wandern/detail/wanderung-zur-jagdhausalm-2009m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Jagdhausalm – Westflanke – Südgipfel – Hauptgipfel",
+        "start": "Jagdhausalm (2.009 m)",
+        "distance": null,
+        "ascent": null,
+        "descent": null,
+        "total": null,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer · ausgesetzter Schlussgrat UIAA I",
+        "type": "Normalweg · Hin- und Rückweg",
+        "description": "Von der Jagdhausalm über die Grashänge der Westflanke zunächst zum Südgipfel (3.129 m). Von dort führt der kurze, ausgesetzte Südgrat im I. Schwierigkeitsgrad zum Nordost- bzw. Hauptgipfel (3.165 m). Die Jagdhausalm ist von Osttirol über das Alpengasthaus Oberhaus und von Südtirol über das Klammljoch erreichbar. Für den Zustieg und den Gipfelanstieg werden in den verwendeten Quellen keine belastbaren gemeinsamen Strecken-, Höhenmeter- oder Zeitwerte ausgewiesen; deshalb bleiben diese Felder leer.",
+        "source": "AustriaWiki / Osttirol Tourismus",
+        "url": "https://austria-forum.org/af/AustriaWiki/Jagdhausspitze"
+      }
+    ]
+  },
+  "Lasörling": {
+    "group": "Venedigergruppe · Lasörlinggruppe",
+    "profileStatus": "Zwei offizielle Zustiegsvarianten · Rundtour und Gipfelanstieg",
+    "description": "Der Lasörling ist mit 3.098 m der höchste Gipfel der Lasörlinggruppe. Die Gruppe bildet nach Alpenvereinseinteilung den südöstlichen Teil der Venedigergruppe. Der Gipfelanstieg ab der Lasörlinghütte führt über den Lasörling Höhenweg Richtung Prägrater Törl und anschließend über steileres Geröll- und Blockgelände zum Gipfel. Trittsicherheit und Schwindelfreiheit sind erforderlich; die Tour ist als schwer eingestuft.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Lasörling ab Virgen/Niedermauern",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-lasoerling-3098m-aufstieg-virgen"
+      },
+      {
+        "label": "Osttirol Tourismus – Lasörling ab Prägraten",
+        "url": "https://www.osttirol.com/natur/nationalpark-hohe-tauern/detail/wanderung-lasoerling-3098m-aufstieg-praegraten-ag"
+      },
+      {
+        "label": "AustriaWiki – Lasörling (Gipfel, Gruppe und Normalweg)",
+        "url": "https://austria-forum.org/af/AustriaWiki/Las%C3%B6rling"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Niedermauern – Lasörlinghütte – Lasörling – zurück",
+        "start": "Parkplatz Lasörlinghütte, Niedermauern (ca. 1.150 m)",
+        "distance": 22,
+        "ascent": 1940,
+        "descent": 1940,
+        "total": 720,
+        "up": 450,
+        "down": null,
+        "difficulty": "Schwer · steiler Geröll- und Blockanstieg",
+        "type": "Hin- und Rückweg · Rundtour",
+        "description": "Vom Parkplatz durch das Mullitztal zur Lasörlinghütte. Von dort auf dem Lasörling Höhenweg Nr. 90 westwärts und kurz vor dem Prägrater Törl rechts über eine steile Geröllflanke und Blockgelände zum Gipfel. Osttirol Tourismus nennt 22 km, 1.940 hm im Auf- und Abstieg, 12 Stunden Gesamtgehzeit und 7:30 Stunden im Aufstieg. Eine separate Abstiegszeit ist nicht angegeben.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-lasoerling-3098m-aufstieg-virgen"
+      },
+      {
+        "name": "Prägraten – Lasnitzenhütte – Lasörlingscharte – Lasörling",
+        "start": "Parkplatz Freizeitzentrum Gries, Prägraten (ca. 1.300 m)",
+        "distance": 18.6,
+        "ascent": 1823,
+        "descent": 22,
+        "total": 720,
+        "up": 435,
+        "down": null,
+        "difficulty": "Schwer · schwarzer Bergweg, letzte Höhenmeter zur Lasörlingscharte seilversichert",
+        "type": "Gipfelanstieg · Quellenangabe endet am Gipfel; keine bestätigte Rundtour",
+        "description": "Vom Freizeitzentrum Gries über den Zustieg zur Lasnitzenhütte und Weg Nr. 314. Weiter auf dem teilweise markierten schwarzen Bergweg Nr. 82 zur Lasörlingscharte; die letzten Höhenmeter zur Scharte sind seilversichert. Dort treffen die Virgen- und Prägraten-Varianten zusammen. Osttirol Tourismus veröffentlicht 18,6 km, 1.823 hm Aufstieg, 22 hm Abstieg und 12 Stunden Gesamtgehzeit. Da die Quelle den Gipfel als Endpunkt nennt und die Abstiegshöhenmeter auffällig gering sind, werden diese Werte nicht als bestätigte Rundtour interpretiert.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/natur/nationalpark-hohe-tauern/detail/wanderung-lasoerling-3098m-aufstieg-praegraten-ag"
+      }
+    ]
+  },
+  "Kreuzspitze": {
+    "group": "Venedigergruppe · Sajatkamm",
+    "profileStatus": "Hochalpine Gipfeltour mit versichertem Kamin",
+    "description": "Die Kreuzspitze auf 3.164 m liegt oberhalb des Sajatkars. Der übliche Zustieg führt von der Neuen Sajathütte zum Schernerskopf und weiter über einen rund 80 m langen, durchgehend stahlseilgesicherten Kamin sowie einen steilen Schutthang zum Gipfel. Das ist eine ernste hochalpine Tour und keine gewöhnliche Wanderung: Trittsicherheit, Schwindelfreiheit und Erfahrung mit ausgesetzten Passagen sind zwingend; Klettersteigausrüstung und Helm werden empfohlen.",
+    "sources": [
+      {
+        "label": "Sajathütte – Kreuzspitze 3.164 m",
+        "url": "https://www.sajathuette.at/kreuzspitze-3164-m/"
+      },
+      {
+        "label": "Osttirol Tourismus – Neue Sajathütte",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/neue-sajathuette-2600m"
+      },
+      {
+        "label": "Hinterbichl – Tourenbeschreibung Kreuzspitze",
+        "url": "https://www.hinterbichl.at/touren/gipfeltouren/kreuzspitze/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Neue Sajathütte – Schernerskopf – Kreuzspitze",
+        "start": "Neue Sajathütte (2.600 m)",
+        "distance": null,
+        "ascent": 560,
+        "descent": 560,
+        "total": 210,
+        "up": 150,
+        "down": 90,
+        "difficulty": "Sehr anspruchsvoll · versicherter Kamin, Klettersteig A/B",
+        "type": "Hin- und Rückweg",
+        "description": "Von der Sajathütte etwa 30 Minuten zum Einstieg im nördlichen Sajatkar, vorbei am Knappenloch zum Schernerskopf. Ein rund 80 m langer Kamin ist durchgehend mit Stahlseilen versichert; anschließend über steilen, steinigen Hang zum Gipfel. Die Sajathütte nennt rund 2 Stunden Aufstieg; eine lokale Tourenbeschreibung nennt 2 bis 2:30 Stunden hinauf, etwa 1:30 Stunden zurück und rund 560 hm ab Hütte. Die Streckenlänge ist nicht veröffentlicht.",
+        "source": "Sajathütte / Hinterbichl",
+        "url": "https://www.sajathuette.at/kreuzspitze-3164-m/"
+      }
+    ]
+  },
+  "Nussingkogel": {
+    "group": "Granatspitzgruppe · Muntanitzkamm",
+    "profileStatus": "Zwei getrennte Süd-Anstiege · unterschiedliche Quellenwerte",
+    "description": "Der Nussingkogel (2.989 m) wird von Süden über die Steiner Alm erreicht. Die Routen verlaufen ab der Alm teilweise weglos über steile Grashänge und anschließend über einen zunehmend scharfen, stellenweise ausgesetzten Grat am Trigenköpfl vorbei. Die beiden dokumentierten Startvarianten und ihre Werte werden getrennt geführt; die Höhenangabe 2.989 m aus der Gipfelliste bleibt maßgeblich.",
+    "sources": [
+      {
+        "label": "Nature Classic – Nussingkogel ab Glanz",
+        "url": "https://www.nature-classic.at/tourenbuch/aktuell/1601-nussingkogel-granatspitzgruppe-2.html"
+      },
+      {
+        "label": "Bergfex – Nussingkogel ab Äußerer Steiner Alm",
+        "url": "https://www.bergfex.com/sommer/tirol/touren/hochtour/2553773,nussingkogel-2991m-matrei-in-osttirol-tirol/"
+      },
+      {
+        "label": "Alpintouren – Von Stein auf den Nussingkogel",
+        "url": "https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_18752.html"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Glanz – Edelweißwiese – Äußere Steiner Alm – Südkamm – Trigenköpfl – Nussingkogel",
+        "start": "Parkplatz Glanz (ca. 1.520 m)",
+        "distance": null,
+        "ascent": 1500,
+        "descent": null,
+        "total": null,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer / weglos",
+        "type": "Südroute ab Glanz · Werte teilweise nicht veröffentlicht",
+        "description": "Über Glanzer Berg und Edelweißwiese zur Äußeren Steiner Alm, anschließend über den Südkamm und das Trigenköpfl zum Gipfel. Nature Classic nennt rund 1.500 hm Aufstieg, veröffentlicht aber keine belastbare Streckenlänge oder Gehzeit. Der untere Teil ist stellenweise steil und weglos; der obere Kamm wird zunehmend scharf.",
+        "source": "Nature Classic",
+        "url": "https://www.nature-classic.at/tourenbuch/aktuell/1601-nussingkogel-granatspitzgruppe-2.html"
+      },
+      {
+        "name": "Äußere Steiner Alm – Südkamm – Trigenköpfl – Nussingkogel – zurück",
+        "start": "Äußere Steiner Alm (ca. 1.908 m)",
+        "distance": 11.84,
+        "ascent": 1161,
+        "descent": null,
+        "total": 302,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel (Bergfex)",
+        "type": "Hin- und Rückweg · Drittanbieterwerte",
+        "description": "Ab der Äußeren Steiner Alm zunächst Richtung Innere Steiner Alm, dann weglos über markierte Grasrücken und einen steinigen Rücken zum Gipfel; Rückweg über den Aufstiegsweg. Bergfex nennt 11,84 km, 1.161 hm Aufstieg und 5:02 h Gesamtzeit. Die Bergfex-Überschrift nennt 2.991 m, die Wegpunkte und die Gipfelliste 2.989 m; die Gipfelhöhe wird daher nicht geändert. Die Quelle weist ausdrücklich auf Schwindelfreiheit und Kondition hin.",
+        "source": "Bergfex",
+        "url": "https://www.bergfex.com/sommer/tirol/touren/hochtour/2553773,nussingkogel-2991m-matrei-in-osttirol-tirol/"
+      }
+    ]
+  },
+  "Schleinitz": {
+    "group": "Schobergruppe",
+    "profileStatus": "Offizielle Tourendaten · Bergbahn-Zustieg getrennt",
+    "description": "Der aussichtsreiche Gipfel wird üblicherweise von Zettersfeld über Steinermandl, Goiselemandl-Nähe und die Neualplseen erreicht. Die offizielle Tourenbeschreibung nennt 2.905 m, während der ursprüngliche Gipfellistenwert 2.904 m beträgt; der Listenwert bleibt unverändert. Die Auffahrt mit Gondel und Sessellift ist vom eigentlichen Fußweg zu unterscheiden.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Schleinitz",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/schleinitz-5091"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Steinermandl – Neualplschneid – Neualplseen – Schleinitz",
+        "start": "Bergstation Steinermandl (2.213 m)",
+        "distance": 9.1,
+        "ascent": 750,
+        "descent": 740,
+        "total": 210,
+        "up": 150,
+        "down": 60,
+        "difficulty": "Schwer",
+        "type": "Gipfeltour ab Bergstation · Auffahrt separat",
+        "description": "Von Steinermandl über den AV-Weg 913 in Richtung Goiselemandl und Neualplschneid zu den Neualplseen. Über Moränengelände und Blockpassagen zum Südgrat und weiter zum Gipfel. Die offizielle Gehzeit beträgt 3:30 h (2:30 h Aufstieg, 1:00 h Abstieg). Gondel und Sessellift ab Zettersfeld-Talstation sind nicht in den Gehzeitwerten enthalten.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/schleinitz-5091"
+      }
+    ]
+  },
+  "Regenstein": {
+    "group": "Deferegger Alpen",
+    "profileStatus": "Offizielle Tourendaten",
+    "description": "Der Normalanstieg führt von der Blosbrücke in das Zwenewaldtal, vorbei an Zwenewaldalm und Bloshütte über den Fenstersteig zum Geigensee und weiter zum Regenstein. Die offizielle Tourenseite weist die Runde als schwere Bergtour aus.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Regenstein 2.891 m",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-regenstein-2891m-7171"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Blosbrücke – Zwenewaldalm – Bloshütte – Fenstersteig – Geigensee – Regenstein – zurück",
+        "start": "Parkplatz Blosbrücke (ca. 1.100 m)",
+        "distance": 9.6,
+        "ascent": 1772,
+        "descent": 1772,
+        "total": 720,
+        "up": 420,
+        "down": 300,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg laut Start-/Endpunktangabe",
+        "description": "Von der Blosbrücke über den Fahrweg in das Zwenewaldtal, vorbei an der Zwenewaldalm zur Bloshütte. Weiter über den Fenstersteig (Nr. 58) zum Geigensee und zum Gipfel. Die offizielle Tourenseite nennt 9,6 km, 1.772 hm im Auf- und Abstieg sowie 12:00 h Gesamtgehzeit (7:00 h Aufstieg, 5:00 h Abstieg).",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-regenstein-2891m-7171"
+      }
+    ]
+  },
+  "Weiße Spitze": {
+    "group": "Villgrater Berge",
+    "profileStatus": "Offizielle Tourendaten · Endpunktangabe uneinheitlich",
+    "description": "Der Anstieg führt von der Oberstalleralm über Steig Nr. 17 zur Schlötterlenke und anschließend über den Südgrat mit Blockgelände und Kletterstellen im I. Schwierigkeitsgrad zum Gipfel. Die offizielle Seite nennt 2.962 m in Titel und Beschreibung, führt in den Tourenmetadaten aber 2.935 m als höchsten Punkt; der ursprüngliche Gipfellistenwert 2.962 m bleibt erhalten. Die Quellseite nennt einen Gipfel-Endpunkt und zugleich Abstiegswerte, weshalb der Rundwegstatus nicht als gesichert dargestellt wird.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Weiße Spitze 2.962 m",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-weisse-spitze-2962m-4865"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Oberstalleralm – Schlötterlenke – Südgrat – Weiße Spitze",
+        "start": "Parkplatz Oberstalleralm (ca. 1.670 m)",
+        "distance": 9.3,
+        "ascent": 1260,
+        "descent": 1240,
+        "total": 420,
+        "up": 240,
+        "down": 180,
+        "difficulty": "Schwer / I",
+        "type": "Offizielle Tourendaten · Endpunkt laut Quelle: Gipfel",
+        "description": "Über den steilen Steig Nr. 17 durch Wald und Almwiesen zur Schlötterlenke (ca. 2.700 m). Weiter über den Südgrat, zunächst breit, dann über eine sperrende Felsplatte und Blockgelände. Im oberen schmalen Gratabschnitt sind Kletterstellen im I. Grad zu bewältigen. Die Quelle nennt 7:00 h gesamt (4:00 h Aufstieg, 3:00 h Abstieg), 9,3 km sowie 1.260 hm bergauf und 1.240 hm bergab; wegen der gleichzeitig angegebenen Gipfel-Endpunktangabe wird der Rückwegstatus nicht als eindeutig bestätigt.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-weisse-spitze-2962m-4865"
+      }
+    ]
+  },
+  "Zopetspitze": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Offizielle Tourendaten · hochalpine Gipfelpassage",
+    "description": "Von der Eisseehütte führt der markierte Weg zunächst zur Zopetscharte. Danach geht es auf der anderen Gratseite in Richtung Johannishütte, bevor der markierte Weg verlassen und über rund 200 Höhenmeter steil zum Gipfel aufgestiegen wird. Die Gipfelpassage ist schwer zu finden und verläuft im unmarkierten hochalpinen Gelände; die Tourismusquelle empfiehlt bei fehlender Erfahrung ausdrücklich eine Bergführerin oder einen Bergführer.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Zopetspitze 3.198 m",
+        "url": "https://www.osttirol.com/en/active-outdoor/hiking/detail/zopetspitze-3198m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Eisseehütte – Zopetscharte – Gratweg Richtung Johannishütte – Zopetspitze – zurück",
+        "start": "Eisseehütte (2.521 m)",
+        "distance": 4.67,
+        "ascent": 710,
+        "descent": 710,
+        "total": 255,
+        "up": 150,
+        "down": 105,
+        "difficulty": "Schwer / weglos",
+        "type": "Hin- und Rückweg laut Start-/Endpunktangabe",
+        "description": "Von der Eisseehütte auf markiertem Weg zur Zopetscharte und auf der anderen Seite am Gratweg Richtung Johannishütte absteigen. Anschließend den markierten Weg verlassen und über eine steile, etwa 200 m hohe Passage zum Gipfel aufsteigen. Die Quelle nennt 4,67 km, 710 hm im Auf- und Abstieg sowie 4:15 h Gesamtgehzeit (2:30 h Aufstieg, 1:45 h Abstieg). Der Einstieg zur Gipfelpassage ist schwer zu erkennen; nur mit entsprechender hochalpiner Erfahrung oder Bergführung.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/en/active-outdoor/hiking/detail/zopetspitze-3198m"
+      }
+    ]
+  },
+  "Ogasilspitze": {
+    "group": "Venedigergruppe · Maurerkamm",
+    "profileStatus": "Dokumentierte Nordgratroute · Bike-Zufahrt separat ausgewiesen",
+    "description": "Der Ogasil (3.032 m) wird von Ströden über die Islitzer Alm und den Steig Richtung Hochkarscharte bestiegen. Oberhalb der markierten Route geht es weglos durch das Kar und über eine Schuttflanke zum Nordgrat. Die Quelle beschreibt den Nordgrat als technisch nicht besonders schwierig, verlangt aber alpine Erfahrung und gute Orientierung.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Ogasil",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/ogasil"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ströden – Islitzer Alm – Umbalfälle – Hochkarscharte – Nordgrat – Ogasil – zurück",
+        "start": "Parkplatz Ströden",
+        "distance": 22,
+        "ascent": 1630,
+        "descent": null,
+        "total": 540,
+        "up": 300,
+        "down": 220,
+        "difficulty": "Mittel · weglos im oberen Teil",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Von Ströden zur Islitzer Alm (zu Fuß ca. 25 Minuten oder per Bike). Entlang der Umbalfälle Richtung Clarahütte, bei 1.945 m Abzweigung zur Wiesbauerspitze. Über den steilen Steig und das ostseitige Kar bis knapp unter die Hochkarscharte, dann weglos über Schuttflanke zum Nordgrat und zum Gipfel. Die Quelle nennt 22,0 km, 1.630 hm und 9:00 h gesamt; davon 5:00 h Aufstieg und 3:40 h Abstieg. Zusätzlich weist sie je 10 Minuten Bike-Zufahrt und -Rückfahrt aus. Die Gehzeitanteile ergeben zusammen 8:40 h; die Zeitwerte werden daher nicht künstlich zu einer reinen Gehzeit umgerechnet.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/ogasil"
+      }
+    ]
+  },
+  "Quirl": {
+    "group": "Venedigergruppe · Maurerkamm",
+    "profileStatus": "Dokumentierte Route · oberhalb 2.400 m teilweise weglos",
+    "description": "Der Quirl (3.251 m) besitzt einen Doppelgipfel; die Quelle bezeichnet Ostgipfel und Hauptgipfel. Der Anstieg führt von Ströden über die Islitzer Alm und den Bereich der Umbalfälle zur Hohen Grube. Oberhalb von etwa 2.400 m gibt es nur noch Steigspuren; der Gipfelanstieg führt durch steile Rasen- und Schuttflanken. Die Tour ist wegen ihrer Länge konditionell anspruchsvoll, technisch laut Quelle mittel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Quirl",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/quirl"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ströden – Islitzer Alm – Umbalfälle – Hohe Grube – Quirl – zurück",
+        "start": "Parkplatz Ströden",
+        "distance": 20.6,
+        "ascent": 1850,
+        "descent": null,
+        "total": 585,
+        "up": 325,
+        "down": 240,
+        "difficulty": "Mittel · weglos / Steigspuren",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Von Ströden mit dem Bike zur Islitzer Alm (zu Fuß ca. 25 Minuten), weiter entlang der Umbalfälle bis zur Abzweigung Wiesbauerspitze. Durch steile Hänge und weglos über Rasenhänge zur Hohen Grube. Anschließend über sandige und steile Schuttflanken in den Sattel und zum Gipfelbereich. Die Quelle nennt 20,6 km, 1.850 hm und 9:45 h Gesamtzeit (5:25 h Aufstieg, 4:00 h Abstieg); zusätzlich sind je 10 Minuten Bike-Zufahrt und Rückfahrt angegeben. Die oberen Passagen sind nur durch Steigspuren erschlossen; Trittsicherheit ist notwendig.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/quirl"
+      }
+    ]
+  },
+  "Törlspitze": {
+    "group": "Venedigergruppe · Umbalkamm",
+    "profileStatus": "Dokumentierte Route · Bike-Zufahrt ins Schwarzachtal",
+    "description": "Der Normalanstieg auf die Törlspitze (3.052 m) führt vom Schwarzachtal über das Törler Kreuz und das Schwarze Törl zum Gipfel. Die Route ist einsam und oberhalb des Törler Kreuzes unmarkiert; Steinmänner dienen der Orientierung. Einige felsige Passagen am Grat lassen sich meist umgehen, eine Stelle verlangt Trittsicherheit.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Törlspitze",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/toerlspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Oberhausalm – Jagdhausalm – Schwarzachtal – Törler Kreuz – Schwarzes Törl – Törlspitze – zurück",
+        "start": "Parkplatz Alpengasthaus Oberhausalm",
+        "distance": 25.6,
+        "ascent": 1280,
+        "descent": null,
+        "total": 375,
+        "up": 175,
+        "down": 125,
+        "difficulty": "Leicht laut Quelle · weglos / Trittsicherheit",
+        "type": "Hin- und Rückweg · Bike-Zufahrt empfohlen",
+        "description": "Von der Oberhausalm über die Jagdhausalm ins Schwarzachtal. Die Quelle empfiehlt ausdrücklich die Bike-Zufahrt: 9,5 km und rund 40 Minuten bis zum Abstellplatz; Rückfahrt rund 35 Minuten. Zu Fuß über einen schwer auffindbaren Steig zum Törler Kreuz, danach weglos über Rasenhänge zum Schwarzen Törl und links über den Grat zum Gipfel. Die Quelle nennt 25,6 km, 1.280 hm und 6:15 h Gesamtzeit (2:55 h Aufstieg, 2:05 h Abstieg), zusätzlich 40 Minuten Bike-Auf- und 35 Minuten Bike-Abfahrt. Die Gesamtzeit enthält somit Bike-Anteile.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/toerlspitze"
+      }
+    ]
+  },
+  "Vordere Kendlspitze": {
+    "group": "Granatspitzgruppe · Gradötzkamm",
+    "profileStatus": "Zwei getrennte Zustiegsvarianten · Bike und Bergbahn nicht vermischt",
+    "description": "Die Vordere Kendlspitze (3.085 m) besitzt mehrere Zustiege. Der Anstieg von der Goldriedbahn über das Kals-Matreier Törl und die Kalser Höhe führt über schwarze Bergwege und kurze seilversicherte Passagen. Die Variante ab Großdorf über Kehreralm und Kehrers Hochalm nutzt ein E-Bike bis auf etwa 2.240 m; anschließend folgen steile Schutt- und Geröllpassagen sowie eine seilversicherte Gipfelstelle. Diese Zustiege und ihre Zeitangaben bleiben getrennt.",
+    "sources": [
+      {
+        "label": "Almenrausch – Vordere Kendlspitze ab Goldriedbahn",
+        "url": "https://www.almenrausch.at/touren/detail/vordere-kendlspitze-3085-m-von-der-goldriedbahn/"
+      },
+      {
+        "label": "3000er Osttirol – Vordere Kendlspitze ab Kehrers Hochalm",
+        "url": "https://3000er-osttirol.at/granatspitzgruppe-touren/vordere-kendlspitze1"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Goldried-Bergstation – Kals-Matreier Törl – Kalser Höhe – Nordwestflanke – Vordere Kendlspitze – zurück",
+        "start": "Bergstation Goldriedbahn (2.146 m)",
+        "distance": 19.6,
+        "ascent": 1338,
+        "descent": 1338,
+        "total": 420,
+        "up": 240,
+        "down": 180,
+        "difficulty": "Schwer · schwarze Bergwege / versicherte Passagen",
+        "type": "Hin- und Rückweg · Bergbahnauffahrt separat",
+        "description": "Von der Bergstation über das Kals-Matreier Törl und die Kalser Höhe zur Abzweigung Kendlspitze. Durch eine steile Schuttflanke und über zwei kurze drahtseilversicherte Passagen zum Gipfel; Rückweg über dieselbe Route. Almenrausch nennt 19,6 km, 1.338 hm im Auf- und Abstieg und 6:30–7:00 h Gesamtgehzeit (3:30–4:00 h bis zum Gipfel). Für Filter und Berechnungen wird der obere Zeitwert 7:00 h verwendet; die Auffahrt mit der Goldriedbahn ist nicht enthalten.",
+        "source": "Almenrausch",
+        "url": "https://www.almenrausch.at/touren/detail/vordere-kendlspitze-3085-m-von-der-goldriedbahn/"
+      },
+      {
+        "name": "Großdorf – Kehreralm – Kehrers Hochalm – Hohes Törl – Vordere Kendlspitze – zurück",
+        "start": "Parkplatz Gondelbahn Großdorf",
+        "distance": 25.6,
+        "ascent": 1740,
+        "descent": null,
+        "total": 385,
+        "up": 165,
+        "down": 110,
+        "difficulty": "Schwer · seilversicherte Gipfelpassage",
+        "type": "E-Bike & Hike · kombinierte Zeitangabe",
+        "description": "Mit dem E-Bike über Temblerhof und Kehreralm zur Kehrers Hochalm (2.240 m); anschließend zu Fuß über das Hohe Törl und das Dürrenfeld zur steilen Rinne und seilversicherten Gipfelpassage. Die Quelle nennt 25,6 km, 1.740 hm und 6:25 h gesamt, davon 2:45 h Aufstieg und 1:50 h Abstieg zu Fuß; zusätzlich 60 Minuten Bike-Auffahrt und 50 Minuten Bike-Abfahrt. Die Gesamtzeit enthält somit 1:50 h Bike-Anteil.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/granatspitzgruppe-touren/vordere-kendlspitze1"
+      }
+    ]
+  },
+  "Muntanitz (Großer)": {
+    "group": "Granatspitzgruppe",
+    "profileStatus": "Zwei getrennte Varianten · Hüttenanstieg und Gesamttour",
+    "description": "Der Große Muntanitz (3.232 m) ist der höchste Gipfel der Granatspitzgruppe. Der Normalweg führt von der Sudetendeutschen Hütte über die Wellachköpfe und den Kleinen Muntanitz zum Gipfel. Auf der Nordseite des Kleinen Muntanitz liegt eine steile, mit Stahlseil gesicherte Schlüsselstelle. Die kurze Hüttenvariante und die lange Gesamttour ab Glanz sind getrennt erfasst.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Großer und Kleiner Muntanitz",
+        "url": "https://3000er-osttirol.at/granatspitzgruppe-touren/muntanitz"
+      },
+      {
+        "label": "Sudetendeutsche Hütte – Gipfeltouren und Zustiege",
+        "url": "https://www.sudetendeutschehuette.com/dem-berg-entgegn"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Parkplatz Glanz – Äußere Steiner Alm – Sudetendeutsche Hütte – Wellachköpfe – Kleiner Muntanitz – Großer Muntanitz – zurück",
+        "start": "Wanderparkplatz Glanz bei Matrei",
+        "distance": 24.4,
+        "ascent": 1690,
+        "descent": 1690,
+        "total": 600,
+        "up": 340,
+        "down": 260,
+        "difficulty": "Schwer · alpine Bergtour mit seilversicherter Schlüsselstelle",
+        "type": "Gesamttour ab Talparkplatz · Hin- und Rückweg",
+        "description": "Vom Parkplatz Glanz über die Äußere Steiner Alm zur Sudetendeutschen Hütte. Weiter über das Hochplateau und den Muntanitzkamm zu den Wellachköpfen und zum Kleinen Muntanitz. Auf dessen Nordseite folgt eine steile, etwa 8–10 m hohe, mit Stahlseil gesicherte Passage; danach über die Scharte zum Großen Muntanitz. Rückweg über denselben Weg. 3000er Osttirol nennt 24,4 km, 1.690 hm und 10:00 h gesamt (5:40 h Aufstieg, 4:20 h Abstieg).",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/granatspitzgruppe-touren/muntanitz"
+      },
+      {
+        "name": "Sudetendeutsche Hütte – Wellachköpfe – Kleiner Muntanitz – Großer Muntanitz – zurück",
+        "start": "Sudetendeutsche Hütte (2.656 m)",
+        "distance": 3.7,
+        "ascent": 690,
+        "descent": null,
+        "total": 150,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer · alpine Bergtour mit seilversicherter Schlüsselstelle",
+        "type": "Hütten-Gipfeltour · Hin- und Rückweg",
+        "description": "Kurzer Gipfelanstieg ab der Sudetendeutschen Hütte über die Wellachköpfe und den Kleinen Muntanitz. Auf der Nordseite des Kleinen Muntanitz muss die steile, mit Stahlseil gesicherte Passage überwunden werden. Die Hüttenwebsite nennt 3,7 km, 690 hm und ca. 2:30 h. Die Zustiegszeit zur Hütte ist nicht enthalten.",
+        "source": "Sudetendeutsche Hütte",
+        "url": "https://www.sudetendeutschehuette.com/dem-berg-entgegn"
+      }
+    ]
+  },
+  "Umbalfälle (bis Ahrner Kopf)": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Zwei klar getrennte Ziele · Wasserfall-Rundweg und hochalpine Gipfeltour",
+    "description": "Der ursprüngliche Excel-Eintrag bleibt unverändert. Er umfasst zwei sehr unterschiedliche Ziele ab Ströden: den leichten NaturKraftWeg zu den Umbalfällen (höchster Punkt 1.665 m) und als eigenständige, lange Bergtour den Ahrnerkopf (3.051 m). Die Kennwerte und Schwierigkeitsangaben werden nicht vermischt.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – NaturKraftWeg Umbalfälle",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/naturkraftweg-umbalfaelle"
+      },
+      {
+        "label": "Alpintouren – Ahrnerkopf 3.051 m ab Ströden",
+        "url": "https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=26757&TourTypID=1"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Parkplatz Ströden – NaturKraftWeg Umbalfälle – Parkplatz Ströden",
+        "start": "Parkplatz Ströden (ca. 1.400 m)",
+        "distance": 6,
+        "ascent": 257,
+        "descent": 257,
+        "total": 150,
+        "up": 90,
+        "down": 60,
+        "difficulty": "Leicht · Familienwanderung",
+        "type": "Rundtour · Wasserfall-Wanderweg, kein Gipfelanstieg",
+        "description": "Leichte Rundtour entlang der Isel durch das Umbaltal zu den Aussichtsplattformen an den Umbalfällen und zurück nach Ströden. Die offizielle Tourenangabe nennt 6,0 km, jeweils 257 hm im Auf- und Abstieg sowie 2:30 h Gesamtgehzeit (1:30 h Aufstieg, 1:00 h Abstieg). Höchster Punkt: 1.665 m. Der Zugang ist im Winter nicht möglich; im Sommer kann der Umbal-Shuttle die Wanderung abkürzen.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/naturkraftweg-umbalfaelle"
+      },
+      {
+        "name": "Ströden – Umbaltal – Clarahütte – Kleine-Philipp-Reuter-Hütte – Vorderes Umbaltörl – Ahrnerkopf – zurück",
+        "start": "Gebührenpflichtiger Parkplatz Ströden (1.403 m)",
+        "distance": 26,
+        "ascent": 1650,
+        "descent": 1650,
+        "total": 540,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel · alpine Bergwanderung mit Blockkletterei bis UIAA I",
+        "type": "Lange Gipfeltour · Hin- und Rückweg",
+        "description": "Eigenständige hochalpine Gipfeltour auf den Ahrnerkopf (3.051 m). Von Ströden durch das Umbaltal über den Hüttenweg 911 und entlang der Umbalfälle zur Clarahütte. Weiter talein zur Kleinen-Philipp-Reuter-Hütte und zum Vorderen Umbaltörl. Von dort über den kurzen Südgrat mit leichter Blockkletterei bis UIAA I zum Gipfel. Die Quelle nennt 26 km, jeweils 1.650 hm im Auf- und Abstieg und 9:00 h Gesamtgehzeit. Diese Werte gehören ausschließlich zur Ahrnerkopf-Tour, nicht zum Wasserfall-Rundweg.",
+        "source": "Alpintouren",
+        "url": "https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=26757&TourTypID=1"
+      }
+    ]
+  },
+  "Goldeck": {
+    "group": "Gailtaler Alpen / Latschurgruppe",
+    "profileStatus": "Quellengeprüft · Tourenquelle mit Höhenwiderspruch",
+    "description": "Der Rundweg ab Parkplatz Seetal führt über Kapelleralm und Gusenalm zum Seetaler Nock und weiter zum Goldeck; anschließend über Goldeckhütte und Martennock zurück. Die Tourenseite nennt als höchsten Punkt 2.103 m, obwohl sie das Goldeck mit 2.142 m ausdrücklich als Etappenziel aufführt. Der Excel-Gipfelwert 2.142 m bleibt maßgeblich; die Abweichung ist dokumentiert.",
+    "sources": [
+      {
+        "label": "Bergfex – Goldeck-Gipfelrunde ab Seetal",
+        "url": "https://www.bergfex.at/sommer/kaernten/touren/wanderung/5742%2Cgoldeck--gipfelrunde-vom-seetal-aus/"
+      },
+      {
+        "label": "Sportberg Goldeck – Wandern",
+        "url": "https://www.sportberg-goldeck.com/sommer/aktivitaeten/wandern/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Parkplatz Seetal – Kapelleralm – Gusenalm – Seetaler Nock – Goldeck – Goldeckhütte – Martennock – Seetal",
+        "start": "Parkplatz Seetal",
+        "distance": 8.48,
+        "ascent": 467,
+        "descent": 467,
+        "total": 210,
+        "up": null,
+        "down": null,
+        "difficulty": "Leicht",
+        "type": "Rundtour",
+        "description": "Über Weg 286 zur Kapelleralm und Gusenalm, weiter über die Bürstlböden und das Seetaler Nock zum Goldeck. Der Rückweg führt über Goldeckhütte und Martennock zum Parkplatz. Die Quelle nennt 8,48 km, 3:30 h und 467 hm Aufstieg; für die Rückkehr wird derselbe Rundweg beschrieben. Die Höhenmetadaten widersprechen dem ausdrücklich genannten Gipfelziel (2.103 m statt 2.142 m).",
+        "source": "Bergfex",
+        "url": "https://www.bergfex.at/sommer/kaernten/touren/wanderung/5742%2Cgoldeck--gipfelrunde-vom-seetal-aus/"
+      }
+    ]
+  },
+  "Mohar": {
+    "group": "Goldberggruppe",
+    "profileStatus": "Quellengeprüft · regionale Tourismusdaten",
+    "description": "Der Mohar ist ein aussichtsreicher Gipfel der Goldberggruppe oberhalb des Astentals. Vom Sadnighaus führt der Weg über das Moharkreuz zum Gipfel; als Rundtour kann über das Göritzer Törl zurückgekehrt werden. Quellen verwenden teils 2.604 m, teils 2.605 m. Der unveränderte Excel-Wert 2.605 m wird beibehalten.",
+    "sources": [
+      {
+        "label": "Österreichs Wanderdörfer – Mohar",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/mohar/"
+      },
+      {
+        "label": "Gemeinde Mörtschach – Wanderungen im Astental",
+        "url": "https://www.moertschach.gv.at/Wanderungen_im_Astental_1"
+      },
+      {
+        "label": "Sadnighaus – Bergtouren",
+        "url": "https://sadnighaus.at/berg-und-skitouren/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Sadnighaus – Moharkreuz – Mohar – Göritzer Törl – Sadnighaus",
+        "start": "Sadnighaus",
+        "distance": 10.39,
+        "ascent": 778,
+        "descent": 878,
+        "total": 270,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Rundtour",
+        "description": "Vom Sadnighaus über den Panoramaweg zum Moharkreuz und weiter zum Gipfel. Der Rückweg führt über das Göritzer Törl. Österreichs Wanderdörfer nennt 10,39 km, 4,5 Stunden, 778 hm Aufstieg und 878 hm Abstieg. Die Gemeinde Mörtschach beschreibt den Gipfelanstieg als unschwierige alpine Wanderung, weist aber auf Länge und Höhenunterschied hin.",
+        "source": "Österreichs Wanderdörfer / Gemeinde Mörtschach",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/mohar/"
+      }
+    ]
+  },
+  "Hochtristen": {
+    "group": "Kreuzeckgruppe",
+    "profileStatus": "Quellengeprüft · alpine Passagen beachten",
+    "description": "Die Hochtristen ist ein Gipfel der Kreuzeckgruppe oberhalb der Emberger Alm. Die Rundtour führt über Naßfeldriegel, Rottörl und Sensentörl zum Gipfel und über Zweiseentörl sowie Kaserleiten zurück. Der Gipfelanstieg ist steil; Trittsicherheit ist erforderlich. Quellen beschreiben kurze felsige Passagen, teils mit leichter Kletterei. Der Excel-Wert 2.536 m bleibt unverändert.",
+    "sources": [
+      {
+        "label": "Österreichs Wanderdörfer – Emberger Alm – Hochtristen",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/emberger-alm-hochtristen/"
+      },
+      {
+        "label": "Alpintouren – Hochtristen",
+        "url": "https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_21593.html"
+      },
+      {
+        "label": "Mapcarta / OpenStreetMap – Hochtristen",
+        "url": "https://mapcarta.com/de/17897518"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Emberger Alm – Naßfeldriegel – Rottörl – Sensentörl – Hochtristen – Zweiseentörl – Emberger Alm",
+        "start": "Emberger Alm / Gasthof Sattlegger",
+        "distance": 9.7,
+        "ascent": 930,
+        "descent": 930,
+        "total": 330,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Rundtour",
+        "description": "Rundtour über die Hohe Gränte und das Rottörl zum Sensentörl und weiter zum Gipfel. Der Abstieg führt über Zweiseentörl und Kaserleiten zurück zur Emberger Alm. Die regionale Tourismusquelle nennt 9,3 km und 5,5 Stunden; eine weitere Tourenaufzeichnung nennt 9,7 km, 4:31 h und 837/858 hm. Konservativ werden der größere Strecken- und Höhenmeterwert sowie die längere Gehzeit verwendet. Der steile Gipfelanstieg erfordert Trittsicherheit.",
+        "source": "Österreichs Wanderdörfer / Outdooractive",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/emberger-alm-hochtristen/"
+      }
+    ]
+  },
+  "Naßfeldriegel": {
+    "group": "Kreuzeckgruppe",
+    "profileStatus": "Quellengeprüft · Gipfelhöhe in Quellen abweichend",
+    "description": "Der Naßfeldriegel liegt oberhalb der Emberger Alm in der Kreuzeckgruppe. Der markierte Anstieg führt vom Almgebiet über den Rücken und die ehemalige Lift-Bergstation zum Gipfel. Die Excel-Liste nennt 2.236 m, während regionale Tourenquellen und Karten 2.238 m angeben. Der ursprüngliche Wert 2.236 m bleibt erhalten; die Abweichung wird nicht automatisch korrigiert.",
+    "sources": [
+      {
+        "label": "Emberger Alm – Wandertipps (PDF)",
+        "url": "https://www.embergeralm.com/media/files/wandermappe-berg_-2019-.pdf#page=12"
+      },
+      {
+        "label": "Outdooractive – Naßfeldriegel",
+        "url": "https://www.outdooractive.com/de/route/wanderung/nationalpark-hohe-tauern/nassfeldriegel/1545796/"
+      },
+      {
+        "label": "Bergtouren.net – Naßfeldriegel",
+        "url": "https://bergtouren.net/poi/nassfeldriegel"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Emberger Alm – Naßfeldtörl – Naßfeldriegel – Emberger Alm",
+        "start": "Emberger Alm",
+        "distance": 4.6,
+        "ascent": 500,
+        "descent": 466,
+        "total": 150,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg / Rundwegvariante",
+        "description": "Vom Ausgangspunkt auf der Emberger Alm über den Almweg zum Wegweiser Naßfeldtörl B6. Anschließend über den Rücken zur ehemaligen Lift-Bergstation und direkt nach Norden zum Gipfel. Rückweg auf derselben Route oder als kleine Schleife über den oberen Startplatz und Speicherteich. Die Tourenmappe nennt 4,6 km, 2,5 Stunden und rund 500 hm; Outdooractive führt 500 hm Aufstieg und 466 hm Abstieg.",
+        "source": "Emberger Alm / Outdooractive",
+        "url": "https://www.embergeralm.com/media/files/wandermappe-berg_-2019-.pdf#page=12"
+      }
+    ]
+  },
+  "Zellinkopf": {
+    "group": "Goldberggruppe",
+    "profileStatus": "Quellengeprüft · Gratpassagen mit leichten Kletterstellen",
+    "description": "Der Zellinkopf liegt in der Goldberggruppe oberhalb des Mölltals. Ein gut belegter Zugang führt von der Wallfahrtskirche Marterle über Lackneralm und den steilen Steig in die Einsattelung zwischen Zellinkopf und Hochnase. Der Gipfel ist über einen Vorgipfel erreichbar. Eine längere Gratvariante über den Leitenkopf enthält ausgesetzte Tritte und kurze leichte Kletterstellen. Gipfelhöhe 2.597 m.",
+    "sources": [
+      {
+        "label": "Österreichs Wanderdörfer – Marterle – Zellinkopf",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/marterle-zellinkopf-leitenkopf-ebeneck/"
+      },
+      {
+        "label": "Alpenverein – Tourenbericht Zellinkopf",
+        "url": "https://www.alpenverein.at/steinnelke/berichte/2024/241012-Zellinkopf.php"
+      },
+      {
+        "label": "Mapcarta / OpenStreetMap – Zellinkopf",
+        "url": "https://mapcarta.com/de/18780114"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Marterle – Lackneralm – Zellinkopf – zurück",
+        "start": "Wallfahrtskirche Marterle",
+        "distance": 7.8,
+        "ascent": 937,
+        "descent": 937,
+        "total": 360,
+        "up": 180,
+        "down": 180,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg",
+        "description": "Von der Wallfahrtskirche Marterle über Weg 156 zur Lackneralm. Danach auf steilem, markiertem Pfad in die Einsattelung zwischen Zellinkopf und Hochnase und über einen Vorgipfel zum Gipfelkreuz. Die Tourismusquelle nennt 937 hm Aufstieg und Abstieg; der Gipfel wird nach etwa 3 Stunden erreicht. Die Rückkehr erfolgt über denselben Weg.",
+        "source": "Österreichs Wanderdörfer",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/marterle-zellinkopf-leitenkopf-ebeneck/"
+      },
+      {
+        "name": "Marterle – Leitenkopf – Zellinkopf – Gratvariante – Marterle",
+        "start": "Wallfahrtskirche Marterle",
+        "distance": 8.5,
+        "ascent": 840,
+        "descent": 840,
+        "total": 270,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Gratüberschreitung / Rundtour",
+        "description": "Längere Variante über Leitenkopf und den Grat zum Zellinkopf. Zwischen Leitenkopf und Zellinkopf gibt es ausgesetzte Tritte und kurze leichte Kletterstellen; Trittsicherheit und Schwindelfreiheit sind erforderlich. Der Alpenverein-Tourenbericht nennt etwa 8,5 km, 840 hm und 4,5 Stunden.",
+        "source": "Alpenverein Steinnelke",
+        "url": "https://www.alpenverein.at/steinnelke/berichte/2024/241012-Zellinkopf.php"
+      }
+    ]
+  }
 };
 var summitCoords=[
  ["Alkuser Rotspitze","Osttirol",3053,46.917222,12.731389],
@@ -319,7 +1190,12 @@ var summitCoords=[
  ["Vordere Kendlspitze","Osttirol",3085,47.038146,12.593014],
  ["Zopetspitze","Osttirol",3198,47.057222,12.361667],
  ["Brennkogel","Oberkärnten",3018,47.097667,12.820289],
- ["Reißkofel","Oberkärnten",2371,46.685750,13.146680]
+ ["Reißkofel","Oberkärnten",2371,46.685750,13.146680],
+ ["Goldeck","Oberkärnten",2142,46.759444,13.458611],
+ ["Mohar","Oberkärnten",2605,46.966360,12.946660],
+ ["Hochtristen","Oberkärnten",2536,46.795420,13.135430],
+ ["Naßfeldriegel","Oberkärnten",2236,46.784560,13.146760],
+ ["Zellinkopf","Oberkärnten",2597,46.894260,12.951190]
 ];
 var mode="summits",regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"],sort="height";
 var finderMap=null,finderMarkers=null,mapExpanded=true,mapLoadPromise=null;
