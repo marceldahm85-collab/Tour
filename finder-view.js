@@ -1263,22 +1263,7 @@ var summitProfiles={
     ],
     "routes": [
       {
-        "name": "Glocknerhaus – Untere Pfandlscharte – Spielmann – zurück",
-        "start": "Glocknerhaus",
-        "distance": 9.29,
-        "ascent": 1002,
-        "descent": 1002,
-        "total": 330,
-        "up": 180,
-        "down": 150,
-        "difficulty": "Schwer",
-        "type": "Hin- und Rückweg",
-        "description": "Vom Glocknerhaus auf dem Klagenfurter Jubiläumsweg (Weg Nr. 702) in die Untere Pfandlscharte. Von dort über den Westkamm, zuletzt über kurze seilgesicherte Kletterstellen, zum Gipfel. Die Quelle nennt für die Tour 9,29 km, 5,5 Stunden und 1.002 hm Aufstieg; für die Rückkehr wird derselbe Weg beschrieben. Die Abstiegs-Höhenmeter werden daher für die Hin- und Rückwegvariante mit dem Aufstieg gleichgesetzt.",
-        "source": "Österreichs Wanderdörfer",
-        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/spielmann/"
-      },
-      {
-        "name": "Glocknerhaus – Untere Pfandlscharte – Spielmann – Brennkogelscharte – Hochtor",
+        "name": "Glocknerhaus – Untere Pfandlscharte – Spielmann",
         "start": "Glocknerhaus",
         "distance": 9.29,
         "ascent": 1002,
@@ -1287,8 +1272,8 @@ var summitProfiles={
         "up": null,
         "down": null,
         "difficulty": "Schwer",
-        "type": "Punkt zu Punkt / Überschreitung",
-        "description": "Nach dem Gipfel weiter über den windgeschliffenen Nordostkamm bis unter den Kloben. Südlich des Hauptkammes am Rand des kleinen Keeses zur Brennkogelscharte und über den Kamm zum Hochtor an der Großglockner Hochalpenstraße. Die Tourenseite nennt 9,29 km, 1.002 hm Aufstieg und 617 hm Abstieg. Da die Seite auch die Rückkehr auf dem Aufstiegsweg als Grundvariante beschreibt, sind die Zahlen hier der Überschreitungsvariante zugeordnet und nicht mit der Rundtour zu vermischen.",
+        "type": "Tourenangabe · Routenende nicht eindeutig ausgewiesen",
+        "description": "Vom Glocknerhaus auf dem Klagenfurter Jubiläumsweg (Weg Nr. 702) in die Untere Pfandlscharte. Von dort über den Westkamm, zuletzt über kurze seilgesicherte Kletterstellen, zum Gipfel. Die offizielle Tourenseite nennt 9,29 km, 5,5 Stunden, 1.002 hm Aufstieg und 617 hm Abstieg. Sie beschreibt einerseits den Rückweg auf derselben Route und nennt andererseits eine Fortsetzung über den Nordostkamm zum Hochtor. Da die Zahlen nicht eindeutig einer dieser Varianten zugeordnet sind, werden sie als offizielle Tourenangabe mit entsprechendem Hinweis geführt und nicht als zwei getrennte Routen ausgegeben.",
         "source": "Österreichs Wanderdörfer",
         "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/spielmann/"
       }
