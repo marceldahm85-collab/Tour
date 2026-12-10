@@ -1,4 +1,4 @@
-// Version 0.8.81: Osttirol 3000er control catalog; unknown route data remains null.
+// Version 0.8.82: Osttirol 3000er control catalog; unknown route data remains null.
 (function(){
 "use strict";
 var records=[
@@ -543,6 +543,7 @@ var O=[
 ["Innerrodelgungge",2730,{status:"verified",height:2729,note:"Höhe auf 2.729 m korrigiert (Gipfelkraxler).",label:"Gipfelkraxler – Villgratner Berge",url:GL}]
 ];
 O.forEach(function(x){cv(x[0],x[1],x[2]);});
+cv("Innerredlgungge",null,{status:"verified",height:2729,note:"Gipfel bestätigt; Höhe 2.729 m laut Gipfelkraxler. Gebietsführer führt keine Höhe.",label:"Gipfelkraxler – Villgratner Berge",url:GL});
 var lepples=records.find(function(r,i){return i>51&&r[0]==="Großer Leppleskofel";});if(lepples){lepples[2]=null;lepples[8]="Prüffall: widersprüchliche Höhen 2.811/2.812 m, 2.820 m und 2.881 m. Gipfelhöhe und Touren-Höchstpunkt sind nicht sicher getrennt; Höhe bleibt für numerische Filter offen.";}
 
 var summitProfiles={
@@ -2252,6 +2253,7 @@ function val(v,u){return v==null?"Nicht verfügbar":String(v).replace(".",",")+"
 function renderRegions(){var el=byId("finder-regions");if(!el)return;el.innerHTML=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"].map(function(r){return '<button type="button" class="finder-region-chip '+(regions.indexOf(r)>=0?"is-selected":"")+'" data-region="'+r+'">'+r+'</button>'}).join("")}
 function renderMountainGroups(){var el=byId("finder-mountain-group");if(!el)return;var groups=Array.from(new Set(Object.keys(summitProfiles).map(function(k){return summitProfiles[k].group}).filter(Boolean).concat(records.map(function(r){return r[9]}).filter(Boolean)))).sort();el.innerHTML='<option value="all">Alle Gebirgsgruppen</option><option value="unverified">Noch nicht verifiziert</option>'+groups.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'</option>'}).join("");}
 function getProfileForRecord(r){
+ if(r[0]==="Xaveriberg"||r[0]==="Xaveriberg (Alternative, Kärnten)")return {group:"",profileStatus:"Prüffall · nicht als Gipfel freigegeben",description:"Originaleintrag bleibt unverändert erhalten. Xaveriberg ist hier als Orts-/Flurname bzw. Alternativbezeichnung nicht als eigenständiger Gipfel bestätigt; keine Gipfelroute wird angeboten.",routes:[]};
  if(r[10]){var verified=r[10]==="verified",excluded=r[10]==="excluded";return {group:r[9]||"",profileStatus:verified?(r[2]==null?"Gipfel bestätigt · Höhe offen":"Gipfel und Höhe quellengeprüft"):excluded?"Kein eigenständiger Gipfel / außerhalb des Zielgebiets":"Prüffall · nicht als bestätigter Gipfel freigegeben",description:r[8]||"",sources:Array.isArray(r[12])?r[12]:[],routes:Array.isArray(r[13])?r[13]:[]};}
  if(r[8]&&(/^(Prüffall:|Prüfen:|Sonderfall:)/.test(r[8])))return {group:"",profileStatus:"Prüffall · nicht als bestätigter Gipfel freigegeben",description:r[8],routes:[]};
  var known=summitProfiles[r[0]];if(known)return known;
@@ -2288,10 +2290,12 @@ function getRows(){
  if(mode==="summits"){
   rows=records.filter(function(r){
    if(regions.indexOf(r[1])<0||(r[2]==null&&(min!==0||max!==Infinity))||(r[2]!=null&&(r[2]<min||r[2]>max)))return false;
-   if(r[10]==="excluded")return false;
+   var nonSummitReview=r[0]==="Xaveriberg"||r[0]==="Xaveriberg (Alternative, Kärnten)";
+    var textReview=/^Prüffall:/.test(r[8]||"");
+    if(r[10]==="excluded"||nonSummitReview||textReview)return false;
     if(r[8]&&(/^(Sonderfall:|Prüfen:)/.test(r[8])||/Alternative Zielangabe prüfen|nicht automatisch gleichsetzen/i.test(r[8])))return false;
    var profile=getProfileForRecord(r),routes=getRoutesForRecord(r),group=profile&&profile.group?profile.group:"";
-   if(groupFilter==="unverified"&&r[10]!=="pending")return false;
+   if(groupFilter==="unverified"&&r[10]!=="pending"&&!nonSummitReview&&!textReview)return false;
    if(groupFilter!=="all"&&groupFilter!=="unverified"&&group!==groupFilter)return false;
    if(routeCount==="one"&&routes.length!==1)return false;
    if(routeCount==="multiple"&&routes.length<2)return false;
