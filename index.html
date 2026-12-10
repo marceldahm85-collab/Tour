@@ -372,6 +372,13 @@
       <div class="finder-filter-grid">
         <label class="finder-field">Höhe ab (m)<input id="finder-min-height" type="number" min="0" inputmode="numeric"></label>
         <label class="finder-field">Höhe bis (m)<input id="finder-max-height" type="number" min="0" inputmode="numeric"></label>
+        <div id="finder-summit-filters" class="finder-summit-filters">
+          <label class="finder-field">Gebirgsgruppe<select id="finder-mountain-group"><option value="all">Alle Gebirgsgruppen</option></select></label>
+          <label class="finder-field">Routen / Varianten<select id="finder-route-count"><option value="all">Alle</option><option value="one">1 Eintrag</option><option value="multiple">2 oder mehr</option></select></label>
+          <label class="finder-field">Aufstieg ab (hm)<input id="finder-summit-min-ascent" type="number" min="0" inputmode="numeric"></label>
+          <label class="finder-field">Aufstieg bis (hm)<input id="finder-summit-max-ascent" type="number" min="0" inputmode="numeric"></label>
+          <label class="finder-field">Startpunkt / Hütte<input id="finder-summit-start" type="search" placeholder="z. B. Hütte oder Parkplatz"></label>
+        </div>
         <div id="finder-route-filters" class="finder-route-filters">
           <label class="finder-field">Max. Strecke (km)<input id="finder-max-distance" type="number" min="0" step="0.1" inputmode="decimal"></label>
           <label class="finder-field">Max. Aufstieg (hm)<input id="finder-max-ascent" type="number" min="0" inputmode="numeric"></label>
@@ -2615,7 +2622,7 @@
 <script src="./android-backup-bridge.js?v=5" defer></script>
 <script src="./premium-tour-header-icons.js?v=1" defer></script>
 <script src="./app-main-20261019.js?v=169" defer></script>
-<script src="./finder-view.js?v=12" defer></script>
+<script src="./finder-view.js?v=13" defer></script>
 <script src="./premium-tour-header-positioning.js?v=1" defer></script>
 <script>
 /* Ordnet die vorhandenen Header-Elemente in Identitäts- und Symbolzeile.
