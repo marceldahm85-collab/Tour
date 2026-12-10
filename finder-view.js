@@ -1687,6 +1687,35 @@ var summitProfiles={
       }
     ]
   }
+  ,"Y-Weg-Alternative: Zietenkopf": {
+    "group": "Kreuzeckgruppe",
+    "profileStatus": "Zweite, eigenständige Route · Gemeindequelle 2025",
+    "description": "Für diesen Listeneintrag sind zwei getrennte Anstiege dokumentiert. Die ursprüngliche Route ab Zwischenberger Sattel bleibt unverändert. Zusätzlich ist hier der Anstieg ab Kollnighof aufgenommen. Die Gemeindezeitung Nikolsdorf beschreibt den Weg über Girstner Moos, Straganzhütte und Damertörl zum Gipfel. Die Angaben beziehen sich auf den einfachen Anstieg; Rückwegdaten werden von der Quelle nicht ausgewiesen.",
+    "sources": [
+      {
+        "label": "Gemeinde Nikolsdorf – Gemeindezeitung, November 2025 (Zietenkopf)",
+        "url": "https://www.nikolsdorf.at/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Kollnighof – Girstner Moos – Straganzhütte – Damertörl – Zietenkopf",
+        "start": "Bergbauernhof Kollnig / Kollnighof (ca. 1.255 m)",
+        "distance": 4.8,
+        "ascent": 1214,
+        "descent": 0,
+        "total": 210,
+        "up": 210,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Einfacher Anstieg; Rückweg nicht in den Quelldaten enthalten",
+        "description": "Vom Kollnighof auf der Forststraße etwa 100 m westwärts, über Wiese und Wald zum Girstner-Moos-Hüttl und weiter zur Straganzhütte (1.870 m). Anschließend nordostwärts oberhalb der Waldgrenze zum Damertörl (2.319 m) und über den Grat zum Zietenkopf (2.483 m). Die Gemeindezeitung nennt 4,8 km, 1.214 hm Aufstieg und 3:30 h Gehzeit (SAC-Norm). Sie weist 0 hm Abstieg aus, da nur der Anstieg zum Gipfel beschrieben wird; Rückwegstrecke, Abstiegs-Höhenmeter und Rückwegzeit sind nicht angegeben.",
+        "source": "Gemeindezeitung Nikolsdorf, November 2025",
+        "url": "https://www.nikolsdorf.at/"
+      }
+    ]
+  }
+
 };
 var summitCoords=[
  ["Alkuser Rotspitze","Osttirol",3053,46.917222,12.731389],
