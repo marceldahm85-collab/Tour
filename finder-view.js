@@ -1,4 +1,4 @@
-// Version 0.8.79: Osttirol 3000er control catalog; unknown route data remains null.
+// Version 0.8.81: Osttirol 3000er control catalog; unknown route data remains null.
 (function(){
 "use strict";
 var records=[
@@ -459,6 +459,91 @@ var records=[
 ["Schatzbichl","Oberkärnten",null,null,null,null,"Nicht verfügbar","Nicht verfügbar","Kandidat – Gipfelstatus, Lage und Aufstieg noch nicht geprüft. Quelle: Unklarheitenliste · Möglicher Gipfel getrennt von Irschener Alm; Identität und Höhe offen. · Gebietsführer: Oberkärnten"],
 ["Querlstein","Oberkärnten",null,null,null,null,"Nicht verfügbar","Nicht verfügbar","Kandidat – Gipfelstatus, Lage und Aufstieg noch nicht geprüft. Quelle: Unklarheitenliste · Nicht mit Hochweißstein gleichsetzen; Identität und Höhe offen. · Gebietsführer: Oberkärnten"]
 ];
+
+
+function setCandidate(i,status,group,note,label,url,routes){var r=records[i];r[9]=group;r[8]=note;r[10]=status;r[11]=label;r[12]=url?[{label:label,url:url}]:[];r[13]=routes||[];}
+function cv(name,h,o){var r=records.find(function(x,i){return i>=207&&x[0]===name&&(h===undefined||x[2]===h);});if(!r)return false;["height","region","group","status","note","label","url","routes"].forEach(function(k){if(o[k]!==undefined){var ix={height:2,region:1,group:9,status:10,note:8,label:11,url:12,routes:13}[k];r[ix]=k==="url"?(o[k]?[{label:o.label||"Quellenprüfung",url:o[k]}]:[]):o[k];}});return true;}
+var DEF="https://stadtbuecherei-lienz.at/osttirolbibliothek/emedien/poleschinski-deferegger-alpen-gesamt.pdf",GL="https://www.gipfelkraxler.at/bergwelt-villgrater-berge",LM="https://www.dolomitenstrasse.at/wp-content/uploads/2016/10/Wanderkarte-Tristach.pdf",KH="https://www.deine-berge.de/Gebirge/66/Karnischer-Hauptkamm",OT="https://www.osttirol.com/aktiv-outdoor/wandern/wanderwege",T3="https://3000er-osttirol.at/venedigergruppe/gipfeltouren";
+for(var i=207;i<=211;i++)setCandidate(i,"verified","Venedigergruppe","Gipfel und Höhe im Osttiroler 3000er-Verzeichnis bestätigt.","3000er in Osttirol",T3,[]);
+for(var i=212;i<=397;i++)setCandidate(i,"verified","Villgratner Berge / Deferegger Alpen","Gipfel im Gebietsführer Poleschinski (2016) und in der Gipfelliste Villgratner Berge nachgewiesen; standardisierte Tourenkennwerte nur bei expliziter Quelle ergänzt.","Poleschinski · Gipfelkraxler",DEF,[]);
+for(var i=398;i<=412;i++)setCandidate(i,"pending","Lienzer Dolomiten","Kandidat: Gipfelname, Höhe und Sommeranstieg noch nicht vollständig abgeglichen.","Lienzer Dolomiten – Kartenquellen",LM,[]);
+for(var i=413;i<=432;i++)setCandidate(i,"pending","Karnischer Hauptkamm","Kandidat: Grenzlage, Gipfelidentität und Höhe getrennt prüfen.","Karnischer Hauptkamm – Gipfelverzeichnis",KH,[]);
+for(var i=433;i<=453;i++)setCandidate(i,"pending","Weitere Osttiroler Gebiete","Kandidat: Gipfelidentität, Höhe und Sommerroute nur bei eindeutigem Karten-/Tourenbeleg bestätigen.","Osttirol Tourismus",OT,[]);
+setCandidate(454,"pending","Oberkärnten","Schatzbichl bleibt vom Objekt Irschener Alm getrennt; eigenständiger Gipfelstatus nicht belegt.","Unklarheitenliste – Schatzbichl",null,[]);
+setCandidate(455,"pending","Oberkärnten","Querlstein wird nicht mit Hochweißstein gleichgesetzt; Gipfelidentität und Höhe offen.","Unklarheitenliste – Querlstein",null,[]);
+var route=function(name,start,distance,ascent,total,up,down,difficulty,type,description,source,url,descent){return [{name:name,start:start,distance:distance,ascent:ascent,descent:descent,total:total,up:up,down:down,difficulty:difficulty,type:type,description:description,source:source,url:url}];};
+var O=[
+["Nöckl",null,{status:"verified",height:2639,note:"Gipfel und 2.639 m bestätigt; 2.612 m gehört zur Kärlsspitze.",label:"Poleschinski · Gipfelkraxler",url:DEF}],
+["Gschritt",null,{status:"verified",height:2751,note:"Quellenwerte 2.750/2.751 m; 2.751 m als oberer Quellenwert.",label:"Poleschinski · Gipfelkraxler",url:DEF}],
+["Kaschas Wand/Waschstein",null,{status:"pending",height:null,note:"2.717/2.753 m; Kaschas Wand und Waschstein nicht als Synonyme zusammengeführt.",label:"Poleschinski – Gebietsführer",url:DEF}],
+["Kreuzkuppe/Punkt",2806,{status:"pending",height:null,note:"Punkt 2.806 m; eigenständiger Gipfelstatus und Name nicht gesichert.",label:"Poleschinski – Gebietsführer",url:DEF}],
+["Schneideck Punkt",2766,{status:"excluded",note:"Unbenannter Höhenpunkt P. 2.766 m; kein eigenständiger Gipfel bestätigt.",label:"Poleschinski – Gebietsführer",url:DEF}],
+["Schneideck Punkt (2.723 m · Kandidat)",2723,{status:"excluded",note:"Unbenannter Höhenpunkt P. 2.723 m; kein eigenständiger Gipfel bestätigt.",label:"Poleschinski – Gebietsführer",url:DEF}],
+["Flecken/Mosesgipfel",2400,{status:"pending",height:null,note:"Unterschiedliche Höhen/Bezeichnungen; nicht ohne Identitätsprüfung zusammenführen.",label:"Poleschinski · Gipfelkraxler",url:DEF}],
+["Schlattenkofel",2650,{status:"pending",height:null,note:"Schlaitner Kofel 2.650 m belegt; Identität/Schreibweise nicht gesichert.",label:"Poleschinski · Gipfelkraxler",url:DEF}],
+["Steinrast/Kühegg",2253,{status:"pending",height:null,note:"Zusammengesetzter Eintrag; zwei Geländepunkte oder Namensvarianten nicht getrennt.",label:"Gebietsführer",url:DEF}],
+["Richterpfarrer/Gerichtshals",2239,{status:"pending",height:null,note:"Zusammengesetzter Name; Gipfelidentität und Höhenzuordnung offen.",label:"Gebietsführer",url:DEF}],
+["Rötelspitz",2738,{status:"verified",height:2735,note:"Höhe auf 2.735 m korrigiert; Gebietsführer und Gipfelkraxler führen diesen Wert.",label:"Poleschinski · Gipfelkraxler",url:DEF}],
+["Rosserspitze",2470,{status:"verified",height:2480,note:"Höhe auf 2.480 m korrigiert (Gipfelkraxler).",label:"Gipfelkraxler",url:GL}],
+["Rotlahner",2735,{status:"verified",height:2743,note:"Höhe auf 2.743 m korrigiert (Gipfelkraxler).",label:"Gipfelkraxler",url:GL}],
+["Schönbergspitze",2638,{status:"verified",height:2640,note:"Quellenabweichung 2.638/2.640 m; 2.640 m als oberer Quellenwert.",label:"Poleschinski · Gipfelkraxler",url:DEF}],
+["Thuln Kogel",2553,{status:"verified",height:2552,note:"Als Tullenkogel/Thulnkogel mit 2.552 m belegt.",label:"Gipfelkraxler",url:GL}],
+["Innerrodelgungge",2730,{status:"verified",height:2729,note:"Höhe auf 2.729 m korrigiert (Gipfelkraxler).",label:"Gipfelkraxler",url:GL}],
+["Ogasil",3032,{status:"verified",height:3032,group:"Venedigergruppe",note:"3.032 m bestätigt; Sommeranstieg ab Ströden über Umbalfälle, Hochkarscharte und Nordgrat; oberhalb der Scharte weglos.",label:"3000er Osttirol – Ogasil",url:"https://3000er-osttirol.at/venedigergruppe-touren/ogasil",routes:route("Ströden – Umbalfälle – Hochkarscharte – Nordgrat – Ogasil","Parkplatz Ströden",22,1630,540,300,220,"Mittel","Hochalpine Sommer-Gipfeltour, teilweise weglos","22 km, 1.630 hm, 9 h; oberhalb der Hochkarscharte weglos.","3000er in Osttirol","https://3000er-osttirol.at/venedigergruppe-touren/ogasil")}],
+["Weißspitze",3300,{status:"verified",height:3300,group:"Venedigergruppe",note:"3.300 m bestätigt; Sommeranstieg ab Bodenalm über Wallhorntörl und Gipfelpfad dokumentiert.",label:"3000er Osttirol – Weißspitze",url:"https://3000er-osttirol.at/venedigergruppe-touren/weissspitze",routes:route("Bodenalm – Eisseehütte – Wallhorntörl – Weißspitze","Parkplatz Bodenalm",21.2,1600,440,220,165,"Leicht (hoch-alpin)","Sommer-Gipfeltour / Rundtour","21,2 km, 1.600 hm, 7:20 h; Gipfelpfad ab Wallhorntörl unmarkiert.","3000er in Osttirol","https://3000er-osttirol.at/venedigergruppe-touren/weissspitze")}],
+["Hohes Kreuz",3159,{status:"verified",height:3159,group:"Venedigergruppe",note:"3.159 m bestätigt; Sommeranstieg ab Ströden über Clarahütte und Ostgrat. Nicht mit Hohes Kreuz 2.746 m zusammenführen.",label:"3000er Osttirol – Hohes Kreuz",url:"https://3000er-osttirol.at/venedigergruppe-touren/hohes-kreuz",routes:route("Ströden – Clarahütte – Ostgrat – Hohes Kreuz","Parkplatz Ströden",20.6,1760,585,315,260,"Mittel","Hochalpine Sommer-Gipfeltour","20,6 km, 1.760 hm, 9:45 h; abschnittsweise spärliche Markierung.","3000er in Osttirol","https://3000er-osttirol.at/venedigergruppe-touren/hohes-kreuz")}],
+["Kreuzkofel",2694,{status:"verified",height:2694,group:"Lienzer Dolomiten",note:"Gipfel und 2.694 m durch Gebietsübersicht bestätigt.",label:"Pustertal.org – Lienzer Dolomiten",url:"https://www.pustertal.org/de/highlights/natur-landschaft/gebirge/lienzer-dolomiten/"}],
+["Hochstadel",2681,{status:"verified",height:2681,group:"Lienzer Dolomiten",note:"Gipfel 2.681 m bestätigt; Tourenkennwert nennt 2.660 m, Text nennt 2.681 m.",label:"Osttirol Tourismus – Hochstadel",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/hochstadel-ueber-den-rudnigweg",routes:route("Hochstadel Schutzhütte – Rudnigweg – Hochstadel","Hochstadel Schutzhütte",6.2,880,300,180,120,"Schwer","Sommer-Gipfeltour","6,2 km, 880 hm, 5 h; Kennwertfeld 2.660 m, Text Gipfel 2.681 m.","Osttirol Tourismus","https://www.osttirol.com/aktiv-outdoor/wandern/detail/hochstadel-ueber-den-rudnigweg")}],
+["Laserzwand",2614,{status:"verified",height:2614,group:"Lienzer Dolomiten",note:"Gipfel und 2.614 m durch Wanderkarte und Gebietsübersicht bestätigt.",label:"Wanderkarte Tristach",url:LM}],
+["Kleine Laserzwand",2568,{status:"verified",height:2568,group:"Lienzer Dolomiten",note:"Gipfel und 2.568 m durch Gebiets- und Tourenverzeichnisse bestätigt.",label:"Lienzer-Dolomiten-Gebietsquellen",url:LM}],
+["Große Gamswiesenspitze",2486,{status:"verified",height:2487,group:"Lienzer Dolomiten",note:"Kartenwerte 2.486/2.487 m; 2.487 m als oberer Kartenwert.",label:"Osttirol-Karte Hoch & Heilig",url:"https://www.osttirol.com/fileadmin/userdaten/pdf/Faltkarte_Hoch_und_Heilig.pdf"}],
+["Kleine Gamswiesenspitze",null,{status:"verified",height:2454,group:"Lienzer Dolomiten",note:"Gipfel 2.454 m bestätigt; Kletterrouten dokumentiert, keine markierte Sommer-Wanderroute behauptet.",label:"Osttirol Tourismus · Wanderkarte Tristach",url:LM}],
+["Großer Laserzkopf",2718,{status:"verified",height:2719,group:"Lienzer Dolomiten",note:"Kartenwerte 2.718/2.719 m; 2.719 m als oberer Kartenwert.",label:"Wanderkarte Tristach",url:LM}],
+["Kleine Sandspitze",null,{status:"verified",height:2662,group:"Lienzer Dolomiten",note:"Gipfel und 2.662 m durch Wanderkarte bestätigt.",label:"Wanderkarte Tristach",url:LM}],
+["Keilspitze",null,{status:"verified",height:2739,group:"Lienzer Dolomiten",note:"Gipfel und 2.739 m durch Wanderkarte bestätigt.",label:"Wanderkarte Tristach",url:LM}],
+["Bloßkofel",null,{status:"verified",height:2400,group:"Lienzer Dolomiten",note:"Quellenwerte 2.399/2.400 m; 2.400 m als oberer Wert.",label:"Wanderkarte Tristach · Pustertal.org",url:LM}],
+["Adlerwand",null,{status:"verified",height:2389,group:"Lienzer Dolomiten",note:"Gipfel und 2.389 m durch Wanderkarte bestätigt.",label:"Wanderkarte Tristach",url:LM}],
+["Gamsköpfe",null,{status:"verified",height:2696,group:"Lienzer Dolomiten",note:"Kartenwerte 2.695/2.696 m; 2.696 m als oberer Wert.",label:"Wanderkarte Tristach",url:LM}],
+["Simonskopf",null,{status:"verified",height:2687,group:"Lienzer Dolomiten",note:"Gipfel und 2.687 m in Gipfelliste bestätigt.",label:"Peakflow – Gipfelübersicht Lienz",url:"https://www.peak-flow.app/lienz.html"}],
+["Seekofel",null,{status:"pending",height:null,group:"Lienzer Dolomiten",note:"Prüffall: genaue Identität und Höhe des Kandidateneintrags nicht eindeutig zugeordnet.",label:"Lienzer-Dolomiten-Gebietsquellen",url:LM}],
+["Kühbodentörlspitze",null,{status:"pending",height:null,group:"Lienzer Dolomiten",note:"Kühbodenspitze 2.702 m belegt; Gleichsetzung mit Kühbodentörlspitze nicht nachgewiesen.",label:"Osttirol-Karte Hoch & Heilig",url:"https://www.osttirol.com/fileadmin/userdaten/pdf/Faltkarte_Hoch_und_Heilig.pdf"}],
+["Große Kinigat",2689,{status:"verified",height:2689,group:"Karnischer Hauptkamm",note:"Gipfel 2.689 m bestätigt; offizielle Sommer-Gipfeltour ab Rauchenbach.",label:"Osttirol Tourismus – Große Kinigat",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/grosse-kinigat-2689-m",routes:route("Rauchenbach – Erschbaumertal – Hintersattel – Filmoorsattel – Große Kinigat","Parkplatz Rauchenbach/Kartitsch",8.5,1250,420,240,180,"Schwer","Sommer-Gipfeltour","8,5 km, 1.250 hm, 4 h Aufstieg, 3 h Abstieg; versicherte Passage zum Gipfel.","Osttirol Tourismus","https://www.osttirol.com/aktiv-outdoor/wandern/detail/grosse-kinigat-2689-m",80)}],
+["Kleine Kinigat",null,{status:"verified",height:2675,group:"Karnischer Hauptkamm",note:"Gipfel und 2.675 m im Gipfelverzeichnis bestätigt.",label:"Deine Berge – Karnischer Hauptkamm",url:KH}],
+["Porze",2589,{status:"verified",height:2589,group:"Karnischer Hauptkamm",note:"Gipfel und 2.589 m bestätigt; Sommerzugänge über Porzehütte und Karnischen Höhenweg.",label:"Karnischer Hauptkamm – Gipfelverzeichnis",url:KH}],
+["Pfannspitze (2.678 m · Kandidat)",2678,{status:"verified",height:2678,group:"Karnischer Hauptkamm",note:"Gipfel und 2.678 m als Pfannspitze/Cima Vanscuro bestätigt.",label:"Deine Berge – Karnischer Hauptkamm",url:KH}],
+["Hohe Warte",null,{status:"verified",height:2780,region:"Oberkärnten",group:"Karnischer Hauptkamm",note:"2.780 m bestätigt; Grenzgipfel Kärnten/Friaul, in der App Oberkärnten zugeordnet, nicht Osttirol.",label:"Pustertal.org · Deine Berge",url:"https://www.pustertal.org/de/highlights/natur-landschaft/gebirge/karnischer-hauptkamm/"}],
+["Monte Peralba",null,{status:"excluded",height:2694,group:"Karnischer Hauptkamm",note:"Nicht als Osttiroler Gipfel freigegeben: Monte Peralba liegt auf italienischer Seite. Hochweißstein als mögliche Alternativbezeichnung dokumentiert, nicht zusammengeführt.",label:"Deine Berge – Karnischer Hauptkamm",url:KH}],
+["Hochweißstein",2693,{status:"excluded",height:2694,group:"Karnischer Hauptkamm",note:"Nicht als Osttiroler Gipfel freigegeben: Hochweißstein/Monte Peralba ist Grenz-/Italien-Kontext; nicht mit Querlstein gleichsetzen.",label:"Deine Berge – Karnischer Hauptkamm",url:KH}],
+["Hochgrubengipfel",2537,{status:"verified",height:2538,group:"Karnischer Hauptkamm",note:"Gipfel bestätigt; Quelle führt Hochgruben mit 2.538 m.",label:"Deine Berge · Dolomiti Superski",url:"https://www.dolomitisuperski.com/de/outdoor~Bergtour-Karnischer-Hohenweg_17276360~"}],
+["Hornischeck/Hornischegg",2550,{status:"verified",height:2550,group:"Karnischer Hauptkamm",note:"Schreibvarianten Hornischeck/Hornischegg, Höhe 2.550 m.",label:"Deine Berge · Dolomiti Superski",url:KH}],
+["Hollbrucker Spitze",2581,{status:"pending",height:null,group:"Karnischer Hauptkamm",note:"Quellen nennen 2.580/2.581 m und 2.597 m; Höhe bleibt offen.",label:"Deine Berge · Dolomiti Superski",url:KH}],
+["Hollbrucker Eck",2573,{status:"verified",height:2573,group:"Karnischer Hauptkamm",note:"Hollbrucker Egg 2.573 m belegt; Kandidatenname als Schreibvariante erhalten.",label:"Deine Berge – Karnischer Hauptkamm",url:KH}],
+["Demut/Demutspitze",2592,{status:"verified",height:2592,group:"Karnischer Hauptkamm",note:"Gipfel und 2.592 m durch Karnischen Höhenweg bestätigt.",label:"Dolomiti Superski · Deine Berge",url:"https://www.dolomitisuperski.com/de/outdoor~Bergtour-Karnischer-Hohenweg_17276360~"}],
+["Eisenreich",2665,{status:"verified",height:2665,group:"Karnischer Hauptkamm",note:"Gipfel und 2.665 m bestätigt.",label:"Deine Berge – Karnischer Hauptkamm",url:KH}],
+["Hochspitz",null,{status:"verified",height:2583,group:"Karnischer Hauptkamm",note:"Gipfel und 2.583 m bestätigt; Grenzlage Österreich/Italien vermerkt.",label:"Deine Berge – Karnischer Hauptkamm",url:KH}],
+["Heimkehrerkreuz",null,{status:"excluded",height:2373,group:"Karnischer Hauptkamm",note:"Als Sonstiges/Erinnerungspunkt klassifiziert, nicht als Berg/Gipfel.",label:"Deine Berge – POI-Klassifikation",url:"https://www.deine-berge.de/POIs/Filter/Staat-1-Oesterreich%2BGebirge-66-Karnischer-Hauptkamm%2BRegion-3-Tirol"}],
+["Helmgipfel",2433,{status:"verified",height:2433,group:"Karnischer Hauptkamm",note:"Helmgipfel wird als Helm (2.433 m) geführt.",label:"Deine Berge – Karnischer Hauptkamm",url:KH}],
+["Filmoorhöhe",2457,{status:"pending",height:null,group:"Karnischer Hauptkamm",note:"Höhenpunkt 2.457 m belegt; eigenständiger Gipfelstatus gegenüber Sattel-/Geländebezeichnung offen.",label:"Karnischer Hauptkamm – Kartenabgleich",url:KH}],
+["Königswand",null,{status:"pending",height:null,group:"Karnischer Hauptkamm",note:"Wand-/Gratname bei Großer Kinigat; eigenständiger Gipfelname und Höhe nicht belegt.",label:"Karnischer Hauptkamm – Kartenabgleich",url:KH}],
+["Große Grakofel",null,{status:"pending",height:null,group:"Karnischer Hauptkamm",note:"Gipfelidentität und Höhe nicht eindeutig bestätigt.",label:"Karnischer Hauptkamm – Kartenabgleich",url:KH}],
+["Obstanser Sattelkopf",null,{status:"pending",height:null,group:"Karnischer Hauptkamm",note:"Lagebezeichnung am Obstanser Sattel; eigenständiger Gipfelstatus und Höhe nicht belegt.",label:"Karnischer Hauptkamm – Kartenabgleich",url:KH}],
+["Figerhorn",2744,{status:"verified",height:2744,group:"Glocknergruppe",note:"Gipfel und 2.744 m bestätigt; offizielle Sommer-Gipfeltour ab Glocknerwinkel.",label:"Osttirol Tourismus – Figerhorn",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/gipfelwanderung-figerhorn",routes:route("Glocknerwinkel – Wendelin-Weingartner-Weg – Figerhorn","Parkplatz Glocknerwinkel",6.64,810,360,180,180,"Schwer","Sommer-Gipfeltour","6,64 km, 810 hm, je 3 h Auf-/Abstieg.","Osttirol Tourismus","https://www.osttirol.com/aktiv-outdoor/wandern/detail/gipfelwanderung-figerhorn",810)}],
+["Dorfberg",2115,{status:"verified",height:2115,group:"Karnischer Hauptkamm",note:"Gipfel und 2.115 m bestätigt; offizielle Sommer-Rundtour ab St. Oswald.",label:"Osttirol Tourismus – Dorfberg",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/gipfelwanderung-dorfberg",routes:route("St. Oswald – Ochsenwiesen – Dorfberg – Grenzland-Wanderweg","Parkplatz St. Oswald",17.6,770,330,180,150,"Mittel","Sommer-Rundtour","17,6 km, 770 hm, 5:30 h.","Osttirol Tourismus","https://www.osttirol.com/aktiv-outdoor/wandern/detail/gipfelwanderung-dorfberg",770)}],
+["Eggenkofel",2591,{status:"verified",height:2591,group:"Karnischer Hauptkamm",note:"Hauptgipfel und 2.591 m bestätigt; Sommeranstieg ab Untertilliach über Kircher Almen und Hals.",label:"Osttirol Tourismus – Eggenkofel",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/eggenkofel-hauptgipfel",routes:route("Untertilliach – Kircher Almen – Hals – Eggenkofel","Alte Pfarrkirche Untertilliach/Kirchberg",5.8,1040,null,240,null,"Schwer","Sommer-Gipfelanstieg","5,8 km, 1.040 hm, 4 h Aufstieg; keine Abstiegszeit angegeben.","Osttirol Tourismus","https://www.osttirol.com/aktiv-outdoor/wandern/detail/eggenkofel-hauptgipfel")}],
+["Kleiner Zunig",2442,{status:"verified",height:2442,group:"Lasörlinggruppe",note:"Gipfel und 2.442 m bestätigt; Sommer-Gipfeltour ab Guggenberg.",label:"Osttirol Tourismus – Kleiner Zunig",url:"https://www.osttirol.com/aktiv-outdoor/weitere-aktivitaeten/schneeschuhwandern/detail/wanderung-kleiner-zunig-2442m",routes:route("Guggenberg – Zunigalm – Zunigsee – Zunigtörl – Kleiner Zunig","Parkplatz Guggenberg",13.6,1300,390,225,165,"Mittel","Sommer-Gipfeltour","13,6 km, 1.300 hm, 6:30 h.","Osttirol Tourismus","https://www.osttirol.com/aktiv-outdoor/weitere-aktivitaeten/schneeschuhwandern/detail/wanderung-kleiner-zunig-2442m",1300)}],
+["Stanzling",2716,{status:"verified",height:2716,group:"Lasörlinggruppe",note:"Gipfel 2.716 m bestätigt; Tourenseite nennt als höchsten Punkt 2.662 m, nicht als Gipfelhöhe übernommen.",label:"Osttirol Tourismus – Stanzling",url:"https://www.osttirol.com/region-orte/bekannte-taeler-und-regionen/villgratental/wandern/detail/wanderung-stanzling-2716m",routes:route("Pfisker-Höfe – Hofer Lacke – Stanzling","Pfisker-Höfe",6.5,1100,330,180,150,"Schwer","Sommer-Gipfeltour","6,5 km, 1.100 hm, 5:30 h; Tourenseite nennt Höchstpunkt 2.662 m, Titelhöhe 2.716 m.","Osttirol Tourismus","https://www.osttirol.com/region-orte/bekannte-taeler-und-regionen/villgratental/wandern/detail/wanderung-stanzling-2716m",1100)}],
+["Gösleswand",2913,{status:"verified",height:2913,group:"Venedigergruppe",note:"Gipfel und 2.913 m bestätigt; offizielle Sommer-Gipfeltour ab St. Jakob i. D.",label:"Osttirol Tourismus – Gösleswand",url:"https://www.osttirol.com/natur/nationalpark-hohe-tauern/detail/wanderung-goesleswand-2913m",routes:route("St. Jakob – Trojeralm – Reichenberger Hütte – Rote Lenke – Gösleswand","St. Jakob in Defereggen",25,1510,570,330,240,"Schwer","Sommer-Gipfeltour / Rundtour","25 km, 1.510 hm bergauf, 2.400 hm bergab, 9:30 h.","Osttirol Tourismus","https://www.osttirol.com/natur/nationalpark-hohe-tauern/detail/wanderung-goesleswand-2913m",2400)}],
+["Wetterkreuz",2229,{status:"verified",height:2229,group:"Villgratner Berge / Deferegger Alpen",note:"Gipfel und 2.229 m bestätigt; Osttirol Tourismus führt eine eigene Gipfeltour.",label:"Osttirol Tourismus – Wetterkreuz",url:OT}],
+["Stronachkogel",1831,{status:"verified",height:1831,group:"Lienzer Talboden",note:"Gipfel und 1.831 m bestätigt. Offizielle Tour ist eine Skitour; eigenständiger Sommeranstieg nicht belegt.",label:"Osttirol Tourismus – Stronachkogel",url:OT}],
+["Hutner",2885,{status:"verified",height:2885,group:"Villgratner Berge / Deferegger Alpen",note:"Gipfel und 2.885 m auf offizieller Karte der Skitourenregion Villgratental belegt; Sommerroute nicht separat verifiziert.",label:"Bergwelt Miteinander – Villgratental",url:"https://www.bergwelt-miteinander.at/fileadmin/userdaten/Lokale_Projekte/Villgraten/Winkeltal_srgb.pdf"}],
+["Platt",2527,{status:"verified",height:2527,group:"Villgratner Berge / Deferegger Alpen",note:"Gipfel und 2.527 m auf offizieller Karte der Skitourenregion Villgratental belegt; Sommerroute nicht separat verifiziert.",label:"Bergwelt Miteinander – Villgratental",url:"https://www.bergwelt-miteinander.at/fileadmin/userdaten/Lokale_Projekte/Villgraten/Winkeltal_srgb.pdf"}],
+["Sommerwand-Köpfl",2500,{status:"verified",height:2500,group:"Villgratner Berge / Deferegger Alpen",note:"Als Berg mit ca. 2.500 m in der Gipfelliste Villgratner Berge geführt; ca.-Angabe bleibt erhalten.",label:"Gipfelkraxler – Villgratner Berge",url:GL}],
+["Rotegg",2796,{status:"verified",height:2796,group:"Villgratner Berge / Deferegger Alpen",note:"Gipfel und 2.796 m in der Gipfelliste Villgratner Berge bestätigt.",label:"Gipfelkraxler – Villgratner Berge",url:GL}],
+["Rotes Kinkele",2763,{status:"verified",height:2763,group:"Villgratner Berge / Deferegger Alpen",note:"Gipfel und 2.763 m bestätigt; auch als Rotes Ginggele bezeichnet.",label:"Gipfelkraxler – Villgratner Berge",url:GL}],
+["Innerrodelgungge",2730,{status:"verified",height:2729,note:"Höhe auf 2.729 m korrigiert (Gipfelkraxler).",label:"Gipfelkraxler – Villgratner Berge",url:GL}]
+];
+O.forEach(function(x){cv(x[0],x[1],x[2]);});
+var lepples=records.find(function(r,i){return i>51&&r[0]==="Großer Leppleskofel";});if(lepples){lepples[2]=null;lepples[8]="Prüffall: widersprüchliche Höhen 2.811/2.812 m, 2.820 m und 2.881 m. Gipfelhöhe und Touren-Höchstpunkt sind nicht sicher getrennt; Höhe bleibt für numerische Filter offen.";}
 
 var summitProfiles={
   "Petzeck": {
@@ -2165,13 +2250,12 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){retur
 function time(v){if(v==null)return "Nicht verfügbar";var h=Math.floor(v/60),m=v%60;return h? h+":"+String(m).padStart(2,"0")+" h":m+" min"}
 function val(v,u){return v==null?"Nicht verfügbar":String(v).replace(".",",")+" "+u}
 function renderRegions(){var el=byId("finder-regions");if(!el)return;el.innerHTML=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"].map(function(r){return '<button type="button" class="finder-region-chip '+(regions.indexOf(r)>=0?"is-selected":"")+'" data-region="'+r+'">'+r+'</button>'}).join("")}
-function renderMountainGroups(){var el=byId("finder-mountain-group");if(!el)return;var groups=Array.from(new Set(Object.keys(summitProfiles).map(function(k){return summitProfiles[k].group}).filter(Boolean))).sort();el.innerHTML='<option value="all">Alle Gebirgsgruppen</option><option value="unverified">Noch nicht verifiziert</option>'+groups.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'</option>'}).join("");}
+function renderMountainGroups(){var el=byId("finder-mountain-group");if(!el)return;var groups=Array.from(new Set(Object.keys(summitProfiles).map(function(k){return summitProfiles[k].group}).filter(Boolean).concat(records.map(function(r){return r[9]}).filter(Boolean)))).sort();el.innerHTML='<option value="all">Alle Gebirgsgruppen</option><option value="unverified">Noch nicht verifiziert</option>'+groups.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'</option>'}).join("");}
 function getProfileForRecord(r){
- var known=summitProfiles[r[0]];
- if(known)return known;
- if(r[8]&&(/^(Kandidat –|Prüffall:|Prüfen:|Sonderfall:)/.test(r[8])||/Alternative Zielangabe prüfen|nicht automatisch gleichsetzen/i.test(r[8]))){
-  return {group:"",profileStatus:r[8].indexOf("Kandidat –")===0?"Kandidat – Prüfung ausständig":"Prüffall – nicht als bestätigter Gipfel freigegeben",description:r[8],routes:[]};
- }
+ if(r[10]){var verified=r[10]==="verified",excluded=r[10]==="excluded";return {group:r[9]||"",profileStatus:verified?(r[2]==null?"Gipfel bestätigt · Höhe offen":"Gipfel und Höhe quellengeprüft"):excluded?"Kein eigenständiger Gipfel / außerhalb des Zielgebiets":"Prüffall · nicht als bestätigter Gipfel freigegeben",description:r[8]||"",sources:Array.isArray(r[12])?r[12]:[],routes:Array.isArray(r[13])?r[13]:[]};}
+ if(r[8]&&(/^(Prüffall:|Prüfen:|Sonderfall:)/.test(r[8])))return {group:"",profileStatus:"Prüffall · nicht als bestätigter Gipfel freigegeben",description:r[8],routes:[]};
+ var known=summitProfiles[r[0]];if(known)return known;
+ if(r[8]&&/^Kandidat –/.test(r[8]))return {group:"",profileStatus:"Kandidat – Prüfung ausständig",description:r[8],routes:[]};
  return null;
 }
 function getRoutesForRecord(r){
@@ -2204,9 +2288,10 @@ function getRows(){
  if(mode==="summits"){
   rows=records.filter(function(r){
    if(regions.indexOf(r[1])<0||(r[2]==null&&(min!==0||max!==Infinity))||(r[2]!=null&&(r[2]<min||r[2]>max)))return false;
-   if(r[8]&&(/^(Sonderfall:|Prüfen:)/.test(r[8])||/Alternative Zielangabe prüfen|nicht automatisch gleichsetzen/i.test(r[8])))return false;
+   if(r[10]==="excluded")return false;
+    if(r[8]&&(/^(Sonderfall:|Prüfen:)/.test(r[8])||/Alternative Zielangabe prüfen|nicht automatisch gleichsetzen/i.test(r[8])))return false;
    var profile=getProfileForRecord(r),routes=getRoutesForRecord(r),group=profile&&profile.group?profile.group:"";
-   if(groupFilter==="unverified"&&group)return false;
+   if(groupFilter==="unverified"&&r[10]!=="pending")return false;
    if(groupFilter!=="all"&&groupFilter!=="unverified"&&group!==groupFilter)return false;
    if(routeCount==="one"&&routes.length!==1)return false;
    if(routeCount==="multiple"&&routes.length<2)return false;
@@ -2276,7 +2361,8 @@ host.innerHTML=rows.map(function(r){var profile=getProfileForRecord(r),routeCoun
 }
 
 function renderProfile(name){
- var profile=summitProfiles[name],record=records.find(function(r){return r[0]===name;});
+ var record=records.find(function(r){return r[0]===name;});
+  var profile=record?getProfileForRecord(record):summitProfiles[name];
  var panel=byId("finder-profile-panel");
  if(!panel){panel=document.createElement("section");panel.id="finder-profile-panel";panel.className="finder-panel finder-profile-panel";var shell=document.querySelector("#finder-view .finder-shell");shell.insertBefore(panel,byId("finder-results"));}
  if(!record)return;
