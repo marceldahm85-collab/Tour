@@ -248,6 +248,35 @@ var summitProfiles={
   ]
  },
 
+
+ "Ogasil":{
+  group:"Venedigergruppe · Maurerkamm",profileStatus:"Dokumentierte Nordgratroute · Bike-Zufahrt separat ausgewiesen",
+  description:"Der Ogasil (3.032 m) wird von Ströden über die Islitzer Alm und den Steig Richtung Hochkarscharte bestiegen. Oberhalb der markierten Route geht es weglos durch das Kar und über eine Schuttflanke zum Nordgrat. Die Quelle beschreibt den Nordgrat als technisch nicht besonders schwierig, verlangt aber alpine Erfahrung und gute Orientierung.",
+  sources:[{label:"3000er Osttirol – Ogasil",url:"https://3000er-osttirol.at/venedigergruppe-touren/ogasil"}],
+  routes:[{name:"Ströden – Islitzer Alm – Umbalfälle – Hochkarscharte – Nordgrat – Ogasil – zurück",start:"Parkplatz Ströden",distance:22.0,ascent:1630,descent:null,total:540,up:300,down:220,difficulty:"Mittel · weglos im oberen Teil",type:"Hin- und Rückweg · Bike-Zufahrt optional",description:"Von Ströden zur Islitzer Alm (zu Fuß ca. 25 Minuten oder per Bike). Entlang der Umbalfälle Richtung Clarahütte, bei 1.945 m Abzweigung zur Wiesbauerspitze. Über den steilen Steig und das ostseitige Kar bis knapp unter die Hochkarscharte, dann weglos über Schuttflanke zum Nordgrat und zum Gipfel. Die Quelle nennt 22,0 km, 1.630 hm und 9:00 h gesamt; davon 5:00 h Aufstieg und 3:40 h Abstieg. Zusätzlich weist sie je 10 Minuten Bike-Zufahrt und -Rückfahrt aus. Die Gehzeitanteile ergeben zusammen 8:40 h; die Zeitwerte werden daher nicht künstlich zu einer reinen Gehzeit umgerechnet.",source:"3000er Osttirol",url:"https://3000er-osttirol.at/venedigergruppe-touren/ogasil"}]
+ },
+ "Quirl":{
+  group:"Venedigergruppe · Maurerkamm",profileStatus:"Dokumentierte Route · oberhalb 2.400 m teilweise weglos",
+  description:"Der Quirl (3.251 m) besitzt einen Doppelgipfel; die Quelle bezeichnet Ostgipfel und Hauptgipfel. Der Anstieg führt von Ströden über die Islitzer Alm und den Bereich der Umbalfälle zur Hohen Grube. Oberhalb von etwa 2.400 m gibt es nur noch Steigspuren; der Gipfelanstieg führt durch steile Rasen- und Schuttflanken. Die Tour ist wegen ihrer Länge konditionell anspruchsvoll, technisch laut Quelle mittel.",
+  sources:[{label:"3000er Osttirol – Quirl",url:"https://3000er-osttirol.at/venedigergruppe-touren/quirl"}],
+  routes:[{name:"Ströden – Islitzer Alm – Umbalfälle – Hohe Grube – Quirl – zurück",start:"Parkplatz Ströden",distance:20.6,ascent:1850,descent:null,total:585,up:325,down:240,difficulty:"Mittel · weglos / Steigspuren",type:"Hin- und Rückweg · Bike-Zufahrt optional",description:"Von Ströden mit dem Bike zur Islitzer Alm (zu Fuß ca. 25 Minuten), weiter entlang der Umbalfälle bis zur Abzweigung Wiesbauerspitze. Durch steile Hänge und weglos über Rasenhänge zur Hohen Grube. Anschließend über sandige und steile Schuttflanken in den Sattel und zum Gipfelbereich. Die Quelle nennt 20,6 km, 1.850 hm und 9:45 h Gesamtzeit (5:25 h Aufstieg, 4:00 h Abstieg); zusätzlich sind je 10 Minuten Bike-Zufahrt und Rückfahrt angegeben. Die oberen Passagen sind nur durch Steigspuren erschlossen; Trittsicherheit ist notwendig.",source:"3000er Osttirol",url:"https://3000er-osttirol.at/venedigergruppe-touren/quirl"}]
+ },
+ "Törlspitze":{
+  group:"Venedigergruppe · Umbalkamm",profileStatus:"Dokumentierte Route · Bike-Zufahrt ins Schwarzachtal",
+  description:"Der Normalanstieg auf die Törlspitze (3.052 m) führt vom Schwarzachtal über das Törler Kreuz und das Schwarze Törl zum Gipfel. Die Route ist einsam und oberhalb des Törler Kreuzes unmarkiert; Steinmänner dienen der Orientierung. Einige felsige Passagen am Grat lassen sich meist umgehen, eine Stelle verlangt Trittsicherheit.",
+  sources:[{label:"3000er Osttirol – Törlspitze",url:"https://3000er-osttirol.at/venedigergruppe-touren/toerlspitze"}],
+  routes:[{name:"Oberhausalm – Jagdhausalm – Schwarzachtal – Törler Kreuz – Schwarzes Törl – Törlspitze – zurück",start:"Parkplatz Alpengasthaus Oberhausalm",distance:25.6,ascent:1280,descent:null,total:375,up:175,down:125,difficulty:"Leicht laut Quelle · weglos / Trittsicherheit",type:"Hin- und Rückweg · Bike-Zufahrt empfohlen",description:"Von der Oberhausalm über die Jagdhausalm ins Schwarzachtal. Die Quelle empfiehlt ausdrücklich die Bike-Zufahrt: 9,5 km und rund 40 Minuten bis zum Abstellplatz; Rückfahrt rund 35 Minuten. Zu Fuß über einen schwer auffindbaren Steig zum Törler Kreuz, danach weglos über Rasenhänge zum Schwarzen Törl und links über den Grat zum Gipfel. Die Quelle nennt 25,6 km, 1.280 hm und 6:15 h Gesamtzeit (2:55 h Aufstieg, 2:05 h Abstieg), zusätzlich 40 Minuten Bike-Auf- und 35 Minuten Bike-Abfahrt. Die Gesamtzeit enthält somit Bike-Anteile.",source:"3000er Osttirol",url:"https://3000er-osttirol.at/venedigergruppe-touren/toerlspitze"}]
+ },
+ "Vordere Kendlspitze":{
+  group:"Granatspitzgruppe · Gradötzkamm",profileStatus:"Zwei getrennte Zustiegsvarianten · Bike und Bergbahn nicht vermischt",
+  description:"Die Vordere Kendlspitze (3.085 m) besitzt mehrere Zustiege. Der Anstieg von der Goldriedbahn über das Kals-Matreier Törl und die Kalser Höhe führt über schwarze Bergwege und kurze seilversicherte Passagen. Die Variante ab Großdorf über Kehreralm und Kehrers Hochalm nutzt ein E-Bike bis auf etwa 2.240 m; anschließend folgen steile Schutt- und Geröllpassagen sowie eine seilversicherte Gipfelstelle. Diese Zustiege und ihre Zeitangaben bleiben getrennt.",
+  sources:[{label:"Almenrausch – Vordere Kendlspitze ab Goldriedbahn",url:"https://www.almenrausch.at/touren/detail/vordere-kendlspitze-3085-m-von-der-goldriedbahn/"},{label:"3000er Osttirol – Vordere Kendlspitze ab Kehrers Hochalm",url:"https://3000er-osttirol.at/granatspitzgruppe-touren/vordere-kendlspitze1"}],
+  routes:[
+   {name:"Goldried-Bergstation – Kals-Matreier Törl – Kalser Höhe – Nordwestflanke – Vordere Kendlspitze – zurück",start:"Bergstation Goldriedbahn (2.146 m)",distance:19.6,ascent:1338,descent:1338,total:420,up:240,down:180,difficulty:"Schwer · schwarze Bergwege / versicherte Passagen",type:"Hin- und Rückweg · Bergbahnauffahrt separat",description:"Von der Bergstation über das Kals-Matreier Törl und die Kalser Höhe zur Abzweigung Kendlspitze. Durch eine steile Schuttflanke und über zwei kurze drahtseilversicherte Passagen zum Gipfel; Rückweg über dieselbe Route. Almenrausch nennt 19,6 km, 1.338 hm im Auf- und Abstieg und 6:30–7:00 h Gesamtgehzeit (3:30–4:00 h bis zum Gipfel). Für Filter und Berechnungen wird der obere Zeitwert 7:00 h verwendet; die Auffahrt mit der Goldriedbahn ist nicht enthalten.",source:"Almenrausch",url:"https://www.almenrausch.at/touren/detail/vordere-kendlspitze-3085-m-von-der-goldriedbahn/"},
+   {name:"Großdorf – Kehreralm – Kehrers Hochalm – Hohes Törl – Vordere Kendlspitze – zurück",start:"Parkplatz Gondelbahn Großdorf",distance:25.6,ascent:1740,descent:null,total:385,up:165,down:110,difficulty:"Schwer · seilversicherte Gipfelpassage",type:"E-Bike & Hike · kombinierte Zeitangabe",description:"Mit dem E-Bike über Temblerhof und Kehreralm zur Kehrers Hochalm (2.240 m); anschließend zu Fuß über das Hohe Törl und das Dürrenfeld zur steilen Rinne und seilversicherten Gipfelpassage. Die Quelle nennt 25,6 km, 1.740 hm und 6:25 h gesamt, davon 2:45 h Aufstieg und 1:50 h Abstieg zu Fuß; zusätzlich 60 Minuten Bike-Auffahrt und 50 Minuten Bike-Abfahrt. Die Gesamtzeit enthält somit 1:50 h Bike-Anteil.",source:"3000er Osttirol",url:"https://3000er-osttirol.at/granatspitzgruppe-touren/vordere-kendlspitze1"}
+  ]
+ },
+
 };
 var summitCoords=[
  ["Alkuser Rotspitze","Osttirol",3053,46.917222,12.731389],
@@ -258,6 +287,9 @@ var summitCoords=[
  ["Muntanitz (Großer)","Osttirol",3232,47.073611,12.589167],
  ["Petzeck","Osttirol",3283,46.948056,12.804722],
  ["Quirl","Osttirol",3251,47.033056,12.268889],
+ ["Ogasil","Osttirol",3032,47.023333,12.276667],
+ ["Törlspitze","Osttirol",3052,46.995190,12.200175],
+ ["Vordere Kendlspitze","Osttirol",3085,47.038146,12.593014],
  ["Zopetspitze","Osttirol",3198,47.057222,12.361667],
  ["Brennkogel","Oberkärnten",3018,47.097667,12.820289],
  ["Reißkofel","Oberkärnten",2371,46.685750,13.146680]
