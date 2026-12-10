@@ -2166,7 +2166,14 @@ function time(v){if(v==null)return "Nicht verfügbar";var h=Math.floor(v/60),m=v
 function val(v,u){return v==null?"Nicht verfügbar":String(v).replace(".",",")+" "+u}
 function renderRegions(){var el=byId("finder-regions");if(!el)return;el.innerHTML=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"].map(function(r){return '<button type="button" class="finder-region-chip '+(regions.indexOf(r)>=0?"is-selected":"")+'" data-region="'+r+'">'+r+'</button>'}).join("")}
 function renderMountainGroups(){var el=byId("finder-mountain-group");if(!el)return;var groups=Array.from(new Set(Object.keys(summitProfiles).map(function(k){return summitProfiles[k].group}).filter(Boolean))).sort();el.innerHTML='<option value="all">Alle Gebirgsgruppen</option><option value="unverified">Noch nicht verifiziert</option>'+groups.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'</option>'}).join("");}
-function getProfileForRecord(r){return summitProfiles[r[0]]||null;}
+function getProfileForRecord(r){
+ var known=summitProfiles[r[0]];
+ if(known)return known;
+ if(r[8]&&(/^(Kandidat –|Prüffall:|Prüfen:|Sonderfall:)/.test(r[8])||/Alternative Zielangabe prüfen|nicht automatisch gleichsetzen/i.test(r[8]))){
+  return {group:"",profileStatus:r[8].indexOf("Kandidat –")===0?"Kandidat – Prüfung ausständig":"Prüffall – nicht als bestätigter Gipfel freigegeben",description:r[8],routes:[]};
+ }
+ return null;
+}
 function getRoutesForRecord(r){
  var profile=getProfileForRecord(r);
  // Ein vorhandenes Profil mit leerem Routenarray bedeutet ausdrücklich: noch keine geprüfte Route.
@@ -2197,6 +2204,7 @@ function getRows(){
  if(mode==="summits"){
   rows=records.filter(function(r){
    if(regions.indexOf(r[1])<0||(r[2]==null&&(min!==0||max!==Infinity))||(r[2]!=null&&(r[2]<min||r[2]>max)))return false;
+   if(r[8]&&(/^(Sonderfall:|Prüfen:)/.test(r[8])||/Alternative Zielangabe prüfen|nicht automatisch gleichsetzen/i.test(r[8])))return false;
    var profile=getProfileForRecord(r),routes=getRoutesForRecord(r),group=profile&&profile.group?profile.group:"";
    if(groupFilter==="unverified"&&group)return false;
    if(groupFilter!=="all"&&groupFilter!=="unverified"&&group!==groupFilter)return false;
