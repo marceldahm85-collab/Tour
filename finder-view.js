@@ -1382,6 +1382,138 @@ var summitProfiles={
         "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/vordere-geiselspitze-gesselkopf/"
       }
     ]
+  },
+  "Jukbichl": {
+    "group": "Gailtaler Alpen",
+    "profileStatus": "Quellengeprüft · Gipfelrunde ab Gailbergsattel",
+    "description": "Der Jukbichl (1.889 m) liegt zwischen Drau- und Gailtal. Die regionale Tourenbeschreibung führt vom Gailbergsattel entlang des Gailtaler Höhenwegs über Forstwege und Almgelände zum Gipfel. Der Rückweg erfolgt auf derselben Route; als Alternative wird ein anderer markierter Weg genannt. Die Tourismusquelle weist 14,74 km sowie jeweils 906 hm im Auf- und Abstieg und 5 Stunden Gesamtzeit aus.",
+    "sources": [
+      {
+        "label": "Nassfeld – Wanderung Jukbichl GS_N16",
+        "url": "https://www.nassfeld.at/de/Tour/Jukbichl-GS_N16_t_52991"
+      },
+      {
+        "label": "Österreichs Wanderdörfer – Jukbichl GS_N16",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/jukbichl-gs-n16/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Gailbergsattel – Marktalm – Ochsenalm – Jukbichl – zurück",
+        "start": "Gailbergsattel",
+        "distance": 14.74,
+        "ascent": 906,
+        "descent": 906,
+        "total": 300,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg; alternative Abstiegsvariante vorhanden",
+        "description": "Vom Parkplatz am Gailbergsattel zunächst über Forstweg und Kehren, dann auf markiertem Wanderweg über die Marktalm und die Ochsenalm zum Gipfel. Die Rückkehr erfolgt laut Tourismusbeschreibung auf demselben Weg; als Alternative wird der Weg GS_N15 genannt.",
+        "source": "Nassfeld / Österreichs Wanderdörfer",
+        "url": "https://www.nassfeld.at/de/Tour/Jukbichl-GS_N16_t_52991"
+      }
+    ]
+  },
+  "Latschur": {
+    "group": "Gailtaler Alpen",
+    "profileStatus": "Quellengeprüft · Rundtour ab Neusach",
+    "description": "Der Latschur (2.236 m) bietet einen Rundblick über den Weißensee und die umliegenden Gebirgsgruppen. Die regionale Tourenbeschreibung führt von der Umkehrschleife in Neusach über den Norduferbereich, die Stosia und den aussichtsreichen Gipfelrücken zum Gipfel. Der Rückweg erfolgt über die Techendorfer Alm und Ortsee. Für diese Variante werden rund 16 km, 1.291 hm Aufstieg, 1.292 hm Abstieg und 7,3 Stunden angegeben.",
+    "sources": [
+      {
+        "label": "Nassfeld – GS_W7 Latschur ab Neusach",
+        "url": "https://www.nassfeld.at/de/Tour/GS_W7-Latschur-ab-Neusach-zurueck-ueber-Ortsee_t_35043"
+      },
+      {
+        "label": "Weissensee – Tourenguide Latschur",
+        "url": "https://www.weissensee.com/de/Summer-World/Hike-World/Tourenguide/Infopoint-Dorfplatz-Neusach-Umkehrschleife-Sommer"
+      },
+      {
+        "label": "Bergfex – GS_W7 Latschur",
+        "url": "https://www.bergfex.at/sommer/kaernten/touren/wanderung/798134%2Cgsw7-latschur-ab-neusach--zurueck-ueber-ortsee/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Neusach – Stosia – Latschur – Techendorfer Alm – Ortsee – Neusach",
+        "start": "Umkehrschleife Neusach",
+        "distance": 16.01,
+        "ascent": 1291,
+        "descent": 1292,
+        "total": 438,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Rundtour",
+        "description": "Von der Umkehrschleife in Neusach über den Norduferbereich und steile Waldsteige zur Stosia. Weiter über den freien Gipfelrücken zum Latschur; der Abstieg führt über die Techendorfer Alm und Ortsee zurück. Die Tourismusquelle nennt 16 km und 7,3 Stunden; die präziseren Routendaten führen 16,01 km und 1.291/1.292 hm. Eine abweichende Route ab Ortsee wird nicht mit dieser Rundtour vermischt.",
+        "source": "Nassfeld / Weissensee",
+        "url": "https://www.nassfeld.at/de/Tour/GS_W7-Latschur-ab-Neusach-zurueck-ueber-Ortsee_t_35043"
+      }
+    ]
+  },
+  "Eckkopf": {
+    "group": "Goldberggruppe",
+    "profileStatus": "Quellengeprüft · anspruchsvoller Gipfelanstieg",
+    "description": "Der Eckkopf (2.871 m) liegt im Zirknitztal in den Hohen Tauern. Der Anstieg beginnt an der Brücke im Zirknitztal beziehungsweise saisonal am Schranken zum Kleinen Zirknitztal. Die Tour führt über alpine Hänge zum Gipfel; die letzten Meter verlangen laut regionaler Tourismusbeschreibung etwas Klettermut. Die Quelle weist 12,62 km, 1.300 hm Aufstieg, 1.364 hm Abstieg und 4 Stunden aus.",
+    "sources": [
+      {
+        "label": "Österreichs Wanderdörfer – Eckkopf",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/eckkopf/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Zirknitztal-Brücke – Kleines Zirknitztal – Eckkopf – zurück",
+        "start": "Brücke im Zirknitztal / Schranken Kleines Zirknitztal",
+        "distance": 12.62,
+        "ascent": 1300,
+        "descent": 1364,
+        "total": 240,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Ausgangspunkt im Zirknitztal über den markierten Zustieg in das alpine Gelände und zum Gipfel. Die letzten Meter erfordern laut Tourismusbeschreibung etwas Klettermut. Die veröffentlichte Tourenangabe nennt 12,62 km, 1.300 hm Aufstieg, 1.364 hm Abstieg und 4 Stunden; diese Werte werden unverändert als Quellenangabe geführt.",
+        "source": "Österreichs Wanderdörfer / Nationalpark-Region Hohe Tauern",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/eckkopf/"
+      }
+    ]
+  },
+  "Obergailer Alm / Lesachtaler Mittagskofel": {
+    "group": "Karnischer Hauptkamm",
+    "profileStatus": "Quellengeprüft · Gipfelroute ab Obergail",
+    "description": "Der Lesachtaler Mittagskofel (2.251 m) ist ein eigenständiger Gipfel des Karnischen Hauptkamms. Der bestätigte Zugang ab Obergail beginnt beim Mühlenstüberl und führt über Steineckenalm und Bödenalm in Richtung Fleckenalm; der letzte Gipfelanstieg erfolgt von Westen. Der Rückweg verläuft auf derselben Route. Die Tourendaten nennen 18,9 km, 1.106 hm im Auf- und Abstieg sowie 7:30 Stunden. Der Excel-Eintrag bleibt mit seinem ursprünglichen zusammengesetzten Namen erhalten.",
+    "sources": [
+      {
+        "label": "Alpenvereinaktiv – Lesachtaler Mittagskofel von Obergail",
+        "url": "https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/lesachtaler-mittagskofel-2251-m-von-obergail/19876643/"
+      },
+      {
+        "label": "Lesachtal – Bergtour Mittagskofel",
+        "url": "https://www.lesachtal.com/de/Tour/Mittagskofel_t_35155"
+      },
+      {
+        "label": "Österreichs Wanderdörfer – Mittagskofel",
+        "url": "https://www.wanderdoerfer.at/kaernten/wanderweg/mittagskofel/"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Mühlenstüberl Obergail – Steineckenalm – Bödenalm – Fleckenalm – Mittagskofel – zurück",
+        "start": "Parkplatz beim Mühlenstüberl, Obergail",
+        "distance": 18.9,
+        "ascent": 1106,
+        "descent": 1106,
+        "total": 450,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz beim Mühlenstüberl auf dem Forstweg Richtung Steineckenalm. Weiter über Bödenalm und Kaserfeldalm auf markiertem Steig zur Fleckenalm und von Westen zum Gipfel. Der Rückweg erfolgt entlang des Aufstiegs; ein alternativer steiler Abstieg ins Obergailer Tal ist in der Beschreibung erwähnt, aber nicht mit eigenen Kennwerten ausgewiesen.",
+        "source": "Alpenvereinaktiv / Outdooractive",
+        "url": "https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/lesachtaler-mittagskofel-2251-m-von-obergail/19876643/"
+      }
+    ]
   }
 };
 var summitCoords=[
