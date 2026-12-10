@@ -1,4 +1,4 @@
-// Version 0.8.82: Osttirol 3000er control catalog; unknown route data remains null.
+// Version 0.8.83: Gipfel-Grundbestand mit separat zu prüfenden Sommer-Routen; unknown values remain null.
 (function(){
 "use strict";
 var records=[
@@ -543,6 +543,13 @@ var O=[
 ["Innerrodelgungge",2730,{status:"verified",height:2729,note:"Höhe auf 2.729 m korrigiert (Gipfelkraxler).",label:"Gipfelkraxler – Villgratner Berge",url:GL}]
 ];
 O.forEach(function(x){cv(x[0],x[1],x[2]);});
+
+ // Gipfel-Grundbestand 0.8.83: bestätigte Gipfelhöhen; Sommer-Routenprüfung bewusst separat.
+ cv("Lavanter Kolm",null,{status:"verified",height:1920,group:"Lienzer Dolomiten",note:"Gipfel und 1.920 m durch Osttirol Tourismus bestätigt. Sommerroute wird in einem späteren Arbeitsschritt separat dokumentiert.",label:"Osttirol Tourismus – Lavanter Kolm",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/lavanter-kolm"});
+ cv("Rotenkogel",null,{status:"verified",height:2762,group:"Granatspitzgruppe",note:"Gipfel und 2.762 m durch Tirol Tourismus bestätigt. Sommerroute wird in einem späteren Arbeitsschritt separat dokumentiert.",label:"Tirol Tourismus – Rotenkogel",url:"https://www.tirol.at/aktivitaeten/sport/wandern/wandertouren/rotenkogel"});
+ cv("Strasskopf",null,{status:"verified",height:2401,group:"Schobergruppe",note:"Gipfel und 2.401 m durch Osttirol Tourismus bestätigt. Sommerroute wird in einem späteren Arbeitsschritt separat dokumentiert.",label:"Osttirol Tourismus – Strasskopf",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/von-der-roaneralm-zum-strasskopf-2401-m"});
+ cv("Steinrastl",null,{status:"verified",height:2184,group:"Villgratner Berge / Deferegger Alpen",note:"Gipfel und 2.184 m durch Osttirol Tourismus bestätigt. Sommerroute wird in einem späteren Arbeitsschritt separat dokumentiert.",label:"Osttirol Tourismus – Steinrastl",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/steinrastl-2184-m"});
+
 cv("Innerredlgungge",null,{status:"verified",height:2729,note:"Gipfel bestätigt; Höhe 2.729 m laut Gipfelkraxler. Gebietsführer führt keine Höhe.",label:"Gipfelkraxler – Villgratner Berge",url:GL});
 var lepples=records.find(function(r,i){return i>51&&r[0]==="Großer Leppleskofel";});if(lepples){lepples[2]=null;lepples[8]="Prüffall: widersprüchliche Höhen 2.811/2.812 m, 2.820 m und 2.881 m. Gipfelhöhe und Touren-Höchstpunkt sind nicht sicher getrennt; Höhe bleibt für numerische Filter offen.";}
 
