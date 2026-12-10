@@ -172,6 +172,19 @@ var summitProfiles={
    {name:"Jagdhausalm – Westflanke – Südgipfel – Hauptgipfel",start:"Jagdhausalm (2.009 m)",distance:null,ascent:null,descent:null,total:null,up:null,down:null,difficulty:"Schwer · ausgesetzter Schlussgrat UIAA I",type:"Normalweg · Hin- und Rückweg",description:"Von der Jagdhausalm über die Grashänge der Westflanke zunächst zum Südgipfel (3.129 m). Von dort führt der kurze, ausgesetzte Südgrat im I. Schwierigkeitsgrad zum Nordost- bzw. Hauptgipfel (3.165 m). Die Jagdhausalm ist von Osttirol über das Alpengasthaus Oberhaus und von Südtirol über das Klammljoch erreichbar. Für den Zustieg und den Gipfelanstieg werden in den verwendeten Quellen keine belastbaren gemeinsamen Strecken-, Höhenmeter- oder Zeitwerte ausgewiesen; deshalb bleiben diese Felder leer.",source:"AustriaWiki / Osttirol Tourismus",url:"https://austria-forum.org/af/AustriaWiki/Jagdhausspitze"}
   ]
  },
+ "Lasörling":{
+  group:"Venedigergruppe · Lasörlinggruppe",profileStatus:"Zwei offizielle Zustiegsvarianten · Rundtour und Gipfelanstieg",
+  description:"Der Lasörling ist mit 3.098 m der höchste Gipfel der Lasörlinggruppe. Die Gruppe bildet nach Alpenvereinseinteilung den südöstlichen Teil der Venedigergruppe. Der Gipfelanstieg ab der Lasörlinghütte führt über den Lasörling Höhenweg Richtung Prägrater Törl und anschließend über steileres Geröll- und Blockgelände zum Gipfel. Trittsicherheit und Schwindelfreiheit sind erforderlich; die Tour ist als schwer eingestuft.",
+  sources:[
+   {label:"Osttirol Tourismus – Lasörling ab Virgen/Niedermauern",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-lasoerling-3098m-aufstieg-virgen"},
+   {label:"Osttirol Tourismus – Lasörling ab Prägraten",url:"https://www.osttirol.com/natur/nationalpark-hohe-tauern/detail/wanderung-lasoerling-3098m-aufstieg-praegraten-ag"},
+   {label:"AustriaWiki – Lasörling (Gipfel, Gruppe und Normalweg)",url:"https://austria-forum.org/af/AustriaWiki/Las%C3%B6rling"}
+  ],
+  routes:[
+   {name:"Niedermauern – Lasörlinghütte – Lasörling – zurück",start:"Parkplatz Lasörlinghütte, Niedermauern (ca. 1.150 m)",distance:22,ascent:1940,descent:1940,total:720,up:450,down:null,difficulty:"Schwer · steiler Geröll- und Blockanstieg",type:"Hin- und Rückweg · Rundtour",description:"Vom Parkplatz durch das Mullitztal zur Lasörlinghütte. Von dort auf dem Lasörling Höhenweg Nr. 90 westwärts und kurz vor dem Prägrater Törl rechts über eine steile Geröllflanke und Blockgelände zum Gipfel. Osttirol Tourismus nennt 22 km, 1.940 hm im Auf- und Abstieg, 12 Stunden Gesamtgehzeit und 7:30 Stunden im Aufstieg. Eine separate Abstiegszeit ist nicht angegeben.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zum-lasoerling-3098m-aufstieg-virgen"},
+   {name:"Prägraten – Lasnitzenhütte – Lasörlingscharte – Lasörling",start:"Parkplatz Freizeitzentrum Gries, Prägraten (ca. 1.300 m)",distance:18.6,ascent:1823,descent:22,total:720,up:435,down:null,difficulty:"Schwer · schwarzer Bergweg, letzte Höhenmeter zur Lasörlingscharte seilversichert",type:"Gipfelanstieg · Quellenangabe endet am Gipfel; keine bestätigte Rundtour",description:"Vom Freizeitzentrum Gries über den Zustieg zur Lasnitzenhütte und Weg Nr. 314. Weiter auf dem teilweise markierten schwarzen Bergweg Nr. 82 zur Lasörlingscharte; die letzten Höhenmeter zur Scharte sind seilversichert. Dort treffen die Virgen- und Prägraten-Varianten zusammen. Osttirol Tourismus veröffentlicht 18,6 km, 1.823 hm Aufstieg, 22 hm Abstieg und 12 Stunden Gesamtgehzeit. Da die Quelle den Gipfel als Endpunkt nennt und die Abstiegshöhenmeter auffällig gering sind, werden diese Werte nicht als bestätigte Rundtour interpretiert.",source:"Osttirol Tourismus",url:"https://www.osttirol.com/natur/nationalpark-hohe-tauern/detail/wanderung-lasoerling-3098m-aufstieg-praegraten-ag"}
+  ]
+ },
  "Kreuzspitze":{
   group:"Venedigergruppe · Sajatkamm",profileStatus:"Hochalpine Gipfeltour mit versichertem Kamin",
   description:"Die Kreuzspitze auf 3.164 m liegt oberhalb des Sajatkars. Der übliche Zustieg führt von der Neuen Sajathütte zum Schernerskopf und weiter über einen rund 80 m langen, durchgehend stahlseilgesicherten Kamin sowie einen steilen Schutthang zum Gipfel. Das ist eine ernste hochalpine Tour und keine gewöhnliche Wanderung: Trittsicherheit, Schwindelfreiheit und Erfahrung mit ausgesetzten Passagen sind zwingend; Klettersteigausrüstung und Helm werden empfohlen.",
@@ -185,6 +198,7 @@ var summitCoords=[
  ["Alkuser Rotspitze","Osttirol",3053,46.917222,12.731389],
  ["Hochschober","Osttirol",3242,46.942500,12.698333],
  ["Jagdhausspitze (Südl.)","Osttirol",3165,47.009444,12.163056],
+ ["Lasörling","Osttirol",3098,46.975831,12.354920],
  ["Kreuzspitze","Osttirol",3164,47.046667,12.359444],
  ["Muntanitz (Großer)","Osttirol",3232,47.073611,12.589167],
  ["Petzeck","Osttirol",3283,46.948056,12.804722],
