@@ -2973,9 +2973,9 @@ var summitCoords=[
 // Geprüfte Startpunkt-Koordinaten (WGS84). Mehrdeutige Sammelangaben bleiben bewusst ohne Marker.
 var finderStartCoordinates={
  "Seichenbrunn":{lat:46.91516,lng:12.77613,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W625611180"},
- "Lucknerhaus":{lat:47.02084,lng:12.68789,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/W180711679"},
+ "Lucknerhaus":{lat:47.02080,lng:12.687883,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/huetten/1296.php"},
  "Ströden":{lat:47.01566,lng:12.32225,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W131590731"},
- "Volkzeiner Hütte":{lat:46.86760,lng:12.43920,source:"GPS-Koordinaten Volkzeiner Hütte",url:"https://www.kreiter.info/familie/docs/paesse/volkzeiner-huette.htm"},
+ "Volkzeiner Hütte":{lat:46.86915,lng:12.43892,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/N1635114705"},
  "Glanz":{lat:47.01310,lng:12.55640,source:"Parkplatz-Koordinate Glanz",url:"https://park4night.com/de/place/732306"},
  "Ankogelbahn Bergstation":{lat:47.04246,lng:13.21534,source:"Outdooractive",url:"https://www.outdooractive.com/de/webcam/mallnitz-ankogel-bergbahnen-bergstation-blick-nach-suedwesten/802490893/"},
  "Bergstation Golzentippbahn":{lat:46.72385,lng:12.62345,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/N604980745"},
@@ -2983,7 +2983,7 @@ var finderStartCoordinates={
  "Parkplatz Oberstaller Alm":{lat:46.862026,lng:12.330948,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/oberstaller-alm-spaziergang/228972428/"},
  "Parkplatz Jamnigalm":{lat:47.001990,lng:13.110340,source:"GPS-Tourdokumentation Jamnigalm",url:"https://www.eggerhof-mallnitz.at/sites/default/files/anhaenge/2020/de-geiselspitze.pdf"},
  "Parkplatz Seetal":{lat:46.7514967,lng:13.4603280,source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=27967&TourTypID=1"},
- "Feldnerhütte":{lat:46.831983,lng:13.125572,source:"Outdooractive",url:"https://www.outdooractive.com/de/hut/kreuzeck-gruppe/feldnerhuette/1307842/"},
+ "Feldnerhütte":{lat:46.832083,lng:13.12522,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/feldnerhuette/"},
  "Sadnighaus":{lat:46.954965,lng:12.961099,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/sadnighaus/index.php"},
  "Glocknerhaus":{lat:47.069589,lng:12.768297,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/glocknerhaus/"},
  "Polinikhaus":{lat:46.909200,lng:13.182755,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/polinikhuette/index.php"},
@@ -3002,7 +3002,6 @@ var finderStartCoordinates={
  "Leibnitzbachbrücke":{lat:46.9152681,lng:12.6648443,source:"Österreichischer Alpenverein · GPS-Koordinaten",url:"https://www.alpenverein.at/akademie_wAssets/pdf/df174167-e669-458c-9fb9-ca8c0d5cceee_Programm.pdf"},
  "Großes Zirknitztal":{lat:47.0055327,lng:12.9445097,source:"Alpintouren.com · Parkplatz Großzirknitztal",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_31371.html"},
  "Oberstalleralm":{lat:46.862026,lng:12.330948,source:"Outdooractive · Parkplatz Oberstaller Alm",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/oberstaller-alm-spaziergang/228972428/"},
- "Parkplatz Volkzeiner Hütte":{lat:46.86760,lng:12.43920,source:"GPS-Koordinaten Volkzeiner Hütte",url:"https://www.kreiter.info/familie/docs/paesse/volkzeiner-huette.htm"},
  "Parkplatz Stein / Glanz":[{lat:47.027160,lng:12.528020,label:"Parkplatz Stein",source:"Outdooractive",url:"https://www.outdooractive.com/en/route/hiking-trail/osttirol/hiking-tour-to-aeussere-steiner-alm-1.914m/807598566/"},{lat:47.01310,lng:12.55640,label:"Parkplatz Glanz",source:"Parkplatz-Koordinate Glanz",url:"https://park4night.com/de/place/732306"}]
 };
 var mode="summits",regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"],sort="height";
