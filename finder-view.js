@@ -1249,6 +1249,14 @@ var lepples=records.find(function(r,i){return i>51&&r[0]==="Großer Leppleskofel
   r[12]=[{label:r[11],url:"https://stadtbuecherei-lienz.at/osttirolbibliothek/emedien/poleschinski-deferegger-alpen-gesamt.pdf#page=46"}];r[13]=[];
  })();
 
+
+ // „Innerredlgungge“ ist keine belegte Gipfelschreibweise; der belegte Gipfel heißt Innerrodelgungge und bleibt separat erhalten.
+ (function(){
+  var r=records[290];if(!r)return;
+  r[10]="excluded";r[8]="Nicht als eigenständiger Gipfelname nachweisbar; Schreibfehler-/Dublettenfall zur korrekt geführten Innerrodelgungge (2.729 m). Der korrekte Eintrag bleibt erhalten.";
+  r[11]="Poleschinski – Gebietsführer, S. 62";
+  r[12]=[{label:r[11],url:"https://stadtbuecherei-lienz.at/osttirolbibliothek/emedien/poleschinski-deferegger-alpen-gesamt.pdf#page=67"}];r[13]=[];
+ })();
  // Heimkehrerkreuz ist trotz Kreuz-/Erinnerungsnamen als Gipfelziel mit 2.373 m bestätigt.
  (function(){
   var r=records.find(function(x,i){return i>=52&&x[0]==="Heimkehrerkreuz";});if(!r)return;
