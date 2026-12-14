@@ -148,7 +148,7 @@
 <link rel="stylesheet" href="./premium-image-presentation.css?v=2">
 <link rel="stylesheet" href="./premium-alpine-photo-motifs.css?v=3">
 <link rel="stylesheet" href="./premium-tour-header.css?v=4">
-<link rel="stylesheet" href="./finder-view.css?v=6">
+<link rel="stylesheet" href="./finder-view.css?v=7">
 
 <!-- Letzte Touren: Header- und Kartenoberfläche synchronisiert -->
 </head>
@@ -355,9 +355,9 @@
 <div id="finder-view" class="view">
   <div class="finder-shell">
     <section class="finder-hero">
-      <div class="finder-eyebrow">Bergtouren · Entdecken</div>
-      <div class="finder-title">Touren- &amp; Gipfelfinder</div>
-      <div class="finder-intro">Finde Gipfel und passende Tourenvorschläge in fünf Regionen. Gipfelbestand, Quellenstatus und vorhandene Routenprofile werden transparent dargestellt.</div>
+      <div class="finder-eyebrow" id="finder-eyebrow">Gipfel entdecken</div>
+      <div class="finder-title" id="finder-title">Gipfelfinder</div>
+      <div class="finder-intro" id="finder-intro">Entdecke Gipfel nach Region und Höhe. Öffne ein Gipfelprofil für Lage, Gebirgsgruppe und vorhandene Routen.</div>
     </section>
     <div class="finder-mode-switch">
       <button id="finder-mode-summits" class="finder-mode-btn is-active" type="button">Gipfelfinder</button>
@@ -368,12 +368,12 @@
       <div id="finder-regions" class="finder-regions"></div>
     </div>
     <div class="finder-panel">
-      <div class="finder-panel-title">Suche &amp; Filter</div>
-      <input id="finder-query" class="finder-search" type="search" placeholder="Gipfel, Route, Startpunkt, Schwierigkeit …">
+      <div class="finder-panel-title" id="finder-search-title">Gipfel suchen</div>
+      <input id="finder-query" class="finder-search" type="search" placeholder="Gipfelname oder Gebirgsgruppe …">
       <button id="finder-filter-toggle" class="finder-filter-toggle" type="button" aria-expanded="false" aria-controls="finder-filter-content"><span class="finder-filter-toggle-label">Filter anzeigen</span><span class="finder-filter-toggle-icon" aria-hidden="true">⌄</span></button>
       <div id="finder-filter-content" class="finder-filter-grid" hidden>
-        <label class="finder-field">Höhe ab (m)<input id="finder-min-height" type="number" min="0" inputmode="numeric"></label>
-        <label class="finder-field">Höhe bis (m)<input id="finder-max-height" type="number" min="0" inputmode="numeric"></label>
+        <label class="finder-field"><span id="finder-min-height-label">Gipfelhöhe ab (m)</span><input id="finder-min-height" type="number" min="0" inputmode="numeric"></label>
+        <label class="finder-field"><span id="finder-max-height-label">Gipfelhöhe bis (m)</span><input id="finder-max-height" type="number" min="0" inputmode="numeric"></label>
         <div id="finder-summit-filters" class="finder-summit-filters">
           <label class="finder-field">Gebirgsgruppe<select id="finder-mountain-group"><option value="all">Alle Gebirgsgruppen</option></select></label>
           <label class="finder-field">Routen / Varianten<select id="finder-route-count"><option value="all">Alle</option><option value="one">1 Eintrag</option><option value="multiple">2 oder mehr</option></select></label>
@@ -395,12 +395,12 @@
       <div class="finder-actions"><span id="finder-count" class="finder-count">Einträge werden geladen …</span><button id="finder-reset" class="finder-reset" type="button">Filter zurücksetzen</button></div>
       <div id="finder-mode-hint" class="finder-hint">Gipfelbestand aus fünf Regionen. Ungeklärte Sonderfälle bleiben transparent gekennzeichnet.</div>
     </div>
-    <section class="finder-panel finder-map-panel">
+    <section class="finder-panel finder-map-panel" hidden>
       <div class="finder-map-heading">
-        <div class="finder-panel-title">Gipfelkarte</div>
+        <div class="finder-panel-title">Tourenkarte</div>
         <button id="finder-map-toggle" class="finder-map-toggle" type="button" aria-expanded="true">Karte ausblenden</button>
       </div>
-      <div id="finder-map-note" class="finder-hint">Karte mit bestätigten Gipfelpositionen wird geladen …</div>
+      <div id="finder-map-note" class="finder-hint">Tourenkarte: geprüfte Startpunkte und Routenverläufe werden ergänzt, sobald Koordinaten vorliegen.</div>
       <div id="finder-map" class="finder-map"></div>
     </section>
     <div id="finder-results" class="finder-results"></div>
@@ -2624,7 +2624,7 @@
 <script src="./android-backup-bridge.js?v=5" defer></script>
 <script src="./premium-tour-header-icons.js?v=1" defer></script>
 <script src="./app-main-20261019.js?v=170" defer></script>
-<script src="./finder-view.js?v=50" defer></script>
+<script src="./finder-view.js?v=51" defer></script>
 <script src="./premium-tour-header-positioning.js?v=1" defer></script>
 <script>
 /* Ordnet die vorhandenen Header-Elemente in Identitäts- und Symbolzeile.
