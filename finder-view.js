@@ -2990,7 +2990,20 @@ var finderStartCoordinates={
  "Marterle":{lat:46.87547,lng:12.92490,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W141642833"},
  "Zwischenberger Sattel":{lat:46.83550,lng:12.88700,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/N2633401281"},
  "Plöckenpass":{lat:46.60330,lng:12.94490,source:"GPS-Koordinaten Plöckenpass",url:"https://www.kreiter.info/familie/docs/paesse/ploeckenpass.htm"},
- "Parkplatz Brunnalm":{lat:46.911470,lng:12.350520,source:"Outdooractive · Parkplatz Skizentrum St. Jakob",url:"https://www.outdooractive.com/en/route/hiking-trail/osttirol/hike-to-brunnalmstueberl/807598172/"}
+ "Parkplatz Brunnalm":{lat:46.911470,lng:12.350520,source:"Outdooractive · Parkplatz Skizentrum St. Jakob",url:"https://www.outdooractive.com/en/route/hiking-trail/osttirol/hike-to-brunnalmstueberl/807598172/"},
+ "Innergschlöß":{lat:47.12394,lng:12.45123,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/N461029337"},
+ "Neusach":{lat:46.7144293,lng:13.3233690,source:"Alpintouren.com · GPS-Startpunkt",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_30798.html"},
+ "Niedermauern":{lat:47.00006,lng:12.44114,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/19014148"},
+ "Obergail":{lat:46.69219,lng:12.80087,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/17885964"},
+ "Parkplatz Kalkstein":{lat:46.80450,lng:12.31840,source:"Parkplatz Kalkstein · GPS",url:"https://park4night.com/de/place/210504"},
+ "St. Lorenzen im Lesachtal":{lat:46.701614,lng:12.783400,source:"Parkplatz St. Lorenzen",url:"https://www.goingelectric.de/stromtankstellen/Oesterreich/St-Lorenzen-im-Lesachtal/St-Lorenzen-Parkplatz-Hauptstrasse/16470/"},
+ "Frohntal":{lat:46.69433,lng:12.76888,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/17904092"},
+ "Emberger Alm":{lat:46.77512,lng:13.15596,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/N993771945"},
+ "Leibnitzbachbrücke":{lat:46.9152681,lng:12.6648443,source:"Österreichischer Alpenverein · GPS-Koordinaten",url:"https://www.alpenverein.at/akademie_wAssets/pdf/df174167-e669-458c-9fb9-ca8c0d5cceee_Programm.pdf"},
+ "Großes Zirknitztal":{lat:47.0055327,lng:12.9445097,source:"Alpintouren.com · Parkplatz Großzirknitztal",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_31371.html"},
+ "Oberstalleralm":{lat:46.862026,lng:12.330948,source:"Outdooractive · Parkplatz Oberstaller Alm",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/oberstaller-alm-spaziergang/228972428/"},
+ "Parkplatz Volkzeiner Hütte":{lat:46.86760,lng:12.43920,source:"GPS-Koordinaten Volkzeiner Hütte",url:"https://www.kreiter.info/familie/docs/paesse/volkzeiner-huette.htm"},
+ "Parkplatz Stein / Glanz":[{lat:47.027160,lng:12.528020,label:"Parkplatz Stein",source:"Outdooractive",url:"https://www.outdooractive.com/en/route/hiking-trail/osttirol/hiking-tour-to-aeussere-steiner-alm-1.914m/807598566/"},{lat:47.01310,lng:12.55640,label:"Parkplatz Glanz",source:"Parkplatz-Koordinate Glanz",url:"https://park4night.com/de/place/732306"}]
 };
 var mode="summits",regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"],sort="height";
 var finderMap=null,finderMarkers=null,mapExpanded=true,mapLoadPromise=null,finderMapHasAutoFitted=false;
@@ -3142,11 +3155,13 @@ function updateFinderMap(rows){
  finderMarkers.clearLayers();
  var grouped={};
  (Array.isArray(rows)?rows:[]).forEach(function(r){
-  var c=r.startCoordinates||finderStartCoordinates[r.start];
-  if(!c)return;
-  var key=c.lat.toFixed(5)+","+c.lng.toFixed(5);
-  if(!grouped[key])grouped[key]={lat:c.lat,lng:c.lng,start:r.start,source:c.source,url:c.url,routes:[]};
-  if(grouped[key].routes.indexOf(r.name)<0)grouped[key].routes.push(r.name);
+  var coordinates=r.startCoordinates||finderStartCoordinates[r.start];
+  if(!coordinates)return;
+  (Array.isArray(coordinates)?coordinates:[coordinates]).forEach(function(c){
+   var key=c.lat.toFixed(5)+","+c.lng.toFixed(5);
+   if(!grouped[key])grouped[key]={lat:c.lat,lng:c.lng,start:c.label||r.start,source:c.source,url:c.url,routes:[]};
+   if(grouped[key].routes.indexOf(r.name)<0)grouped[key].routes.push(r.name);
+  });
  });
  var bounds=[];
  Object.keys(grouped).forEach(function(key){
