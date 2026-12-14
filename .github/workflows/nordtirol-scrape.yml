@@ -76,3 +76,5 @@ jobs:
           name: nordtirol-gipfel-rohdaten
           path: nordtirol.json
           retention-days: 7
+
+# trigger extraction run
