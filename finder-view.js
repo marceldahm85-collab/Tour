@@ -1202,6 +1202,34 @@ var lepples=records.find(function(r,i){return i>51&&r[0]==="Großer Leppleskofel
   r[13]=[];
  })();
 
+
+ // Echte Doppelungen innerhalb derselben Region bereinigen; Grenzgipfel in mehreren Regionen bleiben erhalten.
+ function excludeRecordAt(index,note){
+  var r=records[index];if(!r)return;
+  r[10]="excluded";r[8]=note;r[12]=[];r[13]=[];
+ }
+ excludeRecordAt(99,"Doppelter Datensatz zum ursprünglichen Eintrag „Muntanitz (Großer)“ (3.232 m); der ursprüngliche Eintrag bleibt erhalten.");
+ excludeRecordAt(169,"Doppelter Datensatz zur ursprünglichen Törlspitze (Venediger), 3.052 m; der ursprüngliche Eintrag bleibt erhalten.");
+ excludeRecordAt(208,"Doppelter Datensatz zur bereits geführten Kreuzspitze (Venediger), 3.155 m; der ursprüngliche Eintrag bleibt erhalten.");
+ excludeRecordAt(209,"Doppelter Datensatz zur bereits geführten Weißspitze (Venediger), 3.300 m; der ursprüngliche Eintrag bleibt erhalten.");
+ excludeRecordAt(211,"Doppelter Datensatz zum bereits geführten Hohen Kreuz (Venediger), 3.159 m; der ursprüngliche Eintrag bleibt erhalten.");
+ excludeRecordAt(235,"Doppelter Datensatz zum ursprünglichen „Degenhorn (Großes)“, 2.946 m; der ursprüngliche Eintrag bleibt erhalten.");
+ excludeRecordAt(386,"Doppelter Datensatz zur ursprünglichen Weißen Spitze; die Quellenabweichung von 1 m wird nicht als zweiter Gipfel geführt.");
+ // Die beiden Hochalmspitzen im Villgratental sind Nord- und Südgipfel, also eigenständige Erhebungen.
+ (function(){
+  var r=records[274];if(!r)return;
+  r[0]="Hochalmspitze (Südgipfel)";r[2]=2789;r[10]="verified";r[9]="Villgratner Berge / Deferegger Alpen";
+  r[8]="Eigenständiger Südgipfel der Hochalmspitzen; 2.789 m. Der Nordgipfel erreicht 2.797 m.";
+  r[11]="Poleschinski – Gebietsführer, S. 46";
+  r[12]=[{label:r[11],url:"https://stadtbuecherei-lienz.at/osttirolbibliothek/emedien/poleschinski-deferegger-alpen-gesamt.pdf#page=46"}];r[13]=[];
+ })();
+ // Stronachkogel liegt laut Gemeinde- und Osttirolquellen in Osttirol; die zweite Regionalzuordnung ist falsch.
+ (function(){
+  var r=records[604];if(!r)return;
+  r[10]="excluded";r[8]="Doppelter Regionaldatensatz: Stronachkogel (1.831 m) ist in Osttirol belegt, nicht als eigener Oberkärntner Gipfel. Der Osttirol-Eintrag bleibt erhalten.";
+  r[12]=[{label:"Marktgemeinde Winklern – ÖEK 2025",url:"https://winklern.gv.at/fileadmin/winklern/user_upload/OEEK_Winklern_Bericht_komprimiert_amtssigniert.pdf#page=28"}];r[13]=[];
+ })();
+
 var summitProfiles={
   "Petzeck": {
     "group": "Schobergruppe",
