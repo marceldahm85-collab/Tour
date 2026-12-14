@@ -1,4 +1,4 @@
-// Version 0.8.86: Gipfel-Grundbestand mit separat zu prüfenden Sommer-Routen; unknown values remain null.
+// Version 0.8.98: kompakte Finder-Listen, Touren-Startmarker und getrennte Bedienflächen.
 (function(){
 "use strict";
 var records=[
@@ -2970,13 +2970,35 @@ var summitCoords=[
  ["Törlkopf","Oberkärnten",2440,46.853324,13.039806],
  ["Vorderer Geiselkopf","Oberkärnten",2974,47.013500,13.073010]
 ];
+// Geprüfte Startpunkt-Koordinaten (WGS84). Mehrdeutige Sammelangaben bleiben bewusst ohne Marker.
+var finderStartCoordinates={
+ "Seichenbrunn":{lat:46.91516,lng:12.77613,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W625611180"},
+ "Lucknerhaus":{lat:47.02084,lng:12.68789,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/W180711679"},
+ "Ströden":{lat:47.01566,lng:12.32225,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W131590731"},
+ "Volkzeiner Hütte":{lat:46.86760,lng:12.43920,source:"GPS-Koordinaten Volkzeiner Hütte",url:"https://www.kreiter.info/familie/docs/paesse/volkzeiner-huette.htm"},
+ "Glanz":{lat:47.01310,lng:12.55640,source:"Parkplatz-Koordinate Glanz",url:"https://park4night.com/de/place/732306"},
+ "Ankogelbahn Bergstation":{lat:47.04246,lng:13.21534,source:"Outdooractive",url:"https://www.outdooractive.com/de/webcam/mallnitz-ankogel-bergbahnen-bergstation-blick-nach-suedwesten/802490893/"},
+ "Bergstation Golzentippbahn":{lat:46.72385,lng:12.62345,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/N604980745"},
+ "Hochtor":{lat:47.08250,lng:12.84222,source:"Koordinaten Passhöhe Hochtor",url:"https://de.wikipedia.org/wiki/Gro%C3%9Fglockner-Hochalpenstra%C3%9Fe"},
+ "Parkplatz Oberstaller Alm":{lat:46.862026,lng:12.330948,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/oberstaller-alm-spaziergang/228972428/"},
+ "Parkplatz Jamnigalm":{lat:47.001990,lng:13.110340,source:"GPS-Tourdokumentation Jamnigalm",url:"https://www.eggerhof-mallnitz.at/sites/default/files/anhaenge/2020/de-geiselspitze.pdf"},
+ "Parkplatz Seetal":{lat:46.7514967,lng:13.4603280,source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=27967&TourTypID=1"},
+ "Feldnerhütte":{lat:46.831983,lng:13.125572,source:"Outdooractive",url:"https://www.outdooractive.com/de/hut/kreuzeck-gruppe/feldnerhuette/1307842/"},
+ "Sadnighaus":{lat:46.954965,lng:12.961099,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/sadnighaus/index.php"},
+ "Glocknerhaus":{lat:47.069589,lng:12.768297,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/glocknerhaus/"},
+ "Polinikhaus":{lat:46.909200,lng:13.182755,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/polinikhuette/index.php"},
+ "Marterle":{lat:46.87547,lng:12.92490,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W141642833"},
+ "Zwischenberger Sattel":{lat:46.83550,lng:12.88700,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/N2633401281"},
+ "Plöckenpass":{lat:46.60330,lng:12.94490,source:"GPS-Koordinaten Plöckenpass",url:"https://www.kreiter.info/familie/docs/paesse/ploeckenpass.htm"},
+ "Parkplatz Brunnalm":{lat:46.911470,lng:12.350520,source:"Outdooractive · Parkplatz Skizentrum St. Jakob",url:"https://www.outdooractive.com/en/route/hiking-trail/osttirol/hike-to-brunnalmstueberl/807598172/"}
+};
 var mode="summits",regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"],sort="height";
-var finderMap=null,finderMarkers=null,mapExpanded=true,mapLoadPromise=null;
+var finderMap=null,finderMarkers=null,mapExpanded=true,mapLoadPromise=null,finderMapHasAutoFitted=false;
 function byId(id){return document.getElementById(id)}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function time(v){if(v==null)return "Nicht verfügbar";var h=Math.floor(v/60),m=v%60;return h? h+":"+String(m).padStart(2,"0")+" h":m+" min"}
 function val(v,u){return v==null?"Nicht verfügbar":String(v).replace(".",",")+" "+u}
-function renderRegions(){var el=byId("finder-regions");if(!el)return;el.innerHTML=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"].map(function(r){return '<button type="button" class="finder-region-chip '+(regions.indexOf(r)>=0?"is-selected":"")+'" data-region="'+r+'">'+r+'</button>'}).join("")}
+function renderRegions(){var el=byId("finder-regions");if(!el)return;el.innerHTML=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"].map(function(r){return '<button type="button" class="finder-region-chip '+(regions.indexOf(r)>=0?"is-selected":"")+'" data-region="'+r+'">'+r+'</button>'}).join("");var count=byId("finder-region-count");if(count)count.textContent=regions.length+" aktiv";}
 function renderMountainGroups(){var el=byId("finder-mountain-group");if(!el)return;var groups=Array.from(new Set(Object.keys(summitProfiles).map(function(k){return summitProfiles[k].group}).filter(Boolean).concat(records.map(function(r){return r[9]}).filter(Boolean)))).sort();el.innerHTML='<option value="all">Alle Gebirgsgruppen</option><option value="unverified">Noch nicht verifiziert</option>'+groups.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'</option>'}).join("");}
 function getProfileForRecord(r){
  if(r[0]==="Xaveriberg"||r[0]==="Xaveriberg (Alternative, Kärnten)")return {group:"",profileStatus:"Prüffall · nicht als Gipfel freigegeben",description:"Originaleintrag bleibt unverändert erhalten. Xaveriberg ist hier als Orts-/Flurname bzw. Alternativbezeichnung nicht als eigenständiger Gipfel bestätigt; keine Gipfelroute wird angeboten.",routes:[]};
@@ -3054,7 +3076,7 @@ function getRows(){
     descent:rt.descent==null?null:Number(rt.descent),time:rt.total==null?null:Number(rt.total),
     difficulty:rt.difficulty||"Nicht verfügbar",type:rt.type||"Routenart nicht verfügbar",
     description:rt.description||"Keine Routenbeschreibung verfügbar.",source:rt.source||"Nicht verfügbar",
-    url:rt.url||null,profiled:!!profile};
+    url:rt.url||null,profiled:!!profile,startCoordinates:finderStartCoordinates[rt.start||r[7]]||null};
    if((dist!==Infinity&&(row.distance==null||row.distance>dist))||(asc!==Infinity&&(row.ascent==null||row.ascent>asc))||
       (desc!==Infinity&&(row.descent==null||row.descent>desc))||(duration!==Infinity&&(row.time==null||row.time>duration)))return;
    var dtext=row.difficulty.toLocaleLowerCase("de"),ttext=row.type.toLocaleLowerCase("de"),diffText=dtext+" "+ttext;
@@ -3086,7 +3108,7 @@ function getRows(){
 }
 function render(){
 var host=byId("finder-results");if(!host)return;var rows=getRows();byId("finder-count").textContent=rows.length+" "+(mode==="routes"?"Routen":"Gipfel-/Zieleinträge");
-if(mode==="routes"){host.innerHTML=rows.map(function(r){return '<article class="finder-result-card finder-route-result"><div class="finder-route-card-top"><span class="finder-route-kicker">TOUR · '+esc(r.region)+'</span><span class="finder-route-source-state">'+(r.profiled?"Profil":"Grunddaten")+'</span></div><div class="finder-route-card-title"><strong>'+esc(r.name)+'</strong><small>Ziel: '+esc(r.summit)+' · '+val(r.height,"m")+'</small></div><div class="finder-metrics"><div><small>Strecke</small><b>'+val(r.distance,"km")+'</b></div><div><small>Aufstieg</small><b>'+val(r.ascent,"hm")+'</b></div><div><small>Gehzeit</small><b>'+time(r.time)+'</b></div></div><div class="finder-route-start"><span>STARTPUNKT</span><b>'+esc(r.start||"Nicht verfügbar")+'</b></div><div class="finder-route-meta">'+esc(r.type)+' · '+esc(r.difficulty)+' · Abstieg '+val(r.descent,"hm")+'</div><p class="finder-route-description">'+esc(r.description)+'</p>'+(r.url?'<div class="finder-source-label">Quelle: '+esc(r.source)+' · <a href="'+esc(r.url)+'" target="_blank" rel="noopener">Quelle öffnen</a></div>':'<div class="finder-source-label">Quelle: '+esc(r.source)+'</div>')+'<button type="button" class="finder-profile-btn" data-profile="'+esc(r.summit)+'">Gipfelprofil und weitere Varianten</button></article>';}).join("")||'<div class="finder-empty">Keine passenden Touren gefunden. Prüfe Region und Filter.</div>';updateFinderMap(rows);return;}
+if(mode==="routes"){host.innerHTML=rows.map(function(r,i){return '<article class="finder-result-card finder-route-result"><button type="button" class="finder-route-summary" data-route-expand="'+i+'" aria-expanded="false"><span class="finder-route-summary-name">'+esc(r.name)+'</span><span class="finder-route-summary-chevron" aria-hidden="true">⌄</span></button><div class="finder-route-details" hidden><div class="finder-route-card-top"><span class="finder-route-kicker">TOUR · '+esc(r.region)+'</span><span class="finder-route-source-state">'+(r.profiled?"Profil":"Grunddaten")+'</span></div><div class="finder-route-card-title"><strong>'+esc(r.name)+'</strong><small>Ziel: '+esc(r.summit)+' · '+val(r.height,"m")+'</small></div><div class="finder-metrics"><div><small>Strecke</small><b>'+val(r.distance,"km")+'</b></div><div><small>Aufstieg</small><b>'+val(r.ascent,"hm")+'</b></div><div><small>Gehzeit</small><b>'+time(r.time)+'</b></div></div><div class="finder-route-start"><span>STARTPUNKT</span><b>'+esc(r.start||"Nicht verfügbar")+'</b></div><div class="finder-route-meta">'+esc(r.type)+' · '+esc(r.difficulty)+' · Abstieg '+val(r.descent,"hm")+'</div><p class="finder-route-description">'+esc(r.description)+'</p>'+(r.url?'<div class="finder-source-label">Quelle: '+esc(r.source)+' · <a href="'+esc(r.url)+'" target="_blank" rel="noopener">Quelle öffnen</a></div>':'<div class="finder-source-label">Quelle: '+esc(r.source)+'</div>')+'<button type="button" class="finder-profile-btn" data-profile="'+esc(r.summit)+'">Gipfelprofil und weitere Varianten</button></div></article>';}).join("")||'<div class="finder-empty">Keine passenden Touren gefunden.</div>';updateFinderMap(rows);return;}
 host.innerHTML=rows.map(function(r){return '<button type="button" class="finder-result-card finder-summit-result" data-profile="'+esc(r[0])+'" aria-label="'+esc(r[0])+' öffnen, Höhe '+(r[2]==null?'nicht bestätigt':esc(r[2])+' Meter')+'"><span class="finder-summit-name">'+esc(r[0])+'</span><span class="finder-summit-height">'+(r[2]==null?'Höhe offen':val(r[2],"m"))+'</span><span class="finder-summit-chevron" aria-hidden="true">›</span></button>';}).join("")||'<div class="finder-empty">Keine passenden Einträge gefunden.</div>';
 }
 
@@ -3116,28 +3138,43 @@ script=document.createElement("script");script.id="finder-leaflet-js";script.src
 return mapLoadPromise;
 }
 function updateFinderMap(rows){
-var note=byId("finder-map-note");
-if(!note)return;
-if(finderMarkers)finderMarkers.clearLayers();
-var count=Array.isArray(rows)?rows.length:0;
-note.textContent=count
- ?count+" passende Touren in der Liste. Für diese Tourendatensätze liegen derzeit noch keine geprüften Startkoordinaten oder Routenverläufe vor. Die Karte zeigt deshalb bewusst keine erfundenen Marker."
- :"Keine passenden Touren. Geprüfte Startpunkte und Routenverläufe werden ergänzt, sobald Koordinaten vorliegen.";
+ if(!finderMap||!finderMarkers)return;
+ finderMarkers.clearLayers();
+ var grouped={};
+ (Array.isArray(rows)?rows:[]).forEach(function(r){
+  var c=r.startCoordinates||finderStartCoordinates[r.start];
+  if(!c)return;
+  var key=c.lat.toFixed(5)+","+c.lng.toFixed(5);
+  if(!grouped[key])grouped[key]={lat:c.lat,lng:c.lng,start:r.start,source:c.source,url:c.url,routes:[]};
+  if(grouped[key].routes.indexOf(r.name)<0)grouped[key].routes.push(r.name);
+ });
+ var bounds=[];
+ Object.keys(grouped).forEach(function(key){
+  var p=grouped[key],items=p.routes.map(function(n){return "<li>"+esc(n)+"</li>"}).join("");
+  var popup="<strong>"+esc(p.start)+"</strong><br><span>"+p.routes.length+" passende Tour"+(p.routes.length===1?"":"en")+"</span><ul>"+items+"</ul><small>Koordinaten: "+p.lat.toFixed(5)+", "+p.lng.toFixed(5)+"</small><br><small>Quelle: <a href=\""+esc(p.url)+"\" target=\"_blank\" rel=\"noopener\">"+esc(p.source)+"</a></small>";
+  window.L.marker([p.lat,p.lng]).bindPopup(popup).addTo(finderMarkers);
+  bounds.push([p.lat,p.lng]);
+ });
+ if(bounds.length&&!finderMapHasAutoFitted){
+  if(bounds.length===1)finderMap.setView(bounds[0],12);
+  else finderMap.fitBounds(bounds,{padding:[22,22],maxZoom:10});
+  finderMapHasAutoFitted=true;
+ }
 }
 async function openFinderMap(){
-var mapEl=byId("finder-map"),note=byId("finder-map-note");
+var mapEl=byId("finder-map");
 if(!mapEl)return;
 mapEl.hidden=false;
 try{
 await loadFinderLeaflet();
 if(!finderMap){
-finderMap=window.L.map("finder-map",{zoomControl:true,scrollWheelZoom:false}).setView([47.0,12.4],6);
+finderMap=window.L.map("finder-map",{zoomControl:true,scrollWheelZoom:false,closePopupOnClick:false}).setView([47.0,12.4],6);
 window.L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'© <a href="https://opentopomap.org">OpenTopoMap</a> | © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(finderMap);
 finderMarkers=window.L.layerGroup().addTo(finderMap);
 }
 updateFinderMap(getRows());
 requestAnimationFrame(function(){finderMap.invalidateSize();});
-}catch(error){console.error("[Finder-Karte]",error);if(note)note.textContent="Die Tourenkarte konnte nicht geladen werden. Bitte Internetverbindung prüfen.";}
+}catch(error){console.error("[Finder-Karte]",error);}
 }
 function toggleFinderMap(){
 mapExpanded=!mapExpanded;
@@ -3154,11 +3191,7 @@ root.classList.toggle("is-route-mode",routes);root.classList.toggle("is-summit-m
 byId("finder-mode-summits").classList.toggle("is-active",!routes);byId("finder-mode-routes").classList.toggle("is-active",routes);
 byId("finder-route-filters").hidden=!routes;byId("finder-summit-filters").hidden=routes;
 if(mapPanel)mapPanel.hidden=!routes;
-byId("finder-eyebrow").textContent=routes?"Touren planen":"Gipfel entdecken";
-byId("finder-title").textContent=routes?"Tourenfinder":"Gipfelfinder";
-byId("finder-intro").textContent=routes
- ?"Finde passende Wanderungen und vergleiche Strecke, Aufstieg, Gehzeit und Ausgangspunkt. Die Tourenkarte wird mit geprüften Startpunkten und Routenverläufen ergänzt."
- :"Entdecke Gipfel nach Region und Höhe. Öffne ein Gipfelprofil für Lage, Gebirgsgruppe und vorhandene Routen.";
+
 byId("finder-search-title").textContent=routes?"Touren suchen":"Gipfel suchen";
 byId("finder-query").placeholder=routes?"Tour, Zielgipfel oder Ausgangspunkt …":"Gipfelname oder Gebirgsgruppe …";
 byId("finder-min-height-label").textContent=routes?"Zielhöhe ab (m)":"Gipfelhöhe ab (m)";
@@ -3169,14 +3202,11 @@ sortOptions[0].textContent=routes?"Zielhöhe: hoch zuerst":"Gipfelhöhe: hoch zu
 sortOptions[1].textContent="Strecke: kurz zuerst";
 sortOptions[2].textContent="Aufstieg: gering zuerst";
 sortOptions[3].textContent="Gehzeit: kurz zuerst";
-byId("finder-map-note").textContent="Die Tourenkarte wird mit geprüften Startpunkten und Routenverläufen ergänzt. Für derzeitige Routendatensätze liegen noch keine Kartengeometrien vor.";
-byId("finder-mode-hint").textContent=routes
- ?"Touren im direkten Vergleich: Strecke, Höhenmeter, Gehzeit, Schwierigkeit und Startpunkt stehen im Mittelpunkt. Kartenmarker erscheinen erst mit geprüften Koordinaten."
- :"Gipfelverzeichnis mit Höhen- und Regionsfokus. Ungeklärte Sonderfälle bleiben transparent gekennzeichnet; nicht belegte Werte werden nicht geschätzt.";
+
 render();
 if(routes&&mapExpanded)openFinderMap();
 }
-function init(){var root=byId("finder-view");if(!root||root.dataset.ready)return;root.dataset.ready="1";var resultHost=byId("finder-results");resultHost.addEventListener("click",function(e){var b=e.target.closest("[data-profile]");if(b)renderProfile(b.getAttribute("data-profile"));});var shell=byId("finder-view").querySelector(".finder-shell");shell.addEventListener("click",function(e){if(e.target.closest(".finder-profile-close"))closeProfile();});renderRegions();renderMountainGroups();byId("finder-regions").addEventListener("click",function(e){var b=e.target.closest("[data-region]");if(!b)return;var r=b.dataset.region;regions=regions.indexOf(r)>=0?regions.filter(function(x){return x!==r}):regions.concat([r]);renderRegions();render()});byId("finder-mode-summits").addEventListener("click",function(){setMode("summits")});byId("finder-mode-routes").addEventListener("click",function(){setMode("routes")});["finder-query","finder-min-height","finder-max-height","finder-max-distance","finder-max-ascent","finder-max-descent","finder-max-time","finder-difficulty","finder-route-kind","finder-infrastructure","finder-mountain-group","finder-route-count","finder-summit-min-ascent","finder-summit-max-ascent","finder-summit-start","finder-sort"].forEach(function(id){byId(id).addEventListener("input",function(){if(id==="finder-sort")sort=byId(id).value;render()})});byId("finder-map-toggle").addEventListener("click",toggleFinderMap);byId("finder-filter-toggle").addEventListener("click",function(){var content=byId("finder-filter-content"),button=byId("finder-filter-toggle");content.hidden=!content.hidden;button.setAttribute("aria-expanded",content.hidden?"false":"true");button.querySelector(".finder-filter-toggle-label").textContent=content.hidden?"Filter anzeigen":"Filter ausblenden";});byId("finder-reset").addEventListener("click",function(){["finder-query","finder-min-height","finder-max-height","finder-max-distance","finder-max-ascent","finder-max-descent","finder-max-time","finder-summit-min-ascent","finder-summit-max-ascent","finder-summit-start"].forEach(function(id){byId(id).value=""});regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"];sort=mode==="routes"?"distance":"height";byId("finder-sort").value=sort;["finder-difficulty","finder-route-kind","finder-infrastructure","finder-mountain-group","finder-route-count"].forEach(function(id){byId(id).value="all"});renderRegions();render()});setMode("summits")}
+function init(){var root=byId("finder-view");if(!root||root.dataset.ready)return;root.dataset.ready="1";var resultHost=byId("finder-results");resultHost.addEventListener("click",function(e){var toggle=e.target.closest("[data-route-expand]");if(toggle){var details=toggle.parentElement.querySelector(".finder-route-details");if(details){details.hidden=!details.hidden;toggle.setAttribute("aria-expanded",details.hidden?"false":"true");toggle.classList.toggle("is-expanded",!details.hidden);}return;}var b=e.target.closest("[data-profile]");if(b)renderProfile(b.getAttribute("data-profile"));});var shell=byId("finder-view").querySelector(".finder-shell");shell.addEventListener("click",function(e){if(e.target.closest(".finder-profile-close"))closeProfile();});renderRegions();renderMountainGroups();byId("finder-regions").addEventListener("click",function(e){var b=e.target.closest("[data-region]");if(!b)return;var r=b.dataset.region;regions=regions.indexOf(r)>=0?regions.filter(function(x){return x!==r}):regions.concat([r]);renderRegions();render()});byId("finder-region-toggle").addEventListener("click",function(){var content=byId("finder-region-content"),button=byId("finder-region-toggle");content.hidden=!content.hidden;button.setAttribute("aria-expanded",content.hidden?"false":"true");button.querySelector(".finder-region-toggle-label").textContent=content.hidden?"Regionen anzeigen":"Regionen ausblenden";});byId("finder-mode-summits").addEventListener("click",function(){setMode("summits")});byId("finder-mode-routes").addEventListener("click",function(){setMode("routes")});["finder-query","finder-min-height","finder-max-height","finder-max-distance","finder-max-ascent","finder-max-descent","finder-max-time","finder-difficulty","finder-route-kind","finder-infrastructure","finder-mountain-group","finder-route-count","finder-summit-min-ascent","finder-summit-max-ascent","finder-summit-start","finder-sort"].forEach(function(id){byId(id).addEventListener("input",function(){if(id==="finder-sort")sort=byId(id).value;render()})});byId("finder-map-toggle").addEventListener("click",toggleFinderMap);byId("finder-filter-toggle").addEventListener("click",function(){var content=byId("finder-filter-content"),button=byId("finder-filter-toggle");content.hidden=!content.hidden;button.setAttribute("aria-expanded",content.hidden?"false":"true");button.querySelector(".finder-filter-toggle-label").textContent=content.hidden?"Filter anzeigen":"Filter ausblenden";});byId("finder-reset").addEventListener("click",function(){["finder-query","finder-min-height","finder-max-height","finder-max-distance","finder-max-ascent","finder-max-descent","finder-max-time","finder-summit-min-ascent","finder-summit-max-ascent","finder-summit-start"].forEach(function(id){byId(id).value=""});regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"];sort=mode==="routes"?"distance":"height";byId("finder-sort").value=sort;["finder-difficulty","finder-route-kind","finder-infrastructure","finder-mountain-group","finder-route-count"].forEach(function(id){byId(id).value="all"});renderRegions();render()});setMode("summits")}
 window.renderFinderView=function(){init();render();if(mode==="routes"&&mapExpanded)openFinderMap()};
 document.addEventListener("DOMContentLoaded",init);
 })();
