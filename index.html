@@ -148,7 +148,7 @@
 <link rel="stylesheet" href="./premium-image-presentation.css?v=2">
 <link rel="stylesheet" href="./premium-alpine-photo-motifs.css?v=3">
 <link rel="stylesheet" href="./premium-tour-header.css?v=4">
-<link rel="stylesheet" href="./finder-view.css?v=5">
+<link rel="stylesheet" href="./finder-view.css?v=6">
 
 <!-- Letzte Touren: Header- und Kartenoberfläche synchronisiert -->
 </head>
@@ -370,7 +370,8 @@
     <div class="finder-panel">
       <div class="finder-panel-title">Suche &amp; Filter</div>
       <input id="finder-query" class="finder-search" type="search" placeholder="Gipfel, Route, Startpunkt, Schwierigkeit …">
-      <div class="finder-filter-grid">
+      <button id="finder-filter-toggle" class="finder-filter-toggle" type="button" aria-expanded="false" aria-controls="finder-filter-content"><span class="finder-filter-toggle-label">Filter anzeigen</span><span class="finder-filter-toggle-icon" aria-hidden="true">⌄</span></button>
+      <div id="finder-filter-content" class="finder-filter-grid" hidden>
         <label class="finder-field">Höhe ab (m)<input id="finder-min-height" type="number" min="0" inputmode="numeric"></label>
         <label class="finder-field">Höhe bis (m)<input id="finder-max-height" type="number" min="0" inputmode="numeric"></label>
         <div id="finder-summit-filters" class="finder-summit-filters">
@@ -2623,7 +2624,7 @@
 <script src="./android-backup-bridge.js?v=5" defer></script>
 <script src="./premium-tour-header-icons.js?v=1" defer></script>
 <script src="./app-main-20261019.js?v=170" defer></script>
-<script src="./finder-view.js?v=49" defer></script>
+<script src="./finder-view.js?v=50" defer></script>
 <script src="./premium-tour-header-positioning.js?v=1" defer></script>
 <script>
 /* Ordnet die vorhandenen Header-Elemente in Identitäts- und Symbolzeile.
