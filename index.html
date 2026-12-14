@@ -148,7 +148,7 @@
 <link rel="stylesheet" href="./premium-image-presentation.css?v=2">
 <link rel="stylesheet" href="./premium-alpine-photo-motifs.css?v=3">
 <link rel="stylesheet" href="./premium-tour-header.css?v=4">
-<link rel="stylesheet" href="./finder-view.css?v=4">
+<link rel="stylesheet" href="./finder-view.css?v=5">
 
 <!-- Letzte Touren: Header- und Kartenoberfläche synchronisiert -->
 </head>
@@ -290,6 +290,7 @@
     <span class="more-dot more-dot-2">•</span>
     <span class="more-dot more-dot-3">•</span>
     <span class="more-dot more-dot-4">•</span>
+    <span class="more-dot more-dot-5">•</span>
 </span>
                 <span class="top-nav-label">Mehr</span>
             </button>
@@ -356,7 +357,7 @@
     <section class="finder-hero">
       <div class="finder-eyebrow">Bergtouren · Entdecken</div>
       <div class="finder-title">Touren- &amp; Gipfelfinder</div>
-      <div class="finder-intro">Finde Gipfel und passende Tourenvorschläge in deinen ausgewählten Regionen. Aktuell sind die 52 Einträge deiner Excel-Ausgangsliste enthalten; weitere Regionen werden anschließend ergänzt.</div>
+      <div class="finder-intro">Finde Gipfel und passende Tourenvorschläge in fünf Regionen. Gipfelbestand, Quellenstatus und vorhandene Routenprofile werden transparent dargestellt.</div>
     </section>
     <div class="finder-mode-switch">
       <button id="finder-mode-summits" class="finder-mode-btn is-active" type="button">Gipfelfinder</button>
@@ -390,8 +391,8 @@
         </div>
         <label class="finder-field">Sortierung<select id="finder-sort"><option value="height">Höhe: hoch zuerst</option><option value="distance">Strecke: kurz zuerst</option><option value="ascent">Aufstieg: gering zuerst</option><option value="time">Gehzeit: kurz zuerst</option></select></label>
       </div>
-      <div class="finder-actions"><span id="finder-count" class="finder-count">52 Einträge</span><button id="finder-reset" class="finder-reset" type="button">Filter zurücksetzen</button></div>
-      <div id="finder-mode-hint" class="finder-hint">Dein ursprünglicher Excel-Gipfelbestand.</div>
+      <div class="finder-actions"><span id="finder-count" class="finder-count">Einträge werden geladen …</span><button id="finder-reset" class="finder-reset" type="button">Filter zurücksetzen</button></div>
+      <div id="finder-mode-hint" class="finder-hint">Gipfelbestand aus fünf Regionen. Ungeklärte Sonderfälle bleiben transparent gekennzeichnet.</div>
     </div>
     <section class="finder-panel finder-map-panel">
       <div class="finder-map-heading">
@@ -2621,8 +2622,8 @@
 
 <script src="./android-backup-bridge.js?v=5" defer></script>
 <script src="./premium-tour-header-icons.js?v=1" defer></script>
-<script src="./app-main-20261019.js?v=169" defer></script>
-<script src="./finder-view.js?v=48" defer></script>
+<script src="./app-main-20261019.js?v=170" defer></script>
+<script src="./finder-view.js?v=49" defer></script>
 <script src="./premium-tour-header-positioning.js?v=1" defer></script>
 <script>
 /* Ordnet die vorhandenen Header-Elemente in Identitäts- und Symbolzeile.
