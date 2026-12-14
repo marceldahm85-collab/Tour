@@ -102,6 +102,7 @@ jobs:
           fi
           node --check app-main-20261019.js
           node --check finder-view.js
+          node -e "global.window={};global.document={addEventListener:function(){}};require('./finder-view.js')"
           node --check pdf-magazine.js
           node --check android-backup-bridge.js
           node --check android-gallery-photos.js
