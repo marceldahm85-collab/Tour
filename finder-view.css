@@ -376,3 +376,40 @@
   #finder-view .finder-summit-name { font-size:13px; }
   #finder-view .finder-summit-height { font-size:12px; }
 }
+
+
+/* Eigenständige visuelle Identität: Gipfelverzeichnis vs. Tourenplaner. */
+#finder-view.is-summit-mode .finder-hero {
+  background: radial-gradient(ellipse at 92% 8%, rgba(196,154,58,.17), transparent 48%), linear-gradient(145deg, rgba(255,255,255,.095), rgba(8,14,21,.88) 72%);
+}
+#finder-view.is-route-mode .finder-hero {
+  border-color: rgba(105,157,145,.42);
+  background: radial-gradient(ellipse at 92% 8%, rgba(82,143,128,.19), transparent 48%), linear-gradient(145deg, rgba(255,255,255,.095), rgba(7,18,21,.9) 72%);
+}
+#finder-view.is-route-mode .finder-eyebrow,
+#finder-view.is-route-mode .finder-panel-title { color: #9dc8b8; }
+#finder-view.is-route-mode .finder-mode-btn.is-active { border-color: rgba(116,177,157,.68); background: linear-gradient(145deg, rgba(87,151,131,.25), rgba(35,91,78,.15)); }
+#finder-view.is-route-mode .finder-region-chip.is-selected { border-color: rgba(116,177,157,.72); background: linear-gradient(145deg, rgba(87,151,131,.23), rgba(35,91,78,.14)); }
+#finder-view.is-route-mode .finder-filter-toggle,
+#finder-view.is-route-mode .finder-reset,
+#finder-view.is-route-mode .finder-map-toggle,
+#finder-view.is-route-mode .finder-profile-btn { border-color: rgba(116,177,157,.48); background: linear-gradient(145deg, rgba(87,151,131,.16), rgba(35,91,78,.08)); }
+#finder-view.is-route-mode .finder-route-result {
+  padding: 14px;
+  border-color: rgba(116,177,157,.28);
+  background: radial-gradient(ellipse at 100% 0%, rgba(87,151,131,.09), transparent 48%), linear-gradient(145deg, rgba(255,255,255,.07), rgba(4,13,17,.88));
+}
+#finder-view .finder-route-card-top { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:9px; }
+#finder-view .finder-route-kicker { color:#9dc8b8; font-size:9px; font-weight:900; letter-spacing:.14em; }
+#finder-view .finder-route-source-state { padding:4px 7px; border:1px solid rgba(255,255,255,.14); border-radius:999px; color:var(--app-text-secondary,rgba(245,242,233,.7)); font-size:9px; font-weight:800; }
+#finder-view .finder-route-card-title { display:flex; flex-direction:column; gap:4px; }
+#finder-view .finder-route-card-title strong { color:var(--app-text-primary,#f5f2e9); font-family:"Marcellus SC","Playfair Display SC",Georgia,serif; font-size:16px; line-height:1.28; }
+#finder-view .finder-route-card-title small { color:var(--app-text-secondary,rgba(245,242,233,.72)); font-size:10px; }
+#finder-view .finder-route-start { display:flex; flex-direction:column; gap:4px; margin-top:10px; padding:9px 10px; border-left:2px solid rgba(116,177,157,.72); border-radius:0 9px 9px 0; background:rgba(87,151,131,.075); }
+#finder-view .finder-route-start span { color:#9dc8b8; font-size:8px; font-weight:900; letter-spacing:.14em; }
+#finder-view .finder-route-start b { color:var(--app-text-primary,#f5f2e9); font-size:11px; font-weight:750; }
+#finder-view .finder-route-meta { margin-top:8px; color:var(--app-text-secondary,rgba(245,242,233,.68)); font-size:10px; line-height:1.45; }
+#finder-view .finder-route-description { margin:9px 0 0; color:var(--app-text-secondary,rgba(245,242,233,.78)); font-size:11px; line-height:1.5; }
+#finder-view.is-route-mode .finder-map-panel { border-color:rgba(116,177,157,.38); background:radial-gradient(ellipse at 100% 0%,rgba(87,151,131,.10),transparent 52%),linear-gradient(145deg,rgba(255,255,255,.07),rgba(4,13,17,.9)); }
+#finder-view.is-route-mode .finder-map { min-height:285px; border-color:rgba(116,177,157,.28); }
+@media(max-width:520px) { #finder-view.is-route-mode .finder-route-result { padding:12px; } #finder-view.is-route-mode .finder-route-card-title strong { font-size:15px; } }
