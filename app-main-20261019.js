@@ -14422,7 +14422,8 @@ function updateMoreViewIndicator() {
         tour: 0,
         filter: 1,
         theme: 2,
-        backup: 3
+        backup: 3,
+        finder: 4
     };
 
     const activeDotIndex =
