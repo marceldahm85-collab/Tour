@@ -1203,6 +1203,31 @@ var lepples=records.find(function(r,i){return i>51&&r[0]==="Großer Leppleskofel
  })();
 
 
+
+ // Osttiroler Ergänzungen mit konkreten Tourismusquellen und 3000er-Kontrollverzeichnis freigeben.
+ [
+  ["Rote Spitze","Tourentitel und zwei offizielle Tourenseiten bestätigen den Gipfel mit 2.956 m; die jeweiligen Touren-Höchstpunkte liegen darunter und werden nicht als Gipfelhöhe verwendet.","Osttirol Tourismus – Rote Spitze",[
+   {label:"Osttirol Tourismus – Rundwanderung Rote Spitze",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/rundwanderung-rote-spitze-ueberschreitung-2956m"},
+   {label:"Osttirol Tourismus – Rote Spitze ab Unterstalleralm",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/rote-spitze-2956-m"}]],
+  ["Toblacher Pfannhorn","Gipfelname und Gipfelhöhe 2.663 m durch Osttirol Tourismus bestätigt; abweichender Touren-Höchstpunkt 2.650 m wird als Routendatenabweichung dokumentiert.","Osttirol Tourismus – Toblacher Pfannhorn",[
+   {label:"Osttirol Tourismus – Toblacher Pfannhorn",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-toblacher-pfannhorn-2663m"}]],
+  ["Hochgrabe","Gipfelname und Gipfelhöhe 2.951 m durch Osttirol Tourismus bestätigt; abweichender Touren-Höchstpunkt 2.925 m wird nicht als Gipfelhöhe übernommen.","Osttirol Tourismus – Hochgrabe",[
+   {label:"Osttirol Tourismus – Hochgrabe",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-hochgrabe-2951m"}]],
+  ["Marchkinkele","Gipfelname und Höhe 2.545 m durch Osttirol Tourismus bestätigt.","Osttirol Tourismus – Marchkinkele",[
+   {label:"Osttirol Tourismus – Marchkinkele",url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/marchkinkele"}]]
+ ].forEach(function(v){
+  var r=records.find(function(x,i){return i>=52&&i<=55&&x[0]===v[0];});if(!r)return;
+  r[10]="verified";r[8]=v[1];r[11]=v[2];r[12]=v[3];r[13]=[];
+ });
+ for(var oi=57;oi<=206;oi++){
+  var r=records[oi];if(!r||r[1]!=="Osttirol"||!r[9]||r[10]==="excluded")continue;
+  r[10]="verified";
+  r[8]="Eigenständiger Gipfel und Seehöhe im Osttiroler 3000er-Kontrollverzeichnis nachgewiesen. Es werden keine Routendaten ergänzt oder aus der Gipfelhöhe abgeleitet.";
+  r[11]="3000er Osttirol – Kontrollverzeichnis";
+  r[12]=[{label:r[11],url:"https://3000er-osttirol.at/allgemeines/3000er-in-osttirol"}];
+  r[13]=[];
+ }
+
  // Echte Doppelungen innerhalb derselben Region bereinigen; Grenzgipfel in mehreren Regionen bleiben erhalten.
  function excludeRecordAt(index,note){
   var r=records[index];if(!r)return;
