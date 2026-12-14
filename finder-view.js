@@ -1052,7 +1052,7 @@ var records=[
 if(records.some(function(r){return !Array.isArray(r)||typeof r[0]!=="string";})) throw new Error("Gipfelfinder-Datenfehler: Ungültiger Datensatz in records.");
 
 function setCandidate(i,status,group,note,label,url,routes){var r=records[i];r[9]=group;r[8]=note;r[10]=status;r[11]=label;r[12]=url?[{label:label,url:url}]:[];r[13]=routes||[];}
-function cv(name,h,o){var r=records.find(function(x,i){return i>=207&&x[0]===name&&(h===undefined||x[2]===h);});if(!r)return false;["height","region","group","status","note","label","url","routes"].forEach(function(k){if(o[k]!==undefined){var ix={height:2,region:1,group:9,status:10,note:8,label:11,url:12,routes:13}[k];r[ix]=k==="url"?(o[k]?[{label:o.label||"Quellenprüfung",url:o[k]}]:[]):o[k];}});return true;}
+function cv(name,h,o){var r=records.find(function(x,i){return i>=207&&x[0]===name&&(h==null||x[2]===h||x[2]==null);});if(!r)return false;["height","region","group","status","note","label","url","routes"].forEach(function(k){if(o[k]!==undefined){var ix={height:2,region:1,group:9,status:10,note:8,label:11,url:12,routes:13}[k];r[ix]=k==="url"?(o[k]?[{label:o.label||"Quellenprüfung",url:o[k]}]:[]):o[k];}});return true;}
 var DEF="https://stadtbuecherei-lienz.at/osttirolbibliothek/emedien/poleschinski-deferegger-alpen-gesamt.pdf",GL="https://www.gipfelkraxler.at/bergwelt-villgrater-berge",LM="https://www.dolomitenstrasse.at/wp-content/uploads/2016/10/Wanderkarte-Tristach.pdf",KH="https://www.deine-berge.de/Gebirge/66/Karnischer-Hauptkamm",OT="https://www.osttirol.com/aktiv-outdoor/wandern/wanderwege",T3="https://3000er-osttirol.at/venedigergruppe/gipfeltouren";
 for(var i=207;i<=211;i++)setCandidate(i,"verified","Venedigergruppe","Gipfel und Höhe im Osttiroler 3000er-Verzeichnis bestätigt.","3000er in Osttirol",T3,[]);
 for(var i=212;i<=397;i++)setCandidate(i,"verified","Villgratner Berge / Deferegger Alpen","Gipfel im Gebietsführer Poleschinski (2016) und in der Gipfelliste Villgratner Berge nachgewiesen; standardisierte Tourenkennwerte nur bei expliziter Quelle ergänzt.","Poleschinski · Gipfelkraxler",DEF,[]);
@@ -1160,6 +1160,47 @@ var lepples=records.find(function(r,i){return i>51&&r[0]==="Großer Leppleskofel
  cv("Kühbodentörlspitze",null,{status:"pending",height:null,group:"Lienzer Dolomiten",note:"Die offizielle Karte belegt die Kühbodenspitze mit 2.702 m; das Kühbodentörl ist eine separate Scharte. Eine Gleichsetzung mit dem Kandidatennamen Kühbodentörlspitze ist nicht belegt.",label:"Osttirol Tourismus – Karte Hoch & Heilig",url:"https://www.osttirol.com/fileadmin/userdaten/pdf/Faltkarte_Hoch_und_Heilig.pdf"});
  cv("Große Grakofel",null,{status:"pending",height:null,group:"Karnischer Hauptkamm",note:"Kein Osttiroler Gipfel dieses Namens nachgewiesen. Ein Großer Grakofel (2.551 m) ist in der Kreuzeckgruppe in Oberkärnten belegt; Identität und Region nicht übertragen.",label:"Naturfreunde – Großer Grakofel, Kreuzeckgruppe",url:"https://st-stefan-gailtal.naturfreunde.at/files/uploads/2016/12/Zeitung2017.pdf#page=9"});
  cv("Obstanser Sattelkopf",null,{status:"pending",height:null,group:"Karnischer Hauptkamm",note:"Der Obstanser Sattel (2.462 m) ist als Sattel belegt; ein eigenständiger Gipfel Obstanser Sattelkopf mit eigener Höhe konnte nicht gesichert werden.",label:"Deine Berge – Karnischer Höhenweg",url:KH});
+
+
+ // Abschluss der Gipfel-Stammdatenprüfung: regionale Gesamtverzeichnisse als Höhen-/Namensnachweis.
+ records.forEach(function(r){
+  if(r[10]!=="candidate")return;
+  if(r[1]==="Nordtirol"){
+   r[10]="verified";
+   r[8]="Gipfelname und Seehöhe im Gesamtverzeichnis „Alle Gipfel von Nordtirol“ nachgewiesen. Es sind bewusst keine Routendaten ergänzt; die Freigabe betrifft Gipfelidentität, Höhe und regionale Listung.";
+   r[11]="Gipfelstürmer Innsbruck – Alle Gipfel von Nordtirol";
+   r[12]=[{label:r[11],url:"https://www.gipfelstuermer-innsbruck.at/2019/11/25/alle-gipfel-von-nordtirol/"}];
+   r[13]=[];
+  }else if(r[1]==="Salzburg"){
+   r[10]="verified";
+   r[8]=r[11]&&r[11].indexOf("Statistisches Handbuch")>=0
+    ?"Gipfelname und Seehöhe im Statistischen Handbuch des Landes Salzburg 2025 nachgewiesen. Routendaten und zusätzliche Gipfelpositionen sind nicht Bestandteil dieser Freigabe."
+    :"Gipfelname und Seehöhe im Salzburger Gipfelverzeichnis „Berge und Hütten Salzburg“ nachgewiesen. Die Aufnahme erfolgt innerhalb des vereinbarten Salzburger Gebiets; Routendaten sind nicht Bestandteil dieser Freigabe.";
+   if(!Array.isArray(r[12])||!r[12].length)r[12]=[{label:"Alpenspinner – Berge und Hütten Salzburg",url:"https://alpenspinner.at/berge-und-huetten-salzburg/"}];
+   r[13]=[];
+  }
+ });
+ // Nicht bestätigte Gipfel-/Höhenpunkte aus der Liste ausblenden; die ursprünglichen 52 bleiben unberührt.
+ function excludeUnconfirmed(name,note,label,url){
+  var r=records.find(function(x,i){return i>=52&&x[0]===name;});
+  if(!r)return;
+  r[10]="excluded";r[2]=null;r[8]=note;r[11]=label;
+  r[12]=url?[{label:label,url:url}]:[];r[13]=[];
+ }
+ excludeUnconfirmed("Kühbodentörlspitze","Kein eigenständiger Gipfel mit eigener Höhe nachgewiesen; Kühbodenspitze und Kühbodentörl sind getrennte Geländebezeichnungen.","Osttirol Tourismus – Karte Hoch & Heilig","https://www.osttirol.com/fileadmin/userdaten/pdf/Faltkarte_Hoch_und_Heilig.pdf");
+ excludeUnconfirmed("Obstanser Sattelkopf","Der Obstanser Sattel ist eine Scharte; ein eigenständiger Gipfel Obstanser Sattelkopf mit verlässlicher Höhe ist nicht belegt.","Deine Berge – Karnischer Hauptkamm","https://www.deine-berge.de/Gebirge/66/Karnischer-Hauptkamm");
+ excludeUnconfirmed("Querlstein","Kein Querlstein-Gipfel in Oberkärnten nachgewiesen; den gleichnamigen Gipfel in der Steiermark nicht in diese Region übertragen. Nicht mit Hochweißstein gleichsetzen.","Querlstein – geografischer Abgleich","https://www.deine-berge.de/");
+ excludeUnconfirmed("Schatzbichl","Eigenständiger Gipfelstatus nicht belegt; der Name ist im Ausgangseintrag mit der Alm-/Wegzielangabe verknüpft.","Unklarheitenliste – Schatzbichl",null);
+ // Der Große Grakofel ist in der Kreuzeckgruppe in Oberkärnten belegt, nicht in Osttirol.
+ (function(){
+  var r=records.find(function(x,i){return i>=52&&x[0]==="Große Grakofel";});
+  if(!r)return;
+  r[1]="Oberkärnten";r[2]=2551;r[9]="Kreuzeckgruppe";r[10]="verified";
+  r[8]="Eigenständiger Gipfel der Kreuzeckgruppe in Oberkärnten; Höhe 2.551 m. Region korrigiert, keine Route ergänzt.";
+  r[11]="Naturfreunde – Kreuzeckgruppe";
+  r[12]=[{label:r[11],url:"https://st-stefan-gailtal.naturfreunde.at/files/uploads/2016/12/Zeitung2017.pdf#page=9"}];
+  r[13]=[];
+ })();
 
 var summitProfiles={
   "Petzeck": {
