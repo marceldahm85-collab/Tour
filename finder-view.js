@@ -1049,6 +1049,7 @@ var records=[
   ["Keeskogel","Salzburg",3291,null,null,null,"Nicht verfügbar","Nicht verfügbar","Vorläufiger Gipfelkandidat der Venedigergruppe. Gleichnamiger Keeskogel in Oberkärnten gehört zur Ankogelgruppe und ist ein anderer Gipfel; genaue Salzburger Lage noch zu prüfen.","Venedigergruppe","candidate","Alpenspinner – Berge und Hütten Salzburg",[{"label":"Alpenspinner – Berge und Hütten Salzburg","url":"https://alpenspinner.at/berge-und-huetten-salzburg/"}],[]],
 ];
 
+if(records.some(function(r){return !Array.isArray(r)||typeof r[0]!=="string";})) throw new Error("Gipfelfinder-Datenfehler: Ungültiger Datensatz in records.");
 
 function setCandidate(i,status,group,note,label,url,routes){var r=records[i];r[9]=group;r[8]=note;r[10]=status;r[11]=label;r[12]=url?[{label:label,url:url}]:[];r[13]=routes||[];}
 function cv(name,h,o){var r=records.find(function(x,i){return i>=207&&x[0]===name&&(h===undefined||x[2]===h);});if(!r)return false;["height","region","group","status","note","label","url","routes"].forEach(function(k){if(o[k]!==undefined){var ix={height:2,region:1,group:9,status:10,note:8,label:11,url:12,routes:13}[k];r[ix]=k==="url"?(o[k]?[{label:o.label||"Quellenprüfung",url:o[k]}]:[]):o[k];}});return true;}
