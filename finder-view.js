@@ -1248,6 +1248,15 @@ var lepples=records.find(function(r,i){return i>51&&r[0]==="Großer Leppleskofel
   r[11]="Poleschinski – Gebietsführer, S. 46";
   r[12]=[{label:r[11],url:"https://stadtbuecherei-lienz.at/osttirolbibliothek/emedien/poleschinski-deferegger-alpen-gesamt.pdf#page=46"}];r[13]=[];
  })();
+
+ // Heimkehrerkreuz ist trotz Kreuz-/Erinnerungsnamen als Gipfelziel mit 2.373 m bestätigt.
+ (function(){
+  var r=records.find(function(x,i){return i>=52&&x[0]==="Heimkehrerkreuz";});if(!r)return;
+  r[2]=2373;r[10]="verified";r[9]="Karnischer Hauptkamm";
+  r[8]="Eigenständiges Gipfelziel am Karnischen Kamm; Osttirol Tourismus führt es ausdrücklich als Gipfeltour und nennt 2.373 m.";
+  r[11]="Osttirol Tourismus – Heimkehrerkreuz";
+  r[12]=[{label:r[11],url:"https://www.osttirol.com/aktiv-outdoor/wandern/detail/heimkehrer-kreuz-2373-m"}];r[13]=[];
+ })();
  // Stronachkogel liegt laut Gemeinde- und Osttirolquellen in Osttirol; die zweite Regionalzuordnung ist falsch.
  (function(){
   var r=records[604];if(!r)return;
