@@ -2944,6 +2944,100 @@ records.forEach(function(r){
  if(r[9]&&!summitProfiles[r[0]]) summitProfiles[r[0]]={group:r[9],profileStatus:"3000er-Kontrollverzeichnis · Aufstiegsroute noch nicht geprüft",description:"Im Osttiroler 3000er-Kontrollverzeichnis als eigenständiger Gipfel geführt. Die Höhe wurde aus diesem Verzeichnis übernommen. Eine quellengeprüfte Aufstiegsroute ist in diesem App-Profil noch nicht hinterlegt; Strecken-, Höhenmeter-, Zeit- und Schwierigkeitswerte bleiben deshalb bewusst nicht verfügbar.",sources:[{label:"3000er in Osttirol – Kontrollverzeichnis",url:"https://3000er-osttirol.at/allgemeines/3000er-in-osttirol"}],routes:[]};
 });
 
+
+// Osttirol: nur vollständige Hin- und Rücktouren im Tourenfinder anzeigen.
+var osttirolNames=new Set(records.filter(function(r){return r[1]==="Osttirol";}).map(function(r){return r[0];}));
+osttirolNames.forEach(function(name){
+ if(!summitProfiles[name]) summitProfiles[name]={group:"",profileStatus:"Noch keine quellengeprüfte vollständige Rücktour hinterlegt",description:"Der Gipfel bleibt im Bestand. Eine vollständige Hin- und Rücktour mit belastbaren Kennwerten ist in dieser Datenfassung noch nicht bestätigt; fehlende Werte werden nicht geschätzt.",sources:[],routes:[]};
+});
+var osttirolExistingKeep={
+ "Böses Weibl":[0],"Hochschober":[0],"Cima Frugnoni":[0],"Degenhorn (Großes)":[0,1],
+ "Ederplan":[0],"Finsterkarspitze":[0],"Golzentipp":[0],"Innerer Knorrkogel":[0],
+ "Lasörling":[0],"Nussingkogel":[1],"Schleinitz":[0],"Regenstein":[0],
+ "Weiße Spitze":[0],"Zopetspitze":[0],"Vordere Kendlspitze":[0,1],
+ "Muntanitz (Großer)":[0,1],"Umbalfälle (bis Ahrner Kopf)":[0,1],
+ "Rote Spitze":[0,1],"Toblacher Pfannhorn":[0],"Hochgrabe":[0],
+ "Marchkinkele":[0],"Großer Leppleskofel":[0]
+};
+Object.keys(osttirolExistingKeep).forEach(function(name){
+ var p=summitProfiles[name];if(!p||!Array.isArray(p.routes))return;
+ p.routes=p.routes.filter(function(rt,i){return osttirolExistingKeep[name].indexOf(i)>=0;});
+ p.routes.forEach(function(rt){rt.roundTripVerified=true;});
+});
+var osttirolExistingOverrides={
+ "Böses Weibl":{0:{name:"Böses Weibl – vollständige Rücktour ab Lucknerhaus",start:"Lucknerhaus",distance:14.6,ascent:1193,descent:1203,total:480,type:"Hin- und Rückweg · hochalpine Bergtour",description:"Vollständige Rücktour. Die höhere Streckenlänge der GPS-Tourdokumentation wird mit den höheren offiziellen Aufstiegs- und Abstiegswerten kombiniert; Gehzeit gemäß offizieller Gesamtgehzeit.",roundTripVerified:true}},
+ "Ederplan":{0:{start:"Zwischenberger Sattel"}},
+ "Finsterkarspitze":{0:{start:"Ströden"}},
+ "Nussingkogel":{0:{descent:1161,total:315,roundTripVerified:true}},
+ "Schleinitz":{0:{start:"Steinermandl"}},
+ "Vordere Kendlspitze":{1:{descent:1740,total:600,type:"Hin- und Rückweg zu Fuß · E-Bike-Zufahrt optional, hier vollständig zu Fuß",roundTripVerified:true}},
+ "Muntanitz (Großer)":{0:{start:"Glanz"},1:{descent:690,total:195,start:"Sudetendeutsche Hütte",roundTripVerified:true}},
+ "Umbalfälle (bis Ahrner Kopf)":{0:{start:"Ströden"},1:{start:"Ströden"}},
+ "Rote Spitze":{0:{start:"Parkplatz Oberstaller Alm"}},
+ "Toblacher Pfannhorn":{0:{start:"Parkplatz Kalkstein"}},
+ "Hochgrabe":{0:{start:"Parkplatz Volkzeiner Hütte"}},
+ "Marchkinkele":{0:{start:"Parkplatz Kalkstein"}},
+ "Großer Leppleskofel":{0:{start:"Mooseralm"}}
+};
+Object.keys(osttirolExistingOverrides).forEach(function(name){
+ var p=summitProfiles[name],changes=osttirolExistingOverrides[name];if(!p||!Array.isArray(p.routes))return;
+ Object.keys(changes).forEach(function(k){var rt=p.routes[Number(k)];if(rt)Object.assign(rt,changes[k]);});
+});
+function osttirolSACMinutes(distance,ascent){
+ var half=distance/2,upH=ascent/400,upD=half/4,downH=ascent/600,downD=half/4;
+ var hours=Math.max(upH,upD)+Math.min(upH,upD)/2+Math.max(downH,downD)+Math.min(downH,downD)/2;
+ return Math.ceil(hours*60/15)*15;
+}
+var osttirolNewRoutes=[
+ {summit:"Alkuser Rotspitze",name:"Alkuser Rotspitze – vollständige Fußtour ab Kapelle Oberalkus",start:"Kapelle Oberalkus",distance:24,ascent:1770,sourceMinutes:380,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/schobergruppe-touren/alkuser-rotspitze"},
+ {summit:"Debantgrat",name:"Debantgrat – vollständige Fußtour ab Seichenbrunn",start:"Seichenbrunn",distance:18,ascent:1380,sourceMinutes:395,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/schobergruppe-touren/debantgrat"},
+ {summit:"Finsterkarspitze",name:"Finsterkarspitze – vollständige Fußtour ab Ströden",start:"Ströden",distance:24.2,ascent:1630,sourceMinutes:560,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/lasoerlinggruppe-touren/finsterkarspitze"},
+ {summit:"Fleischbachspitze",name:"Fleischbachspitze – vollständige Fußtour ab Oberhausalm",start:"Parkplatz Oberhaus",distance:16,ascent:1390,sourceMinutes:415,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/rieserfernergruppe-touren/fleischbachspitze"},
+ {summit:"Gamsspitze",name:"Gamsspitze – vollständige Fußtour ab Teischnitzbach",start:"Parkplatz Teischnitzbach",distance:20,ascent:1530,sourceMinutes:365,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/gamsspitze"},
+ {summit:"Gastacher Wände",name:"Gastacher Wände – vollständige Fußtour ab Bodenalm",start:"Parkplatz Bodenalm",distance:17.4,ascent:1380,sourceMinutes:350,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/gastacher-waende"},
+ {summit:"Großglockner",name:"Großglockner – hochalpine Hochtour ab Lucknerhaus",start:"Lucknerhaus",distance:18,ascent:1880,sourceMinutes:530,difficulty:"Alpin – sehr schwer",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/grossglockner"},
+ {summit:"Glödis",name:"Glödis – vollständige Hochtour ab Seichenbrunn",start:"Seichenbrunn",distance:17,ascent:1530,sourceMinutes:405,difficulty:"Alpin – schwer",sourceUrl:"https://3000er-osttirol.at/schobergruppe-touren/gloedis"},
+ {summit:"Gradötzkogel",name:"Gradötzkogel – vollständige Gipfelrunde ab Sudetendeutscher Hütte",start:"Sudetendeutsche Hütte",distance:4.2,ascent:410,sourceMinutes:130,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/granatspitzgruppe-touren/gradoetzkogel-2"},
+ {summit:"Gramul",name:"Gramul – vollständige Fußtour ab Teischnitzbach",start:"Parkplatz Teischnitzbach",distance:20.2,ascent:1640,sourceMinutes:400,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/gramul"},
+ {summit:"Große Ohrenspitze",name:"Große Ohrenspitze – vollständige Fußtour ab Patscher Alm",start:"Parkplatz Patscher Alm",distance:22.4,ascent:1550,sourceMinutes:430,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/rieserfernergruppe-touren/grosse-ohrenspitze"},
+ {summit:"Großer Hexenkopf",name:"Großer Hexenkopf – vollständige Fußtour ab Bodenalm",start:"Parkplatz Bodenalm",distance:18.2,ascent:1610,sourceMinutes:425,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/grosser-hexenkopf"},
+ {summit:"Grüner Kopf",name:"Grüner Kopf – vollständige Fußtour ab Teischnitzbach",start:"Parkplatz Teischnitzbach",distance:18,ascent:1370,sourceMinutes:315,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/gruener-kopf"},
+ {summit:"Hohes Kreuz (Venediger)",name:"Hohes Kreuz – vollständige Fußtour ab Ströden",start:"Ströden",distance:20.6,ascent:1760,sourceMinutes:585,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/hohes-kreuz"},
+ {summit:"Kalser Bärenkogel",name:"Kalser Bärenkogel – vollständige Fußtour ab Landecktal",start:"Parkplatz Landecktal",distance:19,ascent:1700,sourceMinutes:450,difficulty:"Alpin – schwer",sourceUrl:"https://3000er-osttirol.at/granatspitzgruppe-touren/kalser-baerenkogel"},
+ {summit:"Keeskopf",name:"Keeskopf – vollständige Fußtour ab Seichenbrunn",start:"Seichenbrunn",distance:17.4,ascent:1410,sourceMinutes:395,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/schobergruppe-touren/keeskopf"},
+ {summit:"Kleiner Rotstein",name:"Kleiner Rotstein – vollständige Fußtour ab Oberhausalm",start:"Parkplatz Oberhaus",distance:20.4,ascent:1280,sourceMinutes:365,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/rieserfernergruppe-touren/kleiner-rotstein"},
+ {summit:"Kratzenberg",name:"Kratzenberg – vollständige Fußtour ab Matreier Tauernhaus",start:"Matreier Tauernhaus",distance:25.2,ascent:1520,sourceMinutes:455,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/kratzenberg"},
+ {summit:"Kristallwand",name:"Kristallwand – vollständige Fußtour ab Gruben",start:"Parkplatz Gruben",distance:32.6,ascent:2150,sourceMinutes:500,difficulty:"Alpin – schwer",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/kristallwand"},
+ {summit:"Leibnitzer Rotspitze",name:"Leibnitzer Rotspitzen – vollständige Fußtour ab Leibnitzbachbrücke",start:"Leibnitzbachbrücke",distance:17.2,ascent:1440,sourceMinutes:365,difficulty:"Alpin – schwer",sourceUrl:"https://3000er-osttirol.at/schobergruppe-touren/leibnitzer-rotspitzen"},
+ {summit:"Luisenkopf",name:"Luisenkopf – vollständige Fußtour ab Lucknerhaus",start:"Lucknerhaus",distance:14.2,ascent:1280,sourceMinutes:340,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/luisenkopf"},
+ {summit:"Malhamhorn",name:"Malhamhorn – vollständige Fußtour ab Ströden",start:"Ströden",distance:20.6,ascent:1790,sourceMinutes:600,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/malhamhorn"},
+ {summit:"Niederer Prijakt",name:"Niederer Prijakt – vollständige Fußtour ab Leibnitzbachbrücke",start:"Leibnitzbachbrücke",distance:16.1,ascent:1390,sourceMinutes:375,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/schobergruppe-touren/niederer-prijakt"},
+ {summit:"Ogasilspitze",name:"Ogasil – vollständige Fußtour ab Ströden",start:"Ströden",distance:22,ascent:1630,sourceMinutes:540,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/ogasil"},
+ {summit:"Panargenspitze",name:"Panargenspitze – vollständige Fußtour ab Erlsbach",start:"Erlsbach",distance:23.4,ascent:1570,sourceMinutes:370,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/lasoerlinggruppe-touren/panargenspitze"},
+ {summit:"Hoher Perschitzkopf",name:"Hoher Perschitzkopf – vollständige Fußtour ab Seichenbrunn",start:"Seichenbrunn",distance:15,ascent:1445,sourceMinutes:460,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/schobergruppe-touren/perschitzkopf"},
+ {summit:"Quirl",name:"Quirl – vollständige Fußtour ab Ströden",start:"Ströden",distance:20.6,ascent:1850,sourceMinutes:585,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/quirl"},
+ {summit:"Roßhorn",name:"Roßhorn – vollständige Fußtour ab Patscher Alm",start:"Parkplatz Patscher Alm",distance:23.2,ascent:1520,sourceMinutes:435,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/rieserfernergruppe-touren/rosshorn"},
+ {summit:"Rotenmannspitze",name:"Rotenmannspitze – vollständige Fußtour ab Oberhausalm",start:"Parkplatz Oberhaus",distance:14.8,ascent:1310,sourceMinutes:390,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/rotenmannspitze"},
+ {summit:"Totenkarspitze",name:"Totenkarspitze – vollständige Fußtour ab Erlsbach",start:"Erlsbach",distance:25,ascent:1580,sourceMinutes:445,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/lasoerlinggruppe-touren/totenkarspitze"},
+ {summit:"Vordere Kendlspitze",name:"Vordere Kendlspitze – vollständige Fußtour ab Großdorf",start:"Parkplatz Großdorf Gondelbahn",distance:22,ascent:1740,sourceMinutes:380,difficulty:"Alpin – schwer",sourceUrl:"https://3000er-osttirol.at/granatspitzgruppe-touren/vordere-kendlspitze"},
+ {summit:"Vorderer Seekopf",name:"Seeköpfe – gemeinsame vollständige Fußtour ab Bodenalm",start:"Parkplatz Bodenalm",distance:21.8,ascent:1580,sourceMinutes:420,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/seekoepfe"},
+ {summit:"Hinterer Seekopf",name:"Seeköpfe – gemeinsame vollständige Fußtour ab Bodenalm",start:"Parkplatz Bodenalm",distance:21.8,ascent:1580,sourceMinutes:420,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/seekoepfe"},
+ {summit:"Zollspitze",name:"Zollspitze – vollständige Fußtour ab Teischnitzbach",start:"Parkplatz Teischnitzbach",distance:18.6,ascent:1390,sourceMinutes:340,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/zollspitze"}
+];
+osttirolNewRoutes.forEach(function(d){
+ var p=summitProfiles[d.summit];if(!p)return;
+ var total=Math.max(d.sourceMinutes,osttirolSACMinutes(d.distance,d.ascent));
+ p.routes=p.routes||[];
+ p.routes.push({name:d.name,start:d.start,distance:d.distance,ascent:d.ascent,descent:null,total:total,difficulty:d.difficulty,type:"Hochtour · vollständiger Hin- und Rückweg zu Fuß",description:"Vollständige Rücktour ab dem angegebenen Ausgangspunkt. Gehzeit konservativ für die gesamte Fußstrecke nach der auf der Quelle erläuterten SAC-Methode berechnet und auf 15 Minuten aufgerundet; ohne Pausen. Die Quelle weist optionale E-Bike-Abschnitte aus, die hier vollständig zu Fuß angesetzt sind. Nur für trainierte, hochalpin erfahrene Bergsteiger; Markierungen, Kletterstellen und aktuelle Bedingungen vor Ort beachten.",source:"3000er Osttirol – GPS-Tourdokumentation",url:d.sourceUrl,roundTripVerified:true,timeBasis:"SAC"});
+ p.profileStatus="Vollständige Rücktour quellengeprüft · Gehzeit konservativ nach SAC";
+ p.sources=p.sources||[];if(!p.sources.some(function(x){return x.url===d.sourceUrl;}))p.sources.push({label:"3000er Osttirol – GPS-Tourdokumentation",url:d.sourceUrl});
+});
+Object.keys(summitProfiles).forEach(function(name){
+ if(!osttirolNames.has(name))return;
+ var p=summitProfiles[name];p.routes=(p.routes||[]).filter(function(rt){return rt.roundTripVerified===true&&rt.distance!=null&&rt.ascent!=null&&rt.total!=null;});
+ if(p.routes.length===0)p.profileStatus="Noch keine quellengeprüfte vollständige Rücktour hinterlegt";
+});
+
 var summitCoords=[
  ["Alkuser Rotspitze","Osttirol",3053,46.917222,12.731389],
  ["Hochschober","Osttirol",3242,46.942500,12.698333],
@@ -3008,7 +3102,17 @@ var finderStartCoordinates={
  "Hinterbichl / Johannishütte":[{lat:47.024143,lng:12.332055,label:"Wanderparkplatz Hinterbichl",source:"Stellplatzführer",url:"https://www.stellplatzfuehrer.de/plaetze/listen/alle/33918-wanderparkplatz-johannishuette-defreggerhaus"},{lat:47.06000,lng:12.334444,label:"Johannishütte",source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/huetten/0572.php"}],
  "Bodenalm / Hinterbichl":[{lat:47.024143,lng:12.332055,label:"Parkplatz Hinterbichl",source:"Stellplatzführer",url:"https://www.stellplatzfuehrer.de/plaetze/listen/alle/33918-wanderparkplatz-johannishuette-defreggerhaus"}],
  "Zettersfeld / Steinermandl":[{lat:46.891181,lng:12.74985,label:"Steinermandl",source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=18785&TourTypID=1"},{lat:46.863370,lng:12.790920,label:"Parkplatz Zettersfeldbahn",source:"Outdooractive",url:"https://www.outdooractive.com/en/route/hiking-trail/osttirol/steinermandl-via-rotmannalm/807598223/"}],
- "Jochalm / Wurzenalm":[{lat:46.6714049,lng:13.1596270,label:"Parkplatz Jochalm",source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=29841&TourTypID=1"}]
+ "Jochalm / Wurzenalm":[{lat:46.6714049,lng:13.1596270,label:"Parkplatz Jochalm",source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=29841&TourTypID=1"}] "Kapelle Oberalkus":{lat:46.87905,lng:12.69421,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W148227536"},
+ "Parkplatz Bodenalm":{lat:47.02244,lng:12.39922,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/N1439463500"},
+ "Sudetendeutsche Hütte":{lat:47.049167,lng:12.576111,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/huetten/0641.php"},
+ "Parkplatz Gruben":{lat:47.0455458065,lng:12.5150638818,source:"Alpintouren.com",url:"https://www.alpintouren.com/de/touren/klettersteig/tourbeschreibung/tourdaten_25275.html"},
+ "Parkplatz Großdorf Gondelbahn":{lat:46.996383,lng:12.453673,source:"Rodelwelten / Parkplatz Großdorf",url:"https://www.rodelwelten.com/rodelbahnen/detail/grossglockner-resort-kals"},
+ "Parkplatz Volkzeiner Hütte":{lat:46.8709664801,lng:12.434592247,source:"Alpintouren.com",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_31371.html"},
+ "Parkplatz Oberhaus":{lat:46.9442,lng:12.21981,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W85135244"},
+ "Parkplatz Patscher Alm":{lat:46.92909,lng:12.225914,source:"BEV/TIRIS über Ortsverzeichnis",url:"https://de.wikipedia.org/wiki/Patscher_Alm_(St._Jakob_in_Defereggen)"},
+ "Matreier Tauernhaus":{lat:47.11821,lng:12.49849,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/W4698732"},
+ "Neue Sajathütte":{lat:47.037983,lng:12.353433,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/huetten-en/1276.php"},
+ "Mooseralm":{lat:46.89229,lng:12.36699,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/grosser-leppleskofel/"}
 };
 var mode="summits",regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"],sort="height";
 var finderMap=null,finderMarkers=null,mapExpanded=true,mapLoadPromise=null,finderMapHasAutoFitted=false;
@@ -3030,7 +3134,7 @@ function getRoutesForRecord(r){
  var profile=getProfileForRecord(r);
  // Ein vorhandenes Profil mit leerem Routenarray bedeutet ausdrücklich: noch keine geprüfte Route.
  // Nur Datensätze ohne Profil dürfen auf die ursprünglichen Excel-Routenangaben zurückfallen.
- if(profile&&Array.isArray(profile.routes))return profile.routes;
+ if(profile&&Array.isArray(profile.routes)){if(r[1]==="Osttirol")return profile.routes.filter(function(rt){return rt.roundTripVerified===true&&rt.distance!=null&&rt.ascent!=null&&rt.total!=null;});return profile.routes;}
  if(r[8]&&(r[8].indexOf("Kandidat –")===0||r[8].indexOf("Prüffall:")===0||r[8].indexOf("Prüfen:")===0))return [];
  return [{
   name:r[0]+" – Ausgangsroute laut Excel",start:r[7],distance:r[3],ascent:r[4],descent:null,total:r[5],
