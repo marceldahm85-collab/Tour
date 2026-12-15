@@ -3658,7 +3658,7 @@ var summitProfiles={
     "sources": [
       {
         "label": "Osttirol Tourismus – Steinrastl (Skitour)",
-        "url": "https://www.osttirol.com/aktiv-outdoor/skitouren/detail/skitour-steinrastl"
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/skitour-steinrastl-2184m"
       }
     ],
     "routes": [
@@ -3675,7 +3675,7 @@ var summitProfiles={
         "type": "Skitour · nicht als Sommerroute verwenden",
         "description": "Die Quelle beschreibt diese Linie als Skitour. Sie ist daher keine bestätigte Sommerwanderroute und darf nicht als solche für eine Wanderplanung verwendet werden.",
         "source": "Osttirol Tourismus",
-        "url": "https://www.osttirol.com/aktiv-outdoor/skitouren/detail/skitour-steinrastl"
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/skitour-steinrastl-2184m"
       }
     ]
   },
