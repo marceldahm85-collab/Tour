@@ -5780,7 +5780,8 @@ osttirolNames.forEach(function(name){
  var p=summitProfiles[name];if(!p||!Array.isArray(p.routes))return;
  var seen={};
  p.routes=p.routes.filter(function(rt){
-  var key=[rt.url||rt.source||"",rt.start||"",rt.ascent==null?"":rt.ascent].join("|");
+  var normStart=String(rt.start||"").toLocaleLowerCase("de").replace(/parkplatz|alpengasthaus|alpgasthaus|mautstelle|gehöft|in obermauern|bei|am|der|das|den|oder|alternativ|alm/g,"").replace(/[^a-z0-9äöüß]/g,"");
+  var key=[rt.url||rt.source||"",normStart,rt.ascent==null?"":rt.ascent].join("|");
   if(!seen[key]){seen[key]=rt;return true;}
   var keep=seen[key];
   if(rt.roundTripVerified){
