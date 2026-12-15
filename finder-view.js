@@ -5751,6 +5751,52 @@ function time(v){if(v==null)return "Nicht verfügbar";var h=Math.floor(v/60),m=v
 function val(v,u){return v==null?"Nicht verfügbar":String(v).replace(".",",")+" "+u}
 function renderRegions(){var el=byId("finder-regions");if(!el)return;el.innerHTML=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"].map(function(r){return '<button type="button" class="finder-region-chip '+(regions.indexOf(r)>=0?"is-selected":"")+'" data-region="'+r+'">'+r+'</button>'}).join("");var count=byId("finder-region-count");if(count)count.textContent=regions.length+" aktiv";}
 function renderMountainGroups(){var el=byId("finder-mountain-group");if(!el)return;var groups=Array.from(new Set(Object.keys(summitProfiles).map(function(k){return summitProfiles[k].group}).filter(Boolean).concat(records.map(function(r){return r[9]}).filter(Boolean)))).sort();el.innerHTML='<option value="all">Alle Gebirgsgruppen</option><option value="unverified">Noch nicht verifiziert</option>'+groups.map(function(g){return '<option value="'+esc(g)+'">'+esc(g)+'</option>'}).join("");}
+// Namensvarianten aus dem unveränderten Osttirol-Bestand erhalten eigene Profile,
+// verwenden aber dieselbe dokumentierte Route, wenn die Quelle eindeutig denselben Gipfel meint.
+function copyOsttirolProfileAlias(alias,source,statusPrefix){
+ var src=summitProfiles[source];if(!src||!Array.isArray(src.routes)||!src.routes.length)return;
+ var dst=summitProfiles[alias]||{};
+ if(Array.isArray(dst.routes)&&dst.routes.length)return;
+ var row=records.find(function(r){return r[0]===alias&&r[1]==="Osttirol";});
+ var isCandidate=!!(row&&row[8]&&/^Kandidat –/.test(row[8]));
+ summitProfiles[alias]={
+  group:dst.group||src.group||"",
+  profileStatus:isCandidate?"Kandidat – Route als Orientierung vorhanden; Gipfelstatus weiterhin nicht freigegeben":(statusPrefix||src.profileStatus),
+  description:(isCandidate?"Der ursprüngliche Kandidateneintrag bleibt ungeprüft. ":"")+((src.description)||"Dokumentierte Routenvariante.")+" Der Originaleintrag bleibt eigenständig erhalten; es erfolgt keine Zusammenführung.",
+  sources:(src.sources||[]).map(function(x){return Object.assign({},x);}),
+  routes:src.routes.map(function(x){return Object.assign({},x);})
+ };
+}
+copyOsttirolProfileAlias("Südl. Happ","Südlicher Happ");
+copyOsttirolProfileAlias("Tulpspitze","Kreuzspitze (Venediger)");
+copyOsttirolProfileAlias("Großer Muntanitz","Muntanitz (Großer)");
+copyOsttirolProfileAlias("Ogasil","Ogasilspitze");
+copyOsttirolProfileAlias("Jagdhausspitze","Jagdhausspitze (Südl.)");
+copyOsttirolProfileAlias("Kreuzspitze (3.155 m · Kandidat)","Kreuzspitze (Venediger)");
+
+// Doppelte Einträge derselben GPS-Route zusammenführen; unterschiedliche Startpunkte,
+// Gipfelkombinationen oder Kennwerte bleiben als getrennte Routenvarianten erhalten.
+osttirolNames.forEach(function(name){
+ var p=summitProfiles[name];if(!p||!Array.isArray(p.routes))return;
+ var seen={};
+ p.routes=p.routes.filter(function(rt){
+  var key=[rt.url||rt.source||"",rt.start||"",rt.ascent==null?"":rt.ascent].join("|");
+  if(!seen[key]){seen[key]=rt;return true;}
+  var keep=seen[key];
+  if(rt.roundTripVerified){
+   keep.roundTripVerified=true;
+   keep.timeBasis=rt.timeBasis||keep.timeBasis;
+   if(rt.total!=null)keep.total=rt.total;
+   if(rt.descent!=null)keep.descent=rt.descent;
+   if(rt.type)keep.type=rt.type;
+   if(rt.difficulty&&/schwer|sehr/i.test(rt.difficulty)&&!/schwer|sehr/i.test(keep.difficulty||""))keep.difficulty=rt.difficulty;
+  }
+  if((rt.description||"").length>(keep.description||"").length)keep.description=rt.description;
+  if((rt.name||"").length>(keep.name||"").length)keep.name=rt.name;
+  if(!keep.url&&rt.url)keep.url=rt.url;
+  return false;
+ });
+});
 function getProfileForRecord(r){
  if(r[0]==="Xaveriberg"||r[0]==="Xaveriberg (Alternative, Kärnten)")return {group:"",profileStatus:"Prüffall · nicht als Gipfel freigegeben",description:"Originaleintrag bleibt unverändert erhalten. Xaveriberg ist hier als Orts-/Flurname bzw. Alternativbezeichnung nicht als eigenständiger Gipfel bestätigt; keine Gipfelroute wird angeboten.",routes:[]};
  if(r[10]){var verified=r[10]==="verified",excluded=r[10]==="excluded";return {group:r[9]||"",profileStatus:verified?(r[2]==null?"Gipfel bestätigt · Höhe offen":"Gipfel und Höhe quellengeprüft"):excluded?"Kein eigenständiger Gipfel / außerhalb des Zielgebiets":"Prüffall · nicht als bestätigter Gipfel freigegeben",description:r[8]||"",sources:Array.isArray(r[12])?r[12]:[],routes:Array.isArray(r[13])?r[13]:[]};}
