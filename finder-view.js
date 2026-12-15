@@ -3650,6 +3650,314 @@ var summitProfiles={
         "url": "https://3000er-osttirol.at/schobergruppe-touren/leibnitzer-rotspitzen"
       }
     ]
+  },
+  "Steinrastl": {
+    "group": "Villgrater Berge",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Wanderroute führt von Bergen über Flatsch und Schwarzmoos über Forstweg und Bergwiesen zum flachen Gipfelrücken.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Steinrastl",
+        "url": null
+      }
+    ],
+    "routes": [
+      {
+        "name": "Bergen (Bachhäusl) – Flatsch – Schwarzmoos – Steinrastl",
+        "start": "Bergen (Bachhäusl)",
+        "distance": 6.5,
+        "ascent": 710,
+        "descent": 700,
+        "total": 270,
+        "up": 150,
+        "down": 120,
+        "difficulty": "Leicht",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Bachhäusl über Flatsch auf Forstweg in Serpentinen zu den Bergwiesen. Ab Schwarzmoos steiler und geradliniger an mehreren Hütten vorbei zum flachen, windoffenen Gipfelrücken.",
+        "source": "Osttirol Tourismus",
+        "url": null
+      }
+    ]
+  },
+  "Große Kinigat": {
+    "group": "Karnischer Hauptkamm",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Tourenbeschreibung führt vom Parkplatz Rauchenbach durch das Erschbaumertal über Tscharre, Hintersattel und Filmoorsattel zum versicherten Gipfelaufbau.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Große Kinigat",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/grosse-kinigat-2689-m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Rauchenbach – Erschbaumertal – Tscharre – Hintersattel – Filmoorsattel – Große Kinigat",
+        "start": "Parkplatz Rauchenbach/Kartitsch",
+        "distance": 8.5,
+        "ascent": 1250,
+        "descent": 80,
+        "total": 420,
+        "up": 240,
+        "down": 180,
+        "difficulty": "Schwer",
+        "type": "Gipfelanstieg / Punktziel",
+        "description": "Durch das Erschbaumertal bis zum Talschluss, in Kehren zur Tscharre und auf Weg 403 zum Hintersattel. Weiter zum Filmoorsattel, südlich der Königswand über Geröll und durch eine steile Schotterhalde zu einer rund 100 m langen versicherten Passage und hinauf zum Europakreuz. Die Tourendaten der Quelle weisen einen Gipfelanstieg als Punktziel aus.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/grosse-kinigat-2689-m"
+      }
+    ]
+  },
+  "Eggenkofel": {
+    "group": "Lienzer Dolomiten / Gailtaler Alpen",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Tourenbeschreibung beschreibt den Hauptgipfelanstieg ab der alten Pfarrkirche in Untertilliach über Kircher Almen und Hals in eine steile Rinne.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Eggenkofel",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-eggenkofel-hauptgipfel-2591m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Untertilliach/Kirchberg – Kircher Almen – Hals – Eggenkofel",
+        "start": "Alte Pfarrkirche Untertilliach/Kirchberg",
+        "distance": 5.8,
+        "ascent": 1040,
+        "descent": null,
+        "total": null,
+        "up": 240,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Gipfelanstieg / Hin- und Rückweg",
+        "description": "Von der alten Pfarrkirche dem Forstweg und anschließend dem Steig zu den Kircher Almen folgen. Weiter zum Hals; dort beginnt eine steile Rinne. Über Schotter und Blockgestein zum Hauptgipfel. Trittsicherheit und Schwindelfreiheit sind erforderlich.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-eggenkofel-hauptgipfel-2591m"
+      }
+    ]
+  },
+  "Blauspitze": {
+    "group": "Glocknergruppe",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Gipfeltour bietet zwei Zustiegsvarianten ab Adlerlounge beziehungsweise Bergrestaurant Blauspitz; der direkte Grat ist ausgesetzt und teilweise versichert.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Blauspitze",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/gipfelwanderung-zur-blauspitze-2575-m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Adlerlounge – Kals-Matreier-Törl – Kalser Höhe – Blauspitze",
+        "start": "Adlerlounge (2.421 m)",
+        "distance": 4.2,
+        "ascent": 400,
+        "descent": 240,
+        "total": 260,
+        "up": 170,
+        "down": 40,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg · zwei offizielle Varianten",
+        "description": "Von der Adlerlounge über Kals-Matreier-Törl und Kalser Höhe auf dem markierten Steig mit Seilsicherungen Richtung Weißer Knopf und über einen ausgesetzten Grat zum Gipfel. Als weniger ausgesetzte Alternative nennt die Quelle den Weg 25a über das Bergrestaurant Blauspitz und den Aussig-Teplitzerweg AV 516. Die Quelle empfiehlt die Tour nur bei gutem Wetter.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/gipfelwanderung-zur-blauspitze-2575-m"
+      }
+    ]
+  },
+  "Kleiner Zunig": {
+    "group": "Venedigergruppe / Zunigkamm",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Tourenbeschreibung startet beim Parkplatz Guggenberg und führt über Zunigalm, Zunigsee und Zunigtörl zum Gipfelbereich.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Kleiner Zunig",
+        "url": "https://www.osttirol.com/aktiv-outdoor/weitere-aktivitaeten/schneeschuhwandern/detail/wanderung-kleiner-zunig-2442m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Guggenberg – Zunigalm – Zunigsee – Zunigtörl – Kleiner Zunig",
+        "start": "Parkplatz Guggenberg, Matrei in Osttirol",
+        "distance": 13.6,
+        "ascent": 1300,
+        "descent": 1300,
+        "total": 390,
+        "up": null,
+        "down": null,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Guggenberg über Steig oder Forstweg zur Zunigalm. Weiter den Markierungen Richtung Zunigsee und zum Zunigtörl folgen; von dort über den Gipfelanstieg zum Kleinen Zunig. Die Tourenquelle nennt 13,6 km, 1.300 hm im Auf- und Abstieg und 6:30 h Gesamtgehzeit.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/weitere-aktivitaeten/schneeschuhwandern/detail/wanderung-kleiner-zunig-2442m"
+      }
+    ]
+  },
+  "Porze": {
+    "group": "Karnischer Hauptkamm",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Osttiroler Rundtour führt vom Klapfsee über Porzehütte und Tilliacher Joch zur Südostflanke und über einen versicherten Klettersteig auf den Gipfel; der Rückweg erfolgt über den Austriaweg.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Porze",
+        "url": "https://www.osttirol.com/region-orte/bekannte-taeler-und-regionen/villgratental/wandern/detail/rundwanderung-porze-ueber-klettersteig-2589m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Klapfsee – Porzehütte – Tilliacher Joch – Camoscio-Klettersteig – Porze – Austriaweg – Porzescharte",
+        "start": "Parkplatz Klapfsee",
+        "distance": null,
+        "ascent": 900,
+        "descent": 900,
+        "total": 300,
+        "up": 180,
+        "down": 120,
+        "difficulty": "Schwer · Klettersteig",
+        "type": "Rundtour",
+        "description": "Vom Klapfsee in etwa 40 Minuten zur Porzehütte und weiter zum Tilliacher Joch. Über die alte Militärstraße zur Porze-Ostwand und über den Klettersteig Camoscio zum Grat und Gipfel. Der Abstieg erfolgt auf italienischer Seite und über den Austriaweg zur Porzescharte, anschließend über Weg 17 und den Karnischen Höhenweg zurück zur Porzehütte. Die Quelle nennt 5 h und 900 hm im Auf- und Abstieg; eine Streckenlänge wird nicht angegeben.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/region-orte/bekannte-taeler-und-regionen/villgratental/wandern/detail/rundwanderung-porze-ueber-klettersteig-2589m"
+      }
+    ]
+  },
+  "Strasskopf": {
+    "group": "Schobergruppe",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Tour führt von der Roaneralm über die Winklerner Alm und steile Almwiesen zum Gipfel.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Strasskopf",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/von-der-roaneralm-zum-strasskopf-2401-m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Roaneralm – Winklerner Alm – Strasskopf",
+        "start": "Parkplatz Roaneralm",
+        "distance": 5.1,
+        "ascent": 484,
+        "descent": 484,
+        "total": 210,
+        "up": 120,
+        "down": 90,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Roaneralm den Schildern Richtung Strasskopf folgen. Nach rund zehn Minuten die Winklerner Alm rechts liegen lassen und über steile Almwiesen zum Gipfel aufsteigen.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/von-der-roaneralm-zum-strasskopf-2401-m"
+      }
+    ]
+  },
+  "Figerhorn": {
+    "group": "Glocknergruppe",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Gipfeltour startet beim Parkplatz Glocknerwinkel und folgt dem Wendelin-Weingartner-Weg über Greiwiesen und Grei Bühel zum Gipfelrücken.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Figerhorn",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/gipfelwanderung-figerhorn"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Glocknerwinkel – Wendelin-Weingartner-Weg – Greiwiesen – Grei Bühel – Figerhorn",
+        "start": "Parkplatz Glocknerwinkel",
+        "distance": 6.64,
+        "ascent": 811,
+        "descent": 808,
+        "total": 360,
+        "up": 180,
+        "down": 180,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Lucknerhaus beziehungsweise Parkplatz Glocknerwinkel über den Wendelin-Weingartner-Weg in Serpentinen zu den Greiwiesen. Weiter zum Grei Bühel und nordwärts über die Gipfelflanke und den Gratrücken zum Gipfel. Die Quelle empfiehlt die Tour nur bei gutem Wetter.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/gipfelwanderung-figerhorn"
+      }
+    ]
+  },
+  "Speikboden": {
+    "group": "Deferegger Alpen / Lasörlingkamm",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Tour startet im Ortszentrum von St. Veit in Defereggen und führt über Oberholz und Speikbodenhütte auf den Gipfelrücken.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Speikboden",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-speikboden-2660m-7443"
+      }
+    ],
+    "routes": [
+      {
+        "name": "St. Veit – Oberholz – Speikbodenhütte – Speikboden",
+        "start": "St. Veit in Defereggen (Dorfplatz)",
+        "distance": 17,
+        "ascent": 1190,
+        "descent": 1180,
+        "total": 360,
+        "up": 210,
+        "down": 150,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Dorfplatz westwärts und über Oberholz auf Forst- und Almwegen zur Speikbodenhütte. Nördlich der Hütte an einer Heuscheune und einem Wegkreuz vorbei über Almwiesen zum steilen Gipfelhang und über den Gipfelrücken zum höchsten Punkt.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/hike-speikboden-2660m-7443"
+      }
+    ]
+  },
+  "Dorfberg": {
+    "group": "Karnischer Hauptkamm / Gailtaler Alpen",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Rundtour beginnt in St. Oswald, führt über die Ochsenwiesen zum Gipfel und über den Grenzland-Wanderweg zurück.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Dorfberg",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/gipfelwanderung-dorfberg"
+      }
+    ],
+    "routes": [
+      {
+        "name": "St. Oswald – Ochsenwiesen – Dorfberg – Rauchenbach – St. Oswald",
+        "start": "Parkplatz St. Oswald",
+        "distance": 17.6,
+        "ascent": 770,
+        "descent": 770,
+        "total": 330,
+        "up": 180,
+        "down": 150,
+        "difficulty": "Mittel",
+        "type": "Rundtour",
+        "description": "Vom Ortsteil St. Oswald rechts an der Schlepplifttrasse vorbei auf Weg 229 zu den Ochsenwiesen und weiter zum Dorfberggipfel. Vom Gipfel ein Stück zurück und auf Weg 12 Richtung Rauchenbach; über Grenzland-Wanderweg und Wiesenweg zurück nach St. Oswald.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/gipfelwanderung-dorfberg"
+      }
+    ]
+  },
+  "Rotenkogel": {
+    "group": "Venedigergruppe / Lasörlingkamm",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
+    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Kurzroute führt ab Adlerlounge über einen steilen, markierten Höhenweg zum aussichtsreichen Gipfel.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Rotenkogel",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/summit-hike-rotenkogel-2762m-8924"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Adlerlounge – markierter Höhenweg – Rotenkogel",
+        "start": "Adlerlounge, Kals am Großglockner",
+        "distance": 3.9,
+        "ascent": 383,
+        "descent": 383,
+        "total": 180,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg",
+        "description": "Mit der Gondelbahn zur Adlerlounge auffahren. Von dort führt ein steiler, markierter Höhenweg zum Rotenkogel. Die Quelle weist die Tour als anspruchsvolle Gipfeltour für erfahrene Bergwanderer aus.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/summit-hike-rotenkogel-2762m-8924"
+      }
+    ]
   }
 };
 // 3000er-Kontrollverzeichnis: Gipfelstammdaten ohne erfundene Routendaten.
