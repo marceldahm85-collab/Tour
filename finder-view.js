@@ -4285,6 +4285,118 @@ var summitProfiles={
         "url": "https://3000er-osttirol.at/schobergruppe-touren/niederer-prijakt"
       }
     ]
+  },
+  "Großer Happ": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz Dorfertal mit Bike oder Hüttentaxi Richtung Johannishütte; vor der Hütte links zu den Hinweistafeln und über den markierten Steig zum Türmljoch. Kurz dahinter den Steig verlassen und weglos zur Scharte beim Kleinen Geiger queren. Danach lange Querung im ehemaligen Gletschergebiet und über Wegspuren durch die Gipfelflanke zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Großer Happ",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/grosser-happ"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Dorfertal – Türmljoch – Kleiner Geiger – Großer Happ",
+        "start": "Parkplatz Dorfertal",
+        "distance": 25,
+        "ascent": 1880,
+        "descent": null,
+        "total": 465,
+        "up": 225,
+        "down": 165,
+        "difficulty": "Mittel · weglos, Orientierung erforderlich",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Dorfertal mit Bike oder Hüttentaxi Richtung Johannishütte; vor der Hütte links zu den Hinweistafeln und über den markierten Steig zum Türmljoch. Kurz dahinter den Steig verlassen und weglos zur Scharte beim Kleinen Geiger queren. Danach lange Querung im ehemaligen Gletschergebiet und über Wegspuren durch die Gipfelflanke zum Gipfel.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/grosser-happ"
+      }
+    ]
+  },
+  "Tredeberspitze": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Von Ströden zur Islitzer Alm (Bike-Zufahrt möglich), über den Wasserschaupfad Umbalfälle und den Karrenweg zur Ochsnerhütte. Weiter über den Steig zur Clarahütte, dann über die Isel und auf markiertem Steig ins Wiesengelände. Oberhalb folgen Steinplatten und Steinmänner; ab etwa 2.700 m ist die Route weitgehend weglos, aber bei guter Sicht einfach zum Gipfel zu verfolgen.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Tredeberspitze",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/tredeberspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ströden – Islitzer Alm – Umbalfälle – Ochsnerhütte – Clarahütte – Tredeberspitze",
+        "start": "Parkplatz Ströden",
+        "distance": 21.6,
+        "ascent": 1730,
+        "descent": null,
+        "total": 550,
+        "up": 305,
+        "down": 225,
+        "difficulty": "Leicht laut Quelle · oberhalb der Clarahütte teils weglos",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Von Ströden zur Islitzer Alm (Bike-Zufahrt möglich), über den Wasserschaupfad Umbalfälle und den Karrenweg zur Ochsnerhütte. Weiter über den Steig zur Clarahütte, dann über die Isel und auf markiertem Steig ins Wiesengelände. Oberhalb folgen Steinplatten und Steinmänner; ab etwa 2.700 m ist die Route weitgehend weglos, aber bei guter Sicht einfach zum Gipfel zu verfolgen.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/tredeberspitze"
+      }
+    ]
+  },
+  "Ochsenbug": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Gehöft Hinteregg zunächst rund 2 km taleinwärts, dann steil durch den Wald zum Nürnitzköpfl. Über Almgelände und mehrere seilversicherte Stellen weiter zur Scharte und durch das weite Kar zur Gipfelflanke. Über den Gratrücken zum Gipfel. Die Route ist durchgehend markiert, konditionell wegen des langen steilen Anstiegs anspruchsvoll.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Ochsenbug",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/ochsenbug"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Hinteregg – Nürnitzköpfl – Gipfelkar – Ochsenbug",
+        "start": "Gehöft Hinteregg",
+        "distance": 14,
+        "ascent": 1580,
+        "descent": null,
+        "total": 490,
+        "up": 280,
+        "down": 210,
+        "difficulty": "Mittel · langer, steiler, aber markierter Steig",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Gehöft Hinteregg zunächst rund 2 km taleinwärts, dann steil durch den Wald zum Nürnitzköpfl. Über Almgelände und mehrere seilversicherte Stellen weiter zur Scharte und durch das weite Kar zur Gipfelflanke. Über den Gratrücken zum Gipfel. Die Route ist durchgehend markiert, konditionell wegen des langen steilen Anstiegs anspruchsvoll.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/ochsenbug"
+      }
+    ]
+  },
+  "Südlicher Happ": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz Dorfertal mit Hüttentaxi oder Bike in Richtung Johannishütte. Über den Steig Richtung Türmljoch, bis auf etwa 2.500 m; dort den markierten Steig verlassen und rechts über Wiesenhänge in das hintere Kar. Über Moränenwall, Blockfelder und den breiten Gipfelgrat zum Südlichen Happ. Bei schlechter Sicht ist Orientierung die wesentliche Schwierigkeit.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Südlicher Happ",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/suedlicher-happ"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Dorfertal – Johannishütte – Türmljoch-Steig – Moränenkar – Südlicher Happ",
+        "start": "Parkplatz Dorfertal",
+        "distance": 21.4,
+        "ascent": 1830,
+        "descent": null,
+        "total": 420,
+        "up": 200,
+        "down": 145,
+        "difficulty": "Leicht laut Quelle · teilweise unmarkiert",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Dorfertal mit Hüttentaxi oder Bike in Richtung Johannishütte. Über den Steig Richtung Türmljoch, bis auf etwa 2.500 m; dort den markierten Steig verlassen und rechts über Wiesenhänge in das hintere Kar. Über Moränenwall, Blockfelder und den breiten Gipfelgrat zum Südlichen Happ. Bei schlechter Sicht ist Orientierung die wesentliche Schwierigkeit.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/suedlicher-happ"
+      }
+    ]
   }
 };
 // 3000er-Kontrollverzeichnis: Gipfelstammdaten ohne erfundene Routendaten.
