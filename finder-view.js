@@ -4621,6 +4621,230 @@ var summitProfiles={
         "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/seespitze"
       }
     ]
+  },
+  "Stubacher Sonnblick": {
+    "group": "Granatspitzgruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz an der Abzweigung Landecktal über Bachfassung und markierten Talsteig in das Kar. Über Blockgelände und zwei verbliebene Gletscherfelder zur Granatscharte und über Grat oder Osthang zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Stubacher Sonnblick",
+        "url": "https://3000er-osttirol.at/granatspitzgruppe-touren/stubacher-sonnblick"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Landecktal – Bachfassung – Kar – zwei Eisfelder – Granatscharte – Stubacher Sonnblick",
+        "start": "Parkplatz Abzweigung Landecktal",
+        "distance": 25.6,
+        "ascent": 1710,
+        "descent": null,
+        "total": 440,
+        "up": 200,
+        "down": 150,
+        "difficulty": "Mittel · Gletscherreste, Steigeisen erforderlich",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Mit dem Bike auf der Almstraße bis zur Bachfassung (2.070 m). Über markierten Pfad in den Talschluss und durch ein Kar in zunehmend blockiges Gelände. Nach einer Felsstufe und roten Punktmarkierungen zu zwei verbliebenen Eisfeldern; diese können im Sommer nur mit Steigeisen gequert werden. Über die Granatscharte zum Gipfel, entweder über den Grat mit Kletterstelle II oder über den Osthang.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/granatspitzgruppe-touren/stubacher-sonnblick"
+      }
+    ]
+  },
+  "Großer Lenkstein": {
+    "group": "Rieserfernergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz Patscher Alm über den Zustieg zur Barmer Hütte und den Fennereck-Gipfel zum Lenksteinjoch. Danach über den markanten Ostgrat und teils unmarkiertes Block- und Gletscherrestgelände zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Großer Lenkstein",
+        "url": "https://3000er-osttirol.at/rieserfernergruppe-touren/lenkstein"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Patscher Alm – Fennereck – Lenksteinjoch – Ostgrat – Großer Lenkstein",
+        "start": "Parkplatz Patscher Alm",
+        "distance": 20.8,
+        "ascent": 1550,
+        "descent": null,
+        "total": 445,
+        "up": 230,
+        "down": 170,
+        "difficulty": "Mittel · seilversicherte Stellen und Kletterpassagen",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Patscher Alm über den Versorgungsweg zur Materialseilbahn der Barmer Hütte (Bike-Zufahrt möglich). Über den Steig zum Fennereck, weiter zum Lenksteinjoch und auf italienischer Seite über eine seilversicherte Passage. Am Ostgrat teils unmarkiert über Mulde mit Eisresten und Felsrücken zum Gipfel; am Grat kurze Kletterstellen.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/rieserfernergruppe-touren/lenkstein"
+      }
+    ]
+  },
+  "Fennereck": {
+    "group": "Rieserfernergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Das Fennereck ist Teil der dokumentierten Überschreitung mit dem Großen Lenkstein. Der Anstieg erfolgt vom Parkplatz Patscher Alm über den Zustieg zur Barmer Hütte und über den markierten Steig zum Gipfel des Fennerecks; anschließend kann zum Lenksteinjoch weitergegangen werden.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Fennereck",
+        "url": "https://3000er-osttirol.at/rieserfernergruppe-touren/lenkstein"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Patscher Alm – Materialseilbahn Barmer Hütte – Fennereck",
+        "start": "Parkplatz Patscher Alm",
+        "distance": 20.8,
+        "ascent": 1550,
+        "descent": null,
+        "total": 445,
+        "up": 230,
+        "down": 170,
+        "difficulty": "Mittel · Teil einer hochalpinen Gipfelüberschreitung",
+        "type": "Hin- und Rückweg · Überschreitung mit Großem Lenkstein",
+        "description": "Vom Parkplatz Patscher Alm über den Versorgungsweg zur Talstation der Materialseilbahn der Barmer Hütte. Der Steig führt durch den Talschluss und über ausgelegte Steinplatten bis knapp unter den Gipfel des Fennerecks. Der Gipfel wird über Steigspuren erreicht. Die Quelle beschreibt anschließend die Fortsetzung über das Lenksteinjoch zum Großen Lenkstein; die Kennwerte beziehen sich auf die gesamte Überschreitung.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/rieserfernergruppe-touren/lenkstein"
+      }
+    ]
+  },
+  "Luisenkopf": {
+    "group": "Glocknergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Lucknerhaus über Lucknerhütte und Stüdlhütte zum Plateau unterhalb der Schere. Über einen markanten Rücken und Steinmänner durch die Schuttflanke zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Luisenkopf",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/luisenkopf"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Lucknerhaus – Lucknerhütte – Stüdlhütte – Plateau unter der Schere – Luisenkopf",
+        "start": "Parkplatz Lucknerhaus",
+        "distance": 14.2,
+        "ascent": 1280,
+        "descent": null,
+        "total": 340,
+        "up": 175,
+        "down": 120,
+        "difficulty": "Leicht laut Quelle · hochalpiner Zustieg",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Lucknerhaus mit dem Bike zur Lucknerhütte und weiter auf dem Steig zur Stüdlhütte. Über das Plateau unterhalb der Schere auf einen hellen, markanten Rücken und in Kehren zu einem ebenen Boden mit Steinmännern. Über Steigspuren und eine Schuttflanke zum Gipfel; bis zum Plateau ist der Weg markiert.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/luisenkopf"
+      }
+    ]
+  },
+  "Zollspitze": {
+    "group": "Glocknergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz am Teischnitzbach durch das Teischnitztal zur Bifangalm und weiter durch das Kar zur Fruschnitzscharte. Über die steilen sandigen Gesteinsschichten zum Gipfel; optional ist der Rumisoikopf als zweiter Gipfel erreichbar.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Zollspitze",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/zollspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Teischnitzbach – Bifangalm – Teischnitztal – Fruschnitzscharte – Zollspitze",
+        "start": "Parkplatz am Teischnitzbach (Auffahrt Moaralm)",
+        "distance": 18.6,
+        "ascent": 1390,
+        "descent": null,
+        "total": 340,
+        "up": 140,
+        "down": 120,
+        "difficulty": "Leicht laut Quelle · unmarkierter Gipfelanstieg",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Mit dem Bike durch das Teischnitztal bis zur Bifangalm. Hinter der Hütte über Viehsteige in den Talschluss und über eine Holzbrettquerung des Bachs. Zwischen zwei Bachläufen durch steiles Gelände in den Karboden, dann über einen Rasenwall und Steigspuren zur Fruschnitzscharte. Von dort über sandige, schräg geschichtete Felsen zum Gipfel. Optional über den Blockgrat weiter zum Rumisoikopf.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/zollspitze"
+      }
+    ]
+  },
+  "Kreuzwandspitze": {
+    "group": "Glocknergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz am Teischnitzbach mit Bike-Zufahrt zur Bifanghütte. Über steile Wiesen und den unmarkierten Gratrücken am Hohen Guldanoa vorbei zur Schlüsselstelle und über eine ausgesetzte Felsstufe in die Gipfelscharte.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Kreuzwandspitze",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/kreuzwandspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Teischnitzbach – Bifanghütte – Gratrücken – Hoher Guldanoa – Kreuzwandspitze",
+        "start": "Parkplatz am Teischnitzbach (Auffahrt Moaralm)",
+        "distance": 15.8,
+        "ascent": 1410,
+        "descent": null,
+        "total": 320,
+        "up": 140,
+        "down": 100,
+        "difficulty": "Mittel · unmarkiert, ausgesetzte Schlüsselstelle",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz bei der Teischnitzbachbrücke auf der Almstraße Richtung Bifanghütte. Nach der Schlucht über die Brücke und einen Stichweg zu einem Viehunterstand. Über steile Wiesen auf den Gratrücken, einen Felsriegel links umgehen und am Grat am Hohen Guldanoa vorbei. Am mächtigen Felsbuckel folgt die Schlüsselstelle: wenige Meter über eine schmale, sehr ausgesetzte Felsstufe in eine Scharte, dann einfach zum Gipfel.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/kreuzwandspitze"
+      }
+    ]
+  },
+  "Lange Wand": {
+    "group": "Glocknergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Lucknerhaus über Lucknerhütte und den Weg Richtung Salmhütte/Glorerhütte zur Pfortscharte. Über eine Flanke zum Gratrücken und über den langen, nahezu waagrechten ausgesetzten Gipfelgrat zur Langen Wand.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Lange Wand",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/lange-wand"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Lucknerhaus – Lucknerhütte – Weg Salmhütte/Glorerhütte – Pfortscharte – Lange Wand",
+        "start": "Parkplatz Lucknerhaus",
+        "distance": 12.6,
+        "ascent": 1160,
+        "descent": null,
+        "total": 305,
+        "up": 150,
+        "down": 110,
+        "difficulty": "Mittel · langer ausgesetzter Gipfelgrat",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Lucknerhaus zu Fuß oder mit dem Bike zur Lucknerhütte. Auf dem Steig Richtung Stüdlhütte, dann rechts Richtung Salmhütte/Glorerhütte. Weiter zur Pfortscharte, kurz vor der Scharte den markierten Steig links verlassen und über eine einfache Flanke zum Gratrücken. Über den langen, fast waagrechten und ausgesetzten Grat zum Gipfel; Trittsicherheit und Schwindelfreiheit unbedingt erforderlich.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/lange-wand"
+      }
+    ]
+  },
+  "Roßhorn": {
+    "group": "Rieserfernergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz Patscher Alm über den Versorgungsweg und den Steig zur Barmer Hütte. Weiter Richtung Seebachalm und über eine seilversicherte Schlüsselstelle zur Roßhornscharte; von dort markiert zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Roßhorn",
+        "url": "https://3000er-osttirol.at/rieserfernergruppe-touren/rosshorn"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Patscher Alm – Barmer Hütte – Seebachalm – Roßhornscharte – Roßhorn",
+        "start": "Parkplatz Patscher Alm",
+        "distance": 23.2,
+        "ascent": 1520,
+        "descent": null,
+        "total": 435,
+        "up": 200,
+        "down": 170,
+        "difficulty": "Leicht laut Quelle · seilversicherte Schlüsselstelle",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Patscher Alm über den Versorgungsweg am Alpengasthof Patsch vorbei zur Talstation der Materialseilbahn und weiter Richtung Barmer Hütte. Kurz vor der Hütte dem Weg Richtung Großer Lenkstein/Seebachalm folgen. Über die steile Flanke zur felsigen, seilversicherten Schlüsselstelle, anschließend zur Roßhornscharte und über markierten Steig zum Gipfel.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/rieserfernergruppe-touren/rosshorn"
+      }
+    ]
   }
 };
 // 3000er-Kontrollverzeichnis: Gipfelstammdaten ohne erfundene Routendaten.
