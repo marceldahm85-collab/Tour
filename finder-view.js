@@ -2955,7 +2955,7 @@ var osttirolExistingKeep={
  "Ederplan":[0],"Finsterkarspitze":[0],"Golzentipp":[0],"Innerer Knorrkogel":[0],
  "Lasörling":[0],"Nussingkogel":[1],"Schleinitz":[0],"Regenstein":[0],
  "Zopetspitze":[0],"Vordere Kendlspitze":[0,1],
- "Muntanitz (Großer)":[0,1],"Umbalfälle (bis Ahrner Kopf)":[0,1],
+ "Muntanitz (Großer)":[0,1],
  "Rote Spitze":[0],"Toblacher Pfannhorn":[0],"Hochgrabe":[0],
  "Marchkinkele":[0],"Großer Leppleskofel":[0]
 };
@@ -3040,6 +3040,7 @@ var osttirolNewRoutes=[
  {summit:"Umbalfälle (bis Ahrner Kopf 3.051 m)",name:"NaturKraftWeg Umbalfälle – vollständige Rundtour ab Ströden",start:"Ströden",distance:6,ascent:257,descent:257,sourceMinutes:150,difficulty:"Leicht",sourceUrl:"https://www.osttirol.com/region-orte/alle-orte/lienz/wandern/detail/naturkraftweg-umbalfaelle"}
 ];
 osttirolNewRoutes.forEach(function(d){
+ if(d.name.indexOf("Stüdlgrat")>=0)return;
  var p=summitProfiles[d.summit];if(!p)return;
  var total=Math.max(d.sourceMinutes,osttirolSACMinutes(d.distance,d.ascent));
  p.routes=p.routes||[];
@@ -3070,6 +3071,35 @@ if(krist&&krist.routes&&krist.routes.length){
 }
 var stuedl=summitProfiles["Großglockner"];
 if(stuedl&&stuedl.routes){var sr=stuedl.routes.find(function(x){return x.name.indexOf("Stüdlgrat")>=0;});if(sr){sr.type="Hochtour · Kletterroute · vollständiger Hin- und Rückweg";sr.description="Anspruchsvolle hochalpine Kletterroute über den Stüdlgrat mit Gletscher- und Klettergelände. Nur für erfahrene, seiltechnisch versierte Alpinisten mit passender Ausrüstung und bei sicheren Verhältnissen; keine normale Wanderung.";}}
+// Kombitour: Kreuzwandspitze und Kristallspitze werden in beiden Gipfelprofilen
+// mit den höheren, quellenübergreifend abgestimmten Kennwerten geführt.
+["Kristallspitze","Kreuzwandspitze"].forEach(function(name){
+ var p=summitProfiles[name];if(!p)return;
+ var rt=(p.routes||[]).find(function(x){return x.name.indexOf(name)>=0;})||(p.routes||[])[0];
+ if(!rt)return;
+ rt.name="Kreuzwandspitze + Kristallspitze – Kombitour ab Teischnitzbach";
+ rt.start="Parkplatz Teischnitzbach";rt.distance=16;rt.ascent=1410;rt.total=osttirolSACMinutes(16,1410);
+ rt.descent=null;rt.difficulty="Alpin – schwer";rt.type="Hochtour · Kombitour mit zwei Gipfeln · Hin- und Rückweg";
+ rt.description="Gemeinsame, vollständige Rücktour über Kreuzwandspitze und Kristallspitze ab Parkplatz Teischnitzbach. Die beiden Einzelseiten beschreiben dieselbe Kombitour; bei den nur gering abweichenden Quellenwerten werden 16,0 km und 1.410 hm als höhere Werte verwendet. Die Gehzeit wird für die vollständige Fußstrecke nach SAC berechnet und auf 15 Minuten aufgerundet. Unmarkierter, ausgesetzter Grat mit Kletterstellen; nur für erfahrene Alpinisten.";
+ rt.source="3000er Osttirol – Kombitour Kreuzwandspitze/Kristallspitze";rt.url="https://3000er-osttirol.at/glocknergruppe-touren/kreuzwandspitze";rt.roundTripVerified=true;rt.timeBasis="SAC";
+ p.profileStatus="Vollständige Kombitour quellengeprüft · Gehzeit konservativ nach SAC";
+ p.sources=p.sources||[];p.sources.push({label:"Kristallspitze – GPS-Tourdokumentation",url:"https://3000er-osttirol.at/glocknergruppe-touren/kristallspitze"},{label:"Kreuzwandspitze – GPS-Tourdokumentation",url:"https://3000er-osttirol.at/glocknergruppe-touren/kreuzwandspitze"});
+});
+var highPrijakt=summitProfiles["Hoher Prijakt"];
+if(highPrijakt){
+ highPrijakt.routes=highPrijakt.routes||[];
+ highPrijakt.routes.push({name:"Niederer + Hoher Prijakt – vollständige Rundtour ab Leibnitzbachbrücke",start:"Leibnitzbachbrücke",distance:16.1,ascent:1390,descent:null,total:osttirolSACMinutes(16.1,1390),difficulty:"Alpin – mittel",type:"Rundtour · zwei Gipfel · Hin- und Rückweg",description:"Vollständige Rundtour ab Parkplatz Leibnitzbachbrücke. Der Abstieg vom Niederen Prijakt führt über den Normalweg und den Hohen Prijakt zum Barrenlesee und zur Hochschoberhütte zurück zum selben Parkplatz. Die Tour erreicht somit beide Prijakt-Gipfel; Gehzeit konservativ nach SAC für die gesamte Fußstrecke, ohne Pausen.",source:"3000er Osttirol – Niederer Prijakt",url:"https://3000er-osttirol.at/schobergruppe-touren/niederer-prijakt",roundTripVerified:true,timeBasis:"SAC"});
+ highPrijakt.profileStatus="Vollständige Rundtour mit Niederem Prijakt quellengeprüft";
+ highPrijakt.sources=highPrijakt.sources||[];highPrijakt.sources.push({label:"Niederer Prijakt – Rundtour über Hohen Prijakt",url:"https://3000er-osttirol.at/schobergruppe-touren/niederer-prijakt"});
+}
+var torlV=summitProfiles["Törlspitze (Venediger)"];
+if(torlV){
+ torlV.routes=torlV.routes||[];
+ torlV.routes.push({name:"Törlspitze (Venediger) – vollständige Fußtour ab Oberhausalm",start:"Parkplatz Oberhaus",distance:25.6,ascent:1280,descent:null,total:osttirolSACMinutes(25.6,1280),difficulty:"Alpin – schwer",type:"Hin- und Rückweg · vollständige Fußtour",description:"Vollständige Rücktour ab Parkplatz Oberhausalm über Jagdhausalm, Schwarzachtal, Törler Kreuz und Schwarzes Törl. Die optionale Bike-Zufahrt der Quelle wird für diese App-Fassung vollständig zu Fuß gerechnet; Gehzeit konservativ nach SAC und auf 15 Minuten aufgerundet.",source:"3000er Osttirol – Törlspitze",url:"https://3000er-osttirol.at/venedigergruppe-touren/toerlspitze",roundTripVerified:true,timeBasis:"SAC"});
+ torlV.profileStatus="Vollständige Rücktour quellengeprüft";
+ torlV.sources=torlV.sources||[];torlV.sources.push({label:"Törlspitze 3.052 m – Venedigergruppe",url:"https://3000er-osttirol.at/venedigergruppe-touren/toerlspitze"});
+}
+
 Object.keys(summitProfiles).forEach(function(name){
  if(!osttirolNames.has(name))return;
  var p=summitProfiles[name];p.routes=(p.routes||[]).filter(function(rt){return rt.roundTripVerified===true&&rt.distance!=null&&rt.ascent!=null&&rt.total!=null;});
