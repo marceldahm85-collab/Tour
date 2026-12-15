@@ -5173,14 +5173,14 @@ var finderStartCoordinates={
  "Erlsbach":{lat:46.91686,lng:12.25661,source:"OpenStreetMap / Mapcarta"},
  "Parkplatz Dorfertal":{lat:47.022220,lng:12.638350,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/stuedlhuette-uebers-teischnitztal/807598316/"},
  "Parkplatz Blosbrücke":{lat:46.918360,lng:12.508750,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/mountainbike/osttirol/zwenewaldweg-nr.-108/807598455/"},
- "Bergstation Goldriedbahn":{lat:46.988172,lng:12.580483,source:"Deine-Berge.de",url:"https://www.deine-berge.de/POI/Seil-Bergbahn/Oesterreich/Granatspitzgruppe/Hoehe-2155m/9416/Goldried.html"}
+ "Bergstation Goldriedbahn":{lat:46.988172,lng:12.580483,source:"Deine-Berge.de",url:"https://www.deine-berge.de/POI/Seil-Bergbahn/Oesterreich/Granatspitzgruppe/Hoehe-2155m/9416/Goldried.html"},
  "Eisseehütte":{lat:47.055631,lng:12.378897,source:"Hutsearch",url:"https://hutsearch.de/huetten/eisseehuette/"},
  "Äußere Steiner Alm":{lat:47.03044,lng:12.54911,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W152612782"},
  "Parkplatz Lasörlinghütte":{lat:46.99733,lng:12.422951,source:"Deine-Berge.de – Parkplatz Rain / Niedermauern",url:"https://www.deine-berge.de/POI/Parkplatz/Oesterreich/Venedigergruppe/Hoehe-1148m/96/Rain.html"},
  "Bergstation Brunnalmbahn":{lat:46.89989,lng:12.35642,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W61885847"},
  "Freizeitzentrum Kartitsch":{lat:46.724929,lng:12.499008,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/cima-frugnoni-von-kartitsch-ueber-oberstansersattel/14549974/"},
  "Parkplatz Teischnitzbach":{lat:47.030779,lng:12.637357,source:"Deine-Berge.de – Parkplatz Teischnitzbach"},
- "Parkplatz kurz vor Lucknerhaus":{lat:47.018340,lng:12.688050,source:"Outdooractive – Parkplatz in der letzten Kurve vor dem Lucknerhaus"}
+ "Parkplatz kurz vor Lucknerhaus":{lat:47.018340,lng:12.688050,source:"Outdooractive – Parkplatz in der letzten Kurve vor dem Lucknerhaus"},
  "Parkplatz Marin":{lat:47.019250,lng:12.439510,source:"Outdooractive – Parkplatz Marin",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/wanderung-zur-gottschaunalm-1.946m-ueber-forstweg/807598518/"},
 };
 var mode="summits",regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"],sort="height";
