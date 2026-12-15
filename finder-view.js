@@ -4397,6 +4397,118 @@ var summitProfiles={
         "url": "https://3000er-osttirol.at/venedigergruppe-touren/suedlicher-happ"
       }
     ]
+  },
+  "Rotenmannspitze": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Der Normalanstieg führt von der Oberhausalm über die untere Seebachalm zum Rotenmanntörl. Von dort wird der Gipfel über die unmarkierte Nordseite erreicht.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Rotenmannspitze",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/rotenmannspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Oberhausalm – untere Seebachalm – Rotenmanntörl – Rotenmannspitze",
+        "start": "Parkplatz Oberhausalm",
+        "distance": 14.8,
+        "ascent": 1310,
+        "descent": null,
+        "total": 390,
+        "up": 210,
+        "down": 150,
+        "difficulty": "Leicht laut Quelle · unmarkierter Gipfelanstieg",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Von der Oberhausalm mit dem Bike zur unteren Seebachalm. Über markierten Steig durch Zirbenwald und Almgelände zum Rotenmanntörl. Von dort auf der Nordseite über eine kurze seilversicherte Stelle, anschließend weglos zum nahen Gipfel. Der Zustieg bis zum Törl ist markiert; die Gipfelflanke nicht.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/rotenmannspitze"
+      }
+    ]
+  },
+  "Wildenkogel": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Der Normalanstieg führt vom Matreier Tauernhaus über Innergschlöss und Löbbensee zur Wildenkogelscharte und über markierte Blockpassagen zum Gipfel. Eine anspruchsvollere Variante führt über den Grat mit Kletterstellen II.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Wildenkogel",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/wildenkogel"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Matreier Tauernhaus – Innergschlöss – Löbbensee – Wildenkogelscharte – Wildenkogel",
+        "start": "Parkplatz Matreier Tauernhaus",
+        "distance": 12.6,
+        "ascent": 1490,
+        "descent": null,
+        "total": 460,
+        "up": 265,
+        "down": 195,
+        "difficulty": "Mittel · steiler hochalpiner Zustieg",
+        "type": "Hin- und Rückweg · zwei Gipfelvarianten",
+        "description": "Vom Matreier Tauernhaus über Innergschlöss und den Tauernbach, steil durch den Wald zum Lackenboden und weiter zum Löbbensee. Über die steinübersäte Flanke und Schneefelder zur Wildenkogelscharte. Der leichteste Gipfelanstieg folgt den rot-weißen Markierungen über Blockwerk zum Gipfelgrat. Die alternative direkte Gratvariante enthält Kletterstellen bis II.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/wildenkogel"
+      }
+    ]
+  },
+  "Wunwand": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz Bodenalm über das Wuneck zum Venediger Höhenweg. Danach weglos durch steile Rinnen und über Rasenhänge zum Gipfelgrat und Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Wunwand",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/wunwand"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Bodenalm – Wuneck – Venediger Höhenweg – Rinnen – Wunwand",
+        "start": "Parkplatz Bodenalm",
+        "distance": 15.6,
+        "ascent": 1380,
+        "descent": null,
+        "total": 315,
+        "up": 145,
+        "down": 105,
+        "difficulty": "Mittel · weglos, steile Rinnen",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Mit dem Bike vom Parkplatz Bodenalm bis zum Wuneck (2.200 m). Über ein unmarkiertes Steiglein zu den Lawinenverbauungen und zum Venediger Höhenweg. Diesem kurz abwärts folgen, dann weglos durch zwei steile Rinnen und über Rasenhänge zur Scharte und unterhalb der Gratkante zum Vorgipfel und Gipfel. Lockermaterial und Abrutschgefahr bei Nässe beachten.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/wunwand"
+      }
+    ]
+  },
+  "Sailkopf": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Die markierte Route führt vom Parkplatz Marin über Schmiedler Alm und Stuhler Alm durch das Niltal zur Bonn-Matreier-Hütte und weiter über einen steilen Schuttanstieg und eine seilversicherte Passage zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Sailkopf",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/sailkopf"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Marin – Schmiedler Alm – Stuhler Alm – Niltal – Bonn-Matreier-Hütte – Sailkopf",
+        "start": "Parkplatz Marin in Obermauern",
+        "distance": 22,
+        "ascent": 1810,
+        "descent": null,
+        "total": 385,
+        "up": 160,
+        "down": 115,
+        "difficulty": "Leicht laut Quelle · seilversicherte Gipfelpassage",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Marin über die Forststraße zur Schmiedler Alm und Stuhler Alm (Bike-Zufahrt laut Quelle möglich). Weiter durch das Niltal zur Bonn-Matreier-Hütte. Nördlich der Hütte durch das steinige Kar und in Kehren über sandigen Schutt steil zum Gipfel. Die felsige Schlussstelle ist mit Stahlseilen gesichert; Trittsicherheit erforderlich.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/sailkopf"
+      }
+    ]
   }
 };
 // 3000er-Kontrollverzeichnis: Gipfelstammdaten ohne erfundene Routendaten.
