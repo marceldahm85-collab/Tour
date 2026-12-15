@@ -5158,7 +5158,8 @@ var finderStartCoordinates={
  "Hinterbichl / Johannishütte":[{lat:47.024143,lng:12.332055,label:"Wanderparkplatz Hinterbichl",source:"Stellplatzführer",url:"https://www.stellplatzfuehrer.de/plaetze/listen/alle/33918-wanderparkplatz-johannishuette-defreggerhaus"},{lat:47.06000,lng:12.334444,label:"Johannishütte",source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/huetten/0572.php"}],
  "Bodenalm / Hinterbichl":[{lat:47.024143,lng:12.332055,label:"Parkplatz Hinterbichl",source:"Stellplatzführer",url:"https://www.stellplatzfuehrer.de/plaetze/listen/alle/33918-wanderparkplatz-johannishuette-defreggerhaus"}],
  "Zettersfeld / Steinermandl":[{lat:46.891181,lng:12.74985,label:"Steinermandl",source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=18785&TourTypID=1"},{lat:46.863370,lng:12.790920,label:"Parkplatz Zettersfeldbahn",source:"Outdooractive",url:"https://www.outdooractive.com/en/route/hiking-trail/osttirol/steinermandl-via-rotmannalm/807598223/"}],
- "Jochalm / Wurzenalm":[{lat:46.6714049,lng:13.1596270,label:"Parkplatz Jochalm",source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=29841&TourTypID=1"}] "Kapelle Oberalkus":{lat:46.87905,lng:12.69421,source:"OpenStreetMap / Mapcarta"},
+ "Jochalm / Wurzenalm":[{lat:46.6714049,lng:13.1596270,label:"Parkplatz Jochalm",source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=29841&TourTypID=1"}],
+ "Kapelle Oberalkus":{lat:46.87905,lng:12.69421,source:"OpenStreetMap / Mapcarta"},
  "Parkplatz Bodenalm":{lat:47.02244,lng:12.39922,source:"OpenStreetMap / Mapcarta"},
  "Sudetendeutsche Hütte":{lat:47.049167,lng:12.576111,source:"Österreichischer Alpenverein"},
  "Parkplatz Gruben":{lat:47.0455458065,lng:12.5150638818,source:"Alpintouren.com",url:"https://www.alpintouren.com/de/touren/klettersteig/tourbeschreibung/tourdaten_25275.html"},
@@ -5168,9 +5169,9 @@ var finderStartCoordinates={
  "Parkplatz Patscher Alm":{lat:46.92909,lng:12.225914,source:"BEV/TIRIS über Ortsverzeichnis",url:"https://de.wikipedia.org/wiki/Patscher_Alm_(St._Jakob_in_Defereggen)"},
  "Matreier Tauernhaus":{lat:47.11821,lng:12.49849,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/W4698732"},
  "Neue Sajathütte":{lat:47.037983,lng:12.353433,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/huetten-en/1276.php"},
- "Mooseralm":{lat:46.89229,lng:12.36699,source:"Outdooractive"}
+ "Mooseralm":{lat:46.89229,lng:12.36699,source:"Outdooractive"},
  "Erlsbach":{lat:46.91686,lng:12.25661,source:"OpenStreetMap / Mapcarta"},
- "Parkplatz Dorfertal":{lat:47.022220,lng:12.638350,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/stuedlhuette-uebers-teischnitztal/807598316/"}
+ "Parkplatz Dorfertal":{lat:47.022220,lng:12.638350,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/stuedlhuette-uebers-teischnitztal/807598316/"},
  "Parkplatz Blosbrücke":{lat:46.918360,lng:12.508750,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/mountainbike/osttirol/zwenewaldweg-nr.-108/807598455/"},
  "Bergstation Goldriedbahn":{lat:46.988172,lng:12.580483,source:"Deine-Berge.de",url:"https://www.deine-berge.de/POI/Seil-Bergbahn/Oesterreich/Granatspitzgruppe/Hoehe-2155m/9416/Goldried.html"}
  "Eisseehütte":{lat:47.055631,lng:12.378897,source:"Hutsearch",url:"https://hutsearch.de/huetten/eisseehuette/"},
