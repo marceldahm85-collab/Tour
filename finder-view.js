@@ -5437,7 +5437,7 @@ var summitProfiles={
   "Rotes Kinkele/Ginggele": {
     "group": "Villgrater Berge",
     "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; offizielle Tourenroute als Orientierung",
-    "description": "Der Kandidat bleibt als solcher markiert. Die offizielle Gipfeltour führt vom Ortszentrum Innervillgraten über Einetbach, Taletalmen und Schmidhofalm zu den Remesseen und über einen sehr steilen Wiesenpfad zum Gipfel.",
+    "description": "Der Kandidat bleibt als solcher markiert. Die offizielle Gipfeltour führt vom Ortszentrum Innervillgraten über Einetbach, Taletalmen und Schmidhofalm zu den Remesseen und über einen sehr steilen Wiesenpfad zum Gipfel. Hinweis zur Quelle: Die Tourenseite nennt 2.730 m als höchsten Punkt, während der Gipfel im Titel mit 2.763 m angegeben ist; der exakte Endpunkt ist deshalb nicht eindeutig.",
     "sources": [
       {
         "label": "Osttirol Tourismus – Rotes Kinkele/Ginggele",
