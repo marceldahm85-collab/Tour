@@ -5070,7 +5070,7 @@ var kkreuzV=summitProfiles["Kreuzspitze (Venediger)"];
  p.routes.push({name:"Kreuzspitze + Tulpspitze – vollständige Rundtour ab Parkplatz Dorfertal",start:"Parkplatz Dorfertal",distance:23.6,ascent:1880,descent:1880,total:osttirolSACMinutes(23.6,1880),difficulty:"Alpin – mittel",type:"Hochtour · zwei Gipfel · Hin- und Rückweg",description:"Vollständige Rücktour ab Parkplatz Dorfertal über die Kreuzspitze (3.155 m laut GPS-Tourdokumentation) und die Tulpspitze. Die optionale Bike-Zufahrt zur Johannishütte wird für diese App-Fassung vollständig zu Fuß gerechnet. Der Rückweg erfolgt auf demselben Weg zum Parkplatz. Der Höhenunterschied zur separat geführten Kreuzspitze mit 3.164 m bleibt als Quellenabweichung erhalten; die beiden Bestandseinträge werden nicht zusammengeführt.",source:"3000er Osttirol – Kreuzspitze/Tulpspitze",url:"https://3000er-osttirol.at/venedigergruppe-touren/kreuzspitze-tulpsitze",roundTripVerified:true,timeBasis:"SAC"});
  p.profileStatus="Vollständige Rundtour quellengeprüft · Höhenangabe der Quelle 3.155 m";
  p.sources=p.sources||[];p.sources.push({label:"Kreuzspitze/Tulpspitze – GPS-Tourdokumentation",url:"https://3000er-osttirol.at/venedigergruppe-touren/kreuzspitze-tulpsitze"});
-}
+});
 var eichham=summitProfiles["Niederer Eichham"];
 var sail=summitProfiles["Sailkopf"];
 if(eichham&&sail&&eichham.routes&&eichham.routes.length){
