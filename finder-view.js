@@ -5433,6 +5433,146 @@ var summitProfiles={
         "url": "https://3000er-osttirol.at/glocknergruppe-touren/zollspitze"
       }
     ]
+  },
+  "Rotes Kinkele/Ginggele": {
+    "group": "Villgrater Berge",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; offizielle Tourenroute als Orientierung",
+    "description": "Der Kandidat bleibt als solcher markiert. Die offizielle Gipfeltour führt vom Ortszentrum Innervillgraten über Einetbach, Taletalmen und Schmidhofalm zu den Remesseen und über einen sehr steilen Wiesenpfad zum Gipfel.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Rotes Kinkele/Ginggele",
+        "url": "https://www.osttirol.com/region-orte/alle-orte/lienz/wandern/detail/wanderung-rotes-kinkele-2763m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Innervillgraten – Einetbach – Taletalmen – Schmidhofalm – Remesseen – Rotes Kinkele",
+        "start": "Dorfzentrum Innervillgraten",
+        "distance": 13,
+        "ascent": 1360,
+        "descent": 1340,
+        "total": 360,
+        "up": 210,
+        "down": 150,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg",
+        "description": "Von der Ortsmitte auf Weg 327 am Einetbach entlang, vorbei an den Taletalmen zur Schmidhofalm. Etwa 600 m taleinwärts beim großen Stein links auf Pfad 18 abzweigen und über einen steilen Wiesenpfad zu Weg 1 nahe den Remesseen aufsteigen. Weg 1 sehr steil zum Gipfel. Ab den Remesseen laut Quelle nur für Geübte empfohlen.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/region-orte/alle-orte/lienz/wandern/detail/wanderung-rotes-kinkele-2763m"
+      }
+    ]
+  },
+  "Thurntaler": {
+    "group": "Villgrater Berge",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; offizielle Tourenroute als Orientierung",
+    "description": "Der Kandidat bleibt als solcher markiert. Die offizielle Gipfeltour startet an der Talstation Sillian und führt über Sillianberg, Stalpen und Alpeggele durch Wald und Almwiesen zum Thurntaler.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Thurntaler",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/thurntaler-2400"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Sillian Talstation – Sillianberg – Stalpen – Alpeggele – Thurntaler",
+        "start": "Talstation Hochpustertal, Sillian",
+        "distance": 14,
+        "ascent": 1330,
+        "descent": 1330,
+        "total": 420,
+        "up": 240,
+        "down": 180,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg",
+        "description": "Von der Talstation Sillian über den Sillianberg zu den Bauernhöfen Stalpen. Auf Weg 7 leicht ansteigend durch Fichten- und Lärchenwald zum Alpeggele und weiter über Almwiesen zum Gipfel des Thurntalers. Die Quelle nennt 14 km, 1.330 hm im Auf- und Abstieg und 7 Stunden Gesamtgehzeit.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/thurntaler-2400"
+      }
+    ]
+  },
+  "Wetterkreuz": {
+    "group": "Deferegger Alpen",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; offizielle Tourenroute als Orientierung",
+    "description": "Der Kandidat bleibt als solcher markiert. Die offizielle Gipfeltour führt von der Neuen Mittelschule St. Jakob über einen steilen Waldsteig zum Wetterkreuz am Nordostrücken der Langschneid.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Wetterkreuz",
+        "url": "https://www.osttirol.com/region-orte/alle-orte/lienz/wandern/detail/wanderung-zum-wetterkreuz-2229m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "St. Jakob – Neue Mittelschule – steiler Waldsteig – Wetterkreuz",
+        "start": "Neue Mittelschule St. Jakob in Defereggen",
+        "distance": 6,
+        "ascent": 820,
+        "descent": 830,
+        "total": 330,
+        "up": 180,
+        "down": 150,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg",
+        "description": "Von der Neuen Mittelschule St. Jakob zur Wegkreuzung mit Wegweisern und über einen steilen, anstrengenden Steig durch den Wald hinauf zum Wetterkreuz am Nordostrücken der Langschneid. Der Gipfel bietet einen Tiefblick auf St. Jakob.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/region-orte/alle-orte/lienz/wandern/detail/wanderung-zum-wetterkreuz-2229m"
+      }
+    ]
+  },
+  "Lavanter Kolm": {
+    "group": "Lienzer Dolomiten",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; offizielle Tourenroute als Orientierung",
+    "description": "Der Kandidat bleibt als solcher markiert. Die offizielle Wanderroute führt vom Kreithof über Lavantaltalp und Kolmsteig zum Lavanter Kolm.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Lavanter Kolm",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/lavanter-kolm"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Kreithof – Lavantaltalp – Kolmsteig – Lavanter Kolm",
+        "start": "Parkplatz Landgasthof Kreithof",
+        "distance": 9.4,
+        "ascent": 900,
+        "descent": 890,
+        "total": 300,
+        "up": 180,
+        "down": 120,
+        "difficulty": "Mittel",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Kreithof der Straße eine Kehre folgen. Nach der ersten Kehre links Richtung Süden abzweigen. Über einen schmalen Steig über die Lavantaltalp und weiter über den Kolmsteig bis zum Lavanter Kolm.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/lavanter-kolm"
+      }
+    ]
+  },
+  "Hochspitz": {
+    "group": "Karnischer Hauptkamm",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; offizielle Tourenroute als Orientierung",
+    "description": "Der Kandidat bleibt als solcher markiert. Die offizielle Gipfeltour startet bei den Soldhäusern in Untertilliach/Winkl und führt durch das Winklertal zur Hochspitzsenke; der Gipfelanstieg erfolgt von italienischer Seite über eine steile Südflanke.",
+    "sources": [
+      {
+        "label": "Osttirol Tourismus – Hochspitz",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-hochspitz-2581-m"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Soldhäuser – Winklertal – Hochspitzsenke – Südflanke – Hochspitz",
+        "start": "Soldhäuser Untertilliach/Winkl",
+        "distance": 8.8,
+        "ascent": 1350,
+        "descent": null,
+        "total": 420,
+        "up": 240,
+        "down": 180,
+        "difficulty": "Schwer",
+        "type": "Hin- und Rückweg · Gipfelanstieg von italienischer Seite",
+        "description": "Vom Talschluss im Winklertal serpentinenartig hinauf zur Hochspitzsenke. Bis dorthin ist der Anstieg mittelschwierig. Den Gipfel erreicht man von italienischer Seite über die steile Südflanke. Trittsicherheit und Schwindelfreiheit sind erforderlich. Die Quelle nennt keine Abstiegshöhenmeter; das Feld bleibt offen.",
+        "source": "Osttirol Tourismus",
+        "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-hochspitz-2581-m"
+      }
+    ]
   }
 };
 // 3000er-Kontrollverzeichnis: Gipfelstammdaten ohne erfundene Routendaten.
