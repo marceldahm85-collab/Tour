@@ -2971,6 +2971,7 @@ var osttirolExistingOverrides={
  "Degenhorn (Großes)":{0:{start:"Parkplatz Volkzeiner Hütte"},1:{start:"Bergstation Brunnalmbahn"}},
  "Hochschober":{0:{start:"Leibnitzbachbrücke"}},
  "Cima Frugnoni":{0:{start:"Freizeitzentrum Kartitsch"}},
+ "Innerer Knorrkogel":{0:{start:"Parkplatz Gruben"}},
  "Lasörling":{0:{start:"Parkplatz Lasörlinghütte"}},
  "Nussingkogel":{0:{start:"Äußere Steiner Alm",descent:1161,total:390,roundTripVerified:true}},
  "Zopetspitze":{0:{start:"Eisseehütte"}},
@@ -3159,6 +3160,7 @@ var finderStartCoordinates={
  "Parkplatz Lasörlinghütte":{lat:46.99733,lng:12.422951,source:"Deine-Berge.de – Parkplatz Rain / Niedermauern",url:"https://www.deine-berge.de/POI/Parkplatz/Oesterreich/Venedigergruppe/Hoehe-1148m/96/Rain.html"},
  "Bergstation Brunnalmbahn":{lat:46.89989,lng:12.35642,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W61885847"},
  "Freizeitzentrum Kartitsch":{lat:46.724929,lng:12.499008,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/bergtour/karnischer-hauptkamm/cima-frugnoni-von-kartitsch-ueber-oberstansersattel/14549974/"},
+ "Parkplatz Teischnitzbach":{lat:47.030779,lng:12.637357,source:"Deine-Berge.de – Parkplatz Teischnitzbach"},
 };
 var mode="summits",regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"],sort="height";
 var finderMap=null,finderMarkers=null,mapExpanded=true,mapLoadPromise=null,finderMapHasAutoFitted=false;
