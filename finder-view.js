@@ -3653,17 +3653,17 @@ var summitProfiles={
   },
   "Steinrastl": {
     "group": "Villgrater Berge",
-    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Tourenroute als Orientierung",
-    "description": "Der Gipfeleintrag bleibt als Kandidat gekennzeichnet. Die offizielle Wanderroute führt von Bergen über Flatsch und Schwarzmoos über Forstweg und Bergwiesen zum flachen Gipfelrücken.",
+    "profileStatus": "Kandidat – Gipfelstatus im Finder noch nicht freigegeben; Quelle beschreibt eine Skitour, keine Sommerwanderung",
+    "description": "Für diesen Kandidateneintrag liegt in der verwendeten Quelle nur eine Skitourenbeschreibung vor. Sie wird ausdrücklich nicht als Sommerwanderroute empfohlen oder dargestellt. Eine eigenständige Sommerroute ist derzeit nicht hinterlegt.",
     "sources": [
       {
-        "label": "Osttirol Tourismus – Steinrastl",
-        "url": null
+        "label": "Osttirol Tourismus – Steinrastl (Skitour)",
+        "url": "https://www.osttirol.com/aktiv-outdoor/skitouren/detail/skitour-steinrastl"
       }
     ],
     "routes": [
       {
-        "name": "Bergen (Bachhäusl) – Flatsch – Schwarzmoos – Steinrastl",
+        "name": "Bergen – Flatsch – Schwarzmoos – Steinrastl (Skitour, keine Sommerwanderung)",
         "start": "Bergen (Bachhäusl)",
         "distance": 6.5,
         "ascent": 710,
@@ -3672,10 +3672,10 @@ var summitProfiles={
         "up": 150,
         "down": 120,
         "difficulty": "Leicht",
-        "type": "Hin- und Rückweg",
-        "description": "Vom Bachhäusl über Flatsch auf Forstweg in Serpentinen zu den Bergwiesen. Ab Schwarzmoos steiler und geradliniger an mehreren Hütten vorbei zum flachen, windoffenen Gipfelrücken.",
+        "type": "Skitour · nicht als Sommerroute verwenden",
+        "description": "Die Quelle beschreibt diese Linie als Skitour. Sie ist daher keine bestätigte Sommerwanderroute und darf nicht als solche für eine Wanderplanung verwendet werden.",
         "source": "Osttirol Tourismus",
-        "url": null
+        "url": "https://www.osttirol.com/aktiv-outdoor/skitouren/detail/skitour-steinrastl"
       }
     ]
   },
@@ -4843,6 +4843,34 @@ var summitProfiles={
         "description": "Vom Parkplatz Patscher Alm über den Versorgungsweg am Alpengasthof Patsch vorbei zur Talstation der Materialseilbahn und weiter Richtung Barmer Hütte. Kurz vor der Hütte dem Weg Richtung Großer Lenkstein/Seebachalm folgen. Über die steile Flanke zur felsigen, seilversicherten Schlüsselstelle, anschließend zur Roßhornscharte und über markierten Steig zum Gipfel.",
         "source": "3000er Osttirol",
         "url": "https://3000er-osttirol.at/rieserfernergruppe-touren/rosshorn"
+      }
+    ]
+  },
+  "Großglockner": {
+    "group": "Glocknergruppe",
+    "profileStatus": "Dokumentierte hochalpine Kletterroute · Stüdlgrat",
+    "description": "Die dokumentierte Variante führt von der Stüdlhütte über das Teischnitzkees auf den Stüdlgrat und über den Gipfel zur Adlersruhe. Der Abstieg erfolgt über Glocknerscharte, Kleinglockner, Glocknerleitl und Ködnitzkees zurück zum Lucknerhaus. Schwierige Kletterstellen bis III; Gletscher- und Seilsicherungsausrüstung erforderlich.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Großglockner Stüdlgrat",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/stuedlgrat"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Stüdlhütte – Teischnitzkees – Stüdlgrat – Großglockner – Adlersruhe – Ködnitzkees – Lucknerhaus",
+        "start": "Stüdlhütte (Zustieg ab Lucknerhaus über Lucknerhütte)",
+        "distance": 12.6,
+        "ascent": 1000,
+        "descent": null,
+        "total": 580,
+        "up": 330,
+        "down": 250,
+        "difficulty": "Schwer · Kletterstellen bis UIAA III, Gletscher",
+        "type": "Hochtour · Stüdlgrat im Aufstieg, Normalweg im Abstieg",
+        "description": "Von der Stüdlhütte über den sandigen Rücken unter die Schere und zum Teischnitzkees. Je nach Verhältnissen mit Steigeisen und Seil über den Gletscher zum Einstieg. Über Geröll zum Stüdlgrat und gesichert an Bohrhaken und Eisenstiften über ausgesetzte Kletterpassagen bis III zum Gipfel. Abstieg über Glocknerscharte, Kleinglockner und Glocknerleitl zur Adlersruhe, dann über den versicherten Steig und Ködnitzkees zurück zur Lucknerhütte und zum Lucknerhaus. Diese Tour setzt umfassende Hochtouren- und Klettererfahrung voraus.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/stuedlgrat"
       }
     ]
   }
