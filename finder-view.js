@@ -3022,13 +3022,16 @@ var osttirolNewRoutes=[
  {summit:"Vordere Kendlspitze",name:"Vordere Kendlspitze – vollständige Fußtour ab Großdorf",start:"Parkplatz Großdorf Gondelbahn",distance:22,ascent:1740,sourceMinutes:380,difficulty:"Alpin – schwer",sourceUrl:"https://3000er-osttirol.at/granatspitzgruppe-touren/vordere-kendlspitze"},
  {summit:"Vorderer Seekopf",name:"Seeköpfe – gemeinsame vollständige Fußtour ab Bodenalm",start:"Parkplatz Bodenalm",distance:21.8,ascent:1580,sourceMinutes:420,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/seekoepfe"},
  {summit:"Hinterer Seekopf",name:"Seeköpfe – gemeinsame vollständige Fußtour ab Bodenalm",start:"Parkplatz Bodenalm",distance:21.8,ascent:1580,sourceMinutes:420,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/venedigergruppe-touren/seekoepfe"},
- {summit:"Zollspitze",name:"Zollspitze – vollständige Fußtour ab Teischnitzbach",start:"Parkplatz Teischnitzbach",distance:18.6,ascent:1390,sourceMinutes:340,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/zollspitze"}
+ {summit:"Zollspitze",name:"Zollspitze – vollständige Fußtour ab Teischnitzbach",start:"Parkplatz Teischnitzbach",distance:18.6,ascent:1390,sourceMinutes:340,difficulty:"Alpin – leicht",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/zollspitze"},
+ {summit:"Kristallspitze",name:"Kristallspitze – vollständige Fußtour ab Teischnitzbach",start:"Parkplatz Teischnitzbach",distance:16,ascent:1385,sourceMinutes:320,difficulty:"Alpin – mittel",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/kristallspitze"},
+ {summit:"Kreuzwandspitze",name:"Kreuzwandspitze – vollständige Fußtour ab Teischnitzbach",start:"Parkplatz Teischnitzbach",distance:15.8,ascent:1410,sourceMinutes:320,difficulty:"Alpin – schwer",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/kreuzwandspitze"},
+ {summit:"Großglockner",name:"Großglockner – Stüdlgrat (Kletterroute) ab Lucknerhaus",start:"Lucknerhaus",distance:12.6,ascent:1000,sourceMinutes:580,difficulty:"Alpin – sehr schwer",sourceUrl:"https://3000er-osttirol.at/glocknergruppe-touren/stuedlgrat"}
 ];
 osttirolNewRoutes.forEach(function(d){
  var p=summitProfiles[d.summit];if(!p)return;
  var total=Math.max(d.sourceMinutes,osttirolSACMinutes(d.distance,d.ascent));
  p.routes=p.routes||[];
- p.routes.push({name:d.name,start:d.start,distance:d.distance,ascent:d.ascent,descent:null,total:total,difficulty:d.difficulty,type:"Hochtour · vollständiger Hin- und Rückweg zu Fuß",description:"Vollständige Rücktour ab dem angegebenen Ausgangspunkt. Gehzeit konservativ für die gesamte Fußstrecke nach der auf der Quelle erläuterten SAC-Methode berechnet und auf 15 Minuten aufgerundet; ohne Pausen. Die Quelle weist optionale E-Bike-Abschnitte aus, die hier vollständig zu Fuß angesetzt sind. Nur für trainierte, hochalpin erfahrene Bergsteiger; Markierungen, Kletterstellen und aktuelle Bedingungen vor Ort beachten.",source:"3000er Osttirol – GPS-Tourdokumentation",url:d.sourceUrl,roundTripVerified:true,timeBasis:"SAC"});
+ p.routes.push({name:d.name,start:d.start,distance:d.distance,ascent:d.ascent,descent:null,total:total,difficulty:d.difficulty,type:"Hochtour · vollständiger Hin- und Rückweg zu Fuß",description:"Vollständige Rücktour ab dem angegebenen Ausgangspunkt. Gehzeit konservativ für die gesamte Fußstrecke nach der auf der Quelle erläuterten SAC-Methode berechnet und auf 15 Minuten aufgerundet; ohne Pausen. Nur für trainierte, hochalpin erfahrene Bergsteiger; Markierungen, Kletterstellen und aktuelle Bedingungen vor Ort beachten.",source:"3000er Osttirol – GPS-Tourdokumentation",url:d.sourceUrl,roundTripVerified:true,timeBasis:"SAC"});
  p.profileStatus="Vollständige Rücktour quellengeprüft · Gehzeit konservativ nach SAC";
  p.sources=p.sources||[];if(!p.sources.some(function(x){return x.url===d.sourceUrl;}))p.sources.push({label:"3000er Osttirol – GPS-Tourdokumentation",url:d.sourceUrl});
 });
@@ -3102,17 +3105,19 @@ var finderStartCoordinates={
  "Hinterbichl / Johannishütte":[{lat:47.024143,lng:12.332055,label:"Wanderparkplatz Hinterbichl",source:"Stellplatzführer",url:"https://www.stellplatzfuehrer.de/plaetze/listen/alle/33918-wanderparkplatz-johannishuette-defreggerhaus"},{lat:47.06000,lng:12.334444,label:"Johannishütte",source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/huetten/0572.php"}],
  "Bodenalm / Hinterbichl":[{lat:47.024143,lng:12.332055,label:"Parkplatz Hinterbichl",source:"Stellplatzführer",url:"https://www.stellplatzfuehrer.de/plaetze/listen/alle/33918-wanderparkplatz-johannishuette-defreggerhaus"}],
  "Zettersfeld / Steinermandl":[{lat:46.891181,lng:12.74985,label:"Steinermandl",source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=18785&TourTypID=1"},{lat:46.863370,lng:12.790920,label:"Parkplatz Zettersfeldbahn",source:"Outdooractive",url:"https://www.outdooractive.com/en/route/hiking-trail/osttirol/steinermandl-via-rotmannalm/807598223/"}],
- "Jochalm / Wurzenalm":[{lat:46.6714049,lng:13.1596270,label:"Parkplatz Jochalm",source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=29841&TourTypID=1"}] "Kapelle Oberalkus":{lat:46.87905,lng:12.69421,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W148227536"},
- "Parkplatz Bodenalm":{lat:47.02244,lng:12.39922,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/N1439463500"},
- "Sudetendeutsche Hütte":{lat:47.049167,lng:12.576111,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/huetten/0641.php"},
+ "Jochalm / Wurzenalm":[{lat:46.6714049,lng:13.1596270,label:"Parkplatz Jochalm",source:"Alpintouren.com",url:"https://www.alpintouren.com/AT2006/index.asp?CT=DETAIL&DetailTypID=1&LID=1&TourID=29841&TourTypID=1"}] "Kapelle Oberalkus":{lat:46.87905,lng:12.69421,source:"OpenStreetMap / Mapcarta"},
+ "Parkplatz Bodenalm":{lat:47.02244,lng:12.39922,source:"OpenStreetMap / Mapcarta"},
+ "Sudetendeutsche Hütte":{lat:47.049167,lng:12.576111,source:"Österreichischer Alpenverein"},
  "Parkplatz Gruben":{lat:47.0455458065,lng:12.5150638818,source:"Alpintouren.com",url:"https://www.alpintouren.com/de/touren/klettersteig/tourbeschreibung/tourdaten_25275.html"},
- "Parkplatz Großdorf Gondelbahn":{lat:46.996383,lng:12.453673,source:"Rodelwelten / Parkplatz Großdorf",url:"https://www.rodelwelten.com/rodelbahnen/detail/grossglockner-resort-kals"},
- "Parkplatz Volkzeiner Hütte":{lat:46.8709664801,lng:12.434592247,source:"Alpintouren.com",url:"https://www.alpintouren.com/de/touren/wandern/tourbeschreibung/tourdaten_31371.html"},
- "Parkplatz Oberhaus":{lat:46.9442,lng:12.21981,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/de/W85135244"},
+ "Parkplatz Großdorf Gondelbahn":{lat:46.996383,lng:12.453673,source:"Rodelwelten / Parkplatz Großdorf"},
+ "Parkplatz Volkzeiner Hütte":{lat:46.8709664801,lng:12.434592247,source:"Alpintouren.com"},
+ "Parkplatz Oberhaus":{lat:46.9442,lng:12.21981,source:"OpenStreetMap / Mapcarta"},
  "Parkplatz Patscher Alm":{lat:46.92909,lng:12.225914,source:"BEV/TIRIS über Ortsverzeichnis",url:"https://de.wikipedia.org/wiki/Patscher_Alm_(St._Jakob_in_Defereggen)"},
  "Matreier Tauernhaus":{lat:47.11821,lng:12.49849,source:"OpenStreetMap / Mapcarta",url:"https://mapcarta.com/W4698732"},
  "Neue Sajathütte":{lat:47.037983,lng:12.353433,source:"Österreichischer Alpenverein",url:"https://www.alpenverein.at/huetten-en/1276.php"},
- "Mooseralm":{lat:46.89229,lng:12.36699,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/grosser-leppleskofel/"}
+ "Mooseralm":{lat:46.89229,lng:12.36699,source:"Outdooractive"}
+ "Erlsbach":{lat:46.91686,lng:12.25661,source:"OpenStreetMap / Mapcarta"},
+ "Parkplatz Dorfertal":{lat:47.022220,lng:12.638350,source:"Outdooractive",url:"https://www.outdooractive.com/de/route/wanderung/osttirol/stuedlhuette-uebers-teischnitztal/807598316/"}
 };
 var mode="summits",regions=["Osttirol","Nordtirol","Südtirol","Salzburg","Oberkärnten"],sort="height";
 var finderMap=null,finderMarkers=null,mapExpanded=true,mapLoadPromise=null,finderMapHasAutoFitted=false;
