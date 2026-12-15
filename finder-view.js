@@ -5650,8 +5650,9 @@ if(torlV){
 
 Object.keys(summitProfiles).forEach(function(name){
  if(!osttirolNames.has(name))return;
- var p=summitProfiles[name];p.routes=(p.routes||[]).filter(function(rt){return rt.roundTripVerified===true&&rt.distance!=null&&rt.ascent!=null&&rt.total!=null;});
- if(p.routes.length===0)p.profileStatus="Noch keine quellengeprüfte vollständige Rücktour hinterlegt";
+ var p=summitProfiles[name];p.routes=(p.routes||[]).filter(function(rt){return !!(rt.start&&rt.description&&(rt.url||rt.source));});
+ if(p.routes.length===0)p.profileStatus="Noch keine quellengeprüfte Routenorientierung hinterlegt";
+ else if(!p.routes.some(function(rt){return rt.roundTripVerified===true;}))p.profileStatus="Routenorientierung hinterlegt · Kennwerte teilweise offen";
 });
 
 var summitCoords=[
