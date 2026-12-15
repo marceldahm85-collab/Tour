@@ -4509,6 +4509,118 @@ var summitProfiles={
         "url": "https://3000er-osttirol.at/venedigergruppe-touren/sailkopf"
       }
     ]
+  },
+  "Reichenberger Spitze": {
+    "group": "Lasörlinggruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz Ströden über Islitzer Alm, Großbachtal und Reichenberger Hütte zur Bachlenke. Danach über die Graue Wand und einen Schuttkessel zur Scharte und über den Nordwestgrat sowie eine brüchige Nordflanke zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Reichenberger Spitze",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/reichenberger-spitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ströden – Islitzer Alm – Großbachtal – Reichenberger Hütte – Bachlenke – Graue Wand – Reichenberger Spitze",
+        "start": "Parkplatz Ströden",
+        "distance": 25.4,
+        "ascent": 1630,
+        "descent": null,
+        "total": 580,
+        "up": 320,
+        "down": 240,
+        "difficulty": "Mittel+ · brüchige Nordflanke, ausgesetzter Grat",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Von Ströden zur Islitzer Alm (Bike-Zufahrt möglich), über das Großbachtal und den markierten Steig zur Reichenberger Hütte und Bachlenke. Weiter Richtung Daberlenke/Clarahütte, dann weglos unter der Grauen Wand in den Karboden queren. Über Schutt zur Einschartung links des Gipfels, anschließend über den Nordwestgrat und eine brüchige Querung in der Nordflanke zum Gipfel. Kurzes Seil kann hilfreich sein.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/reichenberger-spitze"
+      }
+    ]
+  },
+  "Rosenspitze": {
+    "group": "Lasörlinggruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Trojeralmtal über Trojeralm und Durfeldalm zur Neuen Reichenberger Hütte. Danach über Almgelände und weglos zur Scharte unter der Rosenspitze und über den langen Gipfelgrat zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Rosenspitze",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/rosenspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Trojeralmtal – Trojeralm – Durfeldalm – Neue Reichenberger Hütte – Rosenspitze",
+        "start": "Parkplatz im Trojeralmtal",
+        "distance": 30.2,
+        "ascent": 1460,
+        "descent": null,
+        "total": 345,
+        "up": 130,
+        "down": 110,
+        "difficulty": "Mittel · teilweise ausgesetzter Gipfelgrat",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz mit dem Bike zur Trojeralm und gegebenenfalls weiter Richtung Durfeldalm. Über den Steig zur Neuen Reichenberger Hütte und weiter Richtung Dabertal/Clarahütte. Auf etwa 2.600 m den markierten Steig verlassen, unter der Grauen Wand in den Karboden queren und über eine markante Schuttflanke zur Scharte unter dem Gipfelgrat. Über den teils ausgesetzten, aber nicht steilen Grat zum Gipfel.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/rosenspitze"
+      }
+    ]
+  },
+  "Westl. Erlsbacher Spitze": {
+    "group": "Lasörlinggruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz bei der Jagastub'n über Gasser Kofel und Seespitzhütte zum Oberseitsee. Danach über die steile Schuttflanke und den Gipfelgrat zur Westlichen Erlsbacher Spitze.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Westl. Erlsbacher Spitze",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/westl-erlsbacher-spitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Jagastub'n – Gasser Kofel – Seespitzhütte – Oberseitsee – Westliche Erlsbacher Spitze",
+        "start": "Parkplatz bei der Jagastub'n",
+        "distance": 19.6,
+        "ascent": 1290,
+        "descent": null,
+        "total": 300,
+        "up": 130,
+        "down": 100,
+        "difficulty": "Mittel · Schuttflanke und leichte Kletterstellen",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz mit dem Bike zum Gasser Kofel und bis etwa 1 km vor die Seespitzhütte. Ab der Hütte über markierten Steig zum Oberseitsee. Danach weglos über Blockgelände und die Schuttflanke unter der östlichen und westlichen Erlsbacher Spitze zum Gipfelgrat. Der Schlussgrat weist leichte Kletterstellen auf.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/westl-erlsbacher-spitze"
+      }
+    ]
+  },
+  "Seespitze": {
+    "group": "Lasörlinggruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Tourenbericht mit GPS-Daten",
+    "description": "Vom Parkplatz bei der Jagastub'n über Gasser Kofel und Seespitzhütte zum Oberseitsee. Um den See herum und über eine Steilstufe, anschließend über den versicherten Gipfelanstieg zur Seespitze.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Seespitze",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/seespitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Jagastub'n – Gasser Kofel – Seespitzhütte – Oberseitsee – Seespitze",
+        "start": "Parkplatz bei der Jagastub'n",
+        "distance": 17,
+        "ascent": 1320,
+        "descent": null,
+        "total": 280,
+        "up": 120,
+        "down": 90,
+        "difficulty": "Leicht laut Quelle · versicherte Gipfelpassagen",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz mit dem Bike zum Gasser Kofel und auf dem Zubringerweg bis kurz vor die Seespitzhütte. Weiter zum Oberseitsee, links um den See herum und über eine Steilstufe zum Gipfelgrat. Der Schlussanstieg führt über eine felsdurchsetzte Rinne mit Ketten und erfordert Trittsicherheit und Schwindelfreiheit.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/seespitze"
+      }
+    ]
   }
 };
 // 3000er-Kontrollverzeichnis: Gipfelstammdaten ohne erfundene Routendaten.
