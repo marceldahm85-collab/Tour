@@ -3958,6 +3958,333 @@ var summitProfiles={
         "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/summit-hike-rotenkogel-2762m-8924"
       }
     ]
+  },
+  "Westl. Klammerkopf": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Die dokumentierte Tour verbindet den Westlichen mit dem Südlichen Klammerkopf. Der Anstieg erfolgt von Seichenbrunn über Lienzer Hütte und Niedere Gradenscharte; die Überschreitung ist ausgesetzt und enthält Kletterstellen im oberen II. Grad.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Westl. Klammerkopf",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/klammerkoepfe"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Seichenbrunn – Lienzer Hütte – Niedere Gradenscharte – Westlicher und Südlicher Klammerkopf",
+        "start": "Parkplatz Seichenbrunn",
+        "distance": 19.2,
+        "ascent": 1440,
+        "descent": null,
+        "total": 460,
+        "up": 215,
+        "down": 200,
+        "difficulty": "Mittel+ · Gratkletterei bis UIAA II+",
+        "type": "Hin- und Rückweg · Überschreitung beider Klammerköpfe",
+        "description": "Vom Parkplatz Seichenbrunn zur Lienzer Hütte (Bike-Zufahrt möglich), weiter über den markierten Steig zur Niederen Gradenscharte und zum Gartlsee. Danach weglos durch Blockgelände und über eine steile Rinne zum Westlichen Klammerkopf. Die Überschreitung zum Südlichen Klammerkopf führt über ausgesetzte Kletterstellen bis zum oberen II. Grad; Rückweg über Abstiegsrinne und zurück zur Lienzer Hütte.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/klammerkoepfe"
+      }
+    ]
+  },
+  "Südl. Klammerkopf": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Die dokumentierte Tour verbindet den Südlichen mit dem Westlichen Klammerkopf. Der Anstieg erfolgt zunächst zum Westlichen Klammerkopf; anschließend über ausgesetzte Kletterstellen im oberen II. Grad zum Südlichen Klammerkopf.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Südl. Klammerkopf",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/klammerkoepfe"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Seichenbrunn – Lienzer Hütte – Niedere Gradenscharte – Westlicher und Südlicher Klammerkopf",
+        "start": "Parkplatz Seichenbrunn",
+        "distance": 19.2,
+        "ascent": 1440,
+        "descent": null,
+        "total": 460,
+        "up": 215,
+        "down": 200,
+        "difficulty": "Mittel+ · Gratkletterei bis UIAA II+",
+        "type": "Hin- und Rückweg · Überschreitung beider Klammerköpfe",
+        "description": "Vom Parkplatz Seichenbrunn zur Lienzer Hütte (Bike-Zufahrt möglich), weiter über den markierten Steig zur Niederen Gradenscharte und zum Gartlsee. Danach weglos durch Blockgelände und über eine steile Rinne zum Westlichen Klammerkopf. Die Überschreitung zum Südlichen Klammerkopf führt über ausgesetzte Kletterstellen bis zum oberen II. Grad; Rückweg über Abstiegsrinne und zurück zur Lienzer Hütte.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/klammerkoepfe"
+      }
+    ]
+  },
+  "Kristallkopf": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Vom Parkplatz Rubisoi führt die Route mit Bike-Zufahrt durch das Lesachtal. Danach über teilweise markierte Steige und wegloses Blockgelände mit Steinmännern zum Gipfel; am Gipfelgrat sind einzelne ausgesetzte Stellen zu beachten.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Kristallkopf",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/kristallkopf"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Rubisoi – Lesachalm – Lesachtal – Blockgelände – Kristallkopf",
+        "start": "Parkplatz Rubisoi",
+        "distance": 19.2,
+        "ascent": 1580,
+        "descent": null,
+        "total": 410,
+        "up": 200,
+        "down": 145,
+        "difficulty": "Mittel · weglos im oberen Blockgelände",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Rubisoi mit dem Bike über die Lesachalm weiter taleinwärts. Dem Steig Richtung Böses Weibl/Tschadinhorn folgen und im oberen Bereich in teilweise wegloses Blockgelände wechseln. Steinmänner helfen bei der Orientierung; der Gipfelgrat ist überwiegend einfach, stellenweise etwas ausgesetzt.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/kristallkopf"
+      }
+    ]
+  },
+  "Glödis": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Der Normalanstieg führt von Seichenbrunn über die Lienzer Hütte auf markiertem Steig in das Kar unter dem Glödis. Der Südostgrat ist als Klettersteig mit Passagen B und einzelnen Stellen C versichert.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Glödis",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/gloedis"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Seichenbrunn – Lienzer Hütte – Glödiskar – Südostgrat – Glödis",
+        "start": "Parkplatz Seichenbrunn",
+        "distance": 17,
+        "ascent": 1530,
+        "descent": null,
+        "total": 405,
+        "up": 210,
+        "down": 150,
+        "difficulty": "Mittel · Klettersteig B, einzelne Stellen C",
+        "type": "Hin- und Rückweg",
+        "description": "Von Seichenbrunn mit dem Bike zur Lienzer Hütte. Über den markierten Steig taleinwärts und durch das Kar unter dem Glödis zum Einstieg am Südostgrat. Der Klettersteig ist überwiegend B, einzelne Passagen erreichen C; Trittsicherheit und Schwindelfreiheit erforderlich.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/gloedis"
+      }
+    ]
+  },
+  "Hoher Prijakt": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Für den Hohen Prijakt sind zwei dokumentierte Zustiege hinterlegt: der markierte Normalanstieg von der Hochschoberhütte sowie die längere, teilweise weglosere Variante über Pitschedboden und Barrenegg-Scharte.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Hoher Prijakt",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/hoher-prijakt2"
+      },
+      {
+        "label": "3000er Osttirol – Hoher Prijakt",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/hoher-prijakt1"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Leibnitzbachbrücke – Hochschoberhütte – Hoher Prijakt",
+        "start": "Parkplatz Leibnitzbachbrücke",
+        "distance": 8.3,
+        "ascent": 1400,
+        "descent": null,
+        "total": 360,
+        "up": 175,
+        "down": 130,
+        "difficulty": "Leicht laut Quelle · markierter Steig",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Leibnitzbachbrücke möglichst mit dem Bike zum oberen Parkplatz und weiter zur Hochschoberhütte. Von dort über ein kleines Hochtal, Blockgelände und eine steile, markierte Geröllflanke zum Gipfel. Die Route ist bis zum Gipfel gut markiert; an wenigen Stellen werden die Hände benötigt.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/hoher-prijakt2"
+      },
+      {
+        "name": "Oberalkus – Pitschedboden – Barrenegg-Scharte – Hoher Prijakt",
+        "start": "Kapelle Oberalkus",
+        "distance": 24,
+        "ascent": 1780,
+        "descent": null,
+        "total": 380,
+        "up": 145,
+        "down": 105,
+        "difficulty": "Mittel · teilweise weglos",
+        "type": "Hin- und Rückweg · Zustieg über Pitschedboden",
+        "description": "Von der Kapelle Oberalkus über den Fahrweg zum Pitschedboden (Bike-Zufahrt verkürzt den Zustieg). Über Taberbach und Alkuser-See-Zulauf in ein Hochtal, dann über Grasrücken und Blockgelände zur Scharte zwischen Barrenegg und Hohem Prijakt. Der obere Abschnitt ist nur teilweise durch Steinmänner markiert.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/hoher-prijakt1"
+      }
+    ]
+  },
+  "Ralfkopf": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Vom Parkplatz Rubisoi führt die Route mit Bike-Zufahrt zur Lesachalm und weiter durch das Ralftal zum Schobertörl. Der Gipfelanstieg verläuft über steilen Schutt und eine Felsrinne mit Kletterstellen im II. Grad.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Ralfkopf",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/ralfkopf"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Rubisoi – Lesachalm – Ralftal – Schobertörl – Ralfkopf",
+        "start": "Parkplatz Rubisoi",
+        "distance": 17,
+        "ascent": 1520,
+        "descent": null,
+        "total": 415,
+        "up": 215,
+        "down": 165,
+        "difficulty": "Mittel · Kletterstellen II, Steinschlaggefahr",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Rubisoi mit dem Bike zur Lesachalm, dann über die Brücke und auf dem Steig zum Schobertörl. Durch das Ralftal entlang der Seitenmoräne bis etwa 2.700 m. Der weitere Anstieg führt über einen steilen Schutthang und eine Felsrinne mit Kletterstellen im II. Grad zum Gipfelgrat; lockeres Gestein und Steinschlag beachten.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/ralfkopf"
+      }
+    ]
+  },
+  "Hoher Perschitzkopf": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Die dokumentierte Route beginnt in Seichenbrunn und führt über die Niedere Gradenscharte und die Wangenitzseehütte zur Kreuzseescharte. Von dort ist der Gipfelanstieg markiert und laut Quelle ohne besondere Schwierigkeiten.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Hoher Perschitzkopf",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/perschitzkopf"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Seichenbrunn – Niedere Gradenscharte – Wangenitzseehütte – Kreuzseescharte – Hoher Perschitzkopf",
+        "start": "Parkplatz Seichenbrunn",
+        "distance": 15,
+        "ascent": 1445,
+        "descent": null,
+        "total": 460,
+        "up": 265,
+        "down": 195,
+        "difficulty": "Leicht laut Quelle · markierter Steig",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Seichenbrunn über den Steig Richtung Wangenitzseehütte und weiter zur Niederen Gradenscharte. Zwischen Kreuzsee und Wangenitzsee zur Hütte, anschließend oberhalb des Kreuzsees zur Kreuzseescharte und über den markierten Gipfelanstieg zum Hohen Perschitzkopf.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/perschitzkopf"
+      }
+    ]
+  },
+  "Tschadinhorn": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Vom Parkplatz Rubisoi über die Lesachalm führt ein durchgehend markierter Steig über Wald, Bergwiesen und den Gipfelrücken zum Tschadinhorn. Die Bike-Zufahrt ins Lesachtal verkürzt den langen Talzustieg.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Tschadinhorn",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/tschadinhorn"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Rubisoi – Lesachalm – Bergwiesen – Gipfelrücken – Tschadinhorn",
+        "start": "Parkplatz Rubisoi",
+        "distance": 14.6,
+        "ascent": 1440,
+        "descent": null,
+        "total": 380,
+        "up": 200,
+        "down": 165,
+        "difficulty": "Leicht laut Quelle · markierter Steig",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Rubisoi mit dem Bike auf dem Almweg zur Lesachalm. Dort beginnt der markierte Steig, zunächst steil durch den Wald, dann über Bergwiesen und den Rasenrücken zur Gipfelflanke. Die Route ist durchgehend markiert.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/tschadinhorn"
+      }
+    ]
+  },
+  "Debantgrat": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Der Anstieg führt von Seichenbrunn über die Lienzer Hütte und den Karboden Gartl zum Schobertörl. Über den Viehkofel wird der Hauptgipfel des Debantgrats erreicht.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Debantgrat",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/debantgrat"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Seichenbrunn – Lienzer Hütte – Gartl – Schobertörl – Viehkofel – Debantgrat",
+        "start": "Parkplatz Seichenbrunn",
+        "distance": 18,
+        "ascent": 1380,
+        "descent": null,
+        "total": 395,
+        "up": 200,
+        "down": 150,
+        "difficulty": "Leicht laut Quelle · markierter Steig bis Viehkofel",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Seichenbrunn zur Lienzer Hütte (Bike-Zufahrt möglich). Über den Steig Richtung Glödis/Hochschober in den Talschluss und durch den Karboden Gartl zum Schobertörl. Von dort rechts zum Viehkofel und weiter über den Grat zum Hauptgipfel; Trittsicherheit erforderlich.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/debantgrat"
+      }
+    ]
+  },
+  "Kleinschober": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Vom Parkplatz Leibnitzbachbrücke über die Hochschoberhütte und das Leibnitztörl zum Schobertörl. Der Gipfelanstieg beginnt am Grat und erfordert Trittsicherheit und Schwindelfreiheit.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Kleinschober",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/kleinschober"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Leibnitzbachbrücke – Hochschoberhütte – Leibnitztörl – Gartlsee – Schobertörl – Kleinschober",
+        "start": "Parkplatz Leibnitzbachbrücke",
+        "distance": 20,
+        "ascent": 1460,
+        "descent": null,
+        "total": 400,
+        "up": 200,
+        "down": 145,
+        "difficulty": "Mittel · ausgesetzte Gratpassagen",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Leibnitzbachbrücke zur Hochschoberhütte (Bike-Zufahrt bis zur Waldgrenze möglich). Weiter zum Leibnitztörl und am Gartlsee vorbei zum Schobertörl. Von dort links über die ersten Gratfelsen zum Kleinschober; schwierige Felsstellen werden nordseitig umgangen, Orientierung im oberen Bereich erfordert Aufmerksamkeit.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/kleinschober"
+      }
+    ]
+  },
+  "Niederer Prijakt": {
+    "group": "Schobergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · Angaben für erfahrene Alpinisten",
+    "description": "Die dokumentierte Südwestgratroute beginnt an der Leibnitzbachbrücke und führt über den Nasensteig zur Mirschachscharte und Prijakt-Schulter. Der Schlussanstieg verläuft über einen ausgesetzten Grat mit Kletterstellen bis II.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Niederer Prijakt",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/niederer-prijakt"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Leibnitzbachbrücke – oberer Parkplatz – Nasensteig – Mirschachscharte – Prijakt-Schulter – Südwestgrat – Niederer Prijakt",
+        "start": "Parkplatz Leibnitzbachbrücke",
+        "distance": 16.1,
+        "ascent": 1390,
+        "descent": null,
+        "total": 375,
+        "up": 190,
+        "down": 130,
+        "difficulty": "Mittel · ausgesetzter Grat, Kletterstellen II",
+        "type": "Hin- und Rückweg",
+        "description": "Vom Parkplatz Leibnitzbachbrücke zum oberen Parkplatz (Bike-Zufahrt möglich). Rechts des Hochschoberhütten-Steigs über den Hang zwischen Rotkofel und Nase zum markierten Nasensteig. Über die Mirschachscharte zur Prijakt-Schulter; danach über den steilen, zunehmend felsigen Südwestgrat zum Gipfel. Trittsicherheit und Schwindelfreiheit erforderlich.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/schobergruppe-touren/niederer-prijakt"
+      }
+    ]
   }
 };
 // 3000er-Kontrollverzeichnis: Gipfelstammdaten ohne erfundene Routendaten.
