@@ -4873,6 +4873,566 @@ var summitProfiles={
         "url": "https://3000er-osttirol.at/glocknergruppe-touren/stuedlgrat"
       }
     ]
+  },
+  "Ahrner Kopf": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Sehr lange, durchgehend gut markierte Tour von Ströden über Umbalfälle, Clarahütte und Kleine Philip-Reuter-Hütte zum Vorderen Umbaltörl. Von dort ist der Grat zum Gipfel der lohnendere Schlussanstieg.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Ahrner Kopf",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/ahrner-kopf"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ströden – Umbalfälle – Clarahütte – Kleine Philip-Reuter-Hütte – Vorderes Umbaltörl – Ahrner Kopf",
+        "start": "Parkplatz Ströden",
+        "distance": 26.8,
+        "ascent": 1650,
+        "descent": null,
+        "total": 570,
+        "up": 310,
+        "down": 240,
+        "difficulty": "Leicht laut Quelle · sehr lang, markierter Steig",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Von Ströden über den Wasserschaupfad Umbalfälle und Ochsnerhütten zur Clarahütte. Dem Isel-Trail bis zur Abzweigung zur Kleinen Philip-Reuter-Hütte folgen und über den gut markierten Steig zum Vorderen Umbaltörl aufsteigen. Für den Gipfel empfiehlt die Quelle den Grat ab dem Törl statt des schottrigen Normalwegs; über den Grat und die letzten Meter des Normalwegs zum Gipfel.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/ahrner-kopf"
+      }
+    ]
+  },
+  "Weißspitze": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Rundtour von der Bodenalm über Timmeltal, Eisseehütte und Wallhorntörl auf die Weißspitze. Der Abstieg erfolgt über Garaneberkopf und Seewandspitze; im oberen Gipfelanstieg fehlen Markierungen.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Weißspitze",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/weissspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Bodenalm – Timmeltal – Eisseehütte – Wallhorntörl – Weißspitze – Garaneberkopf – Seewandspitze – Bodenalm",
+        "start": "Parkplatz Bodenalm",
+        "distance": 21.2,
+        "ascent": 1600,
+        "descent": null,
+        "total": 440,
+        "up": 220,
+        "down": 165,
+        "difficulty": "Leicht laut Quelle · oberhalb des Wallhorntörls unmarkiert",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Bodenalm mit dem Bike ins Timmeltal und zu Fuß über den markierten Steig zur Eisseehütte. Links um die Hütte und weiter zum Wallhorntörl. Von dort über einen steilen, unmarkierten Pfad und Blockgelände zum Gipfelgrat und Gipfel. Als Rundtour führt der Abstieg über Garaneberkopf und Seewandspitze zurück ins Timmeltal.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/weissspitze"
+      }
+    ]
+  },
+  "Vorderer Seekopf": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Die dokumentierte Tour überschreitet beide Seeköpfe. Der Hintere Seekopf wird zuerst erreicht; nach kurzem Abstieg folgt der höhere Vordere Seekopf.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Vorderer Seekopf",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/seekoepfe"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Bodenalm – Timmeltal – Eisseehütte – Moränenlandschaft – Seekopfscharte – Hinterer und Vorderer Seekopf",
+        "start": "Parkplatz Bodenalm",
+        "distance": 21.8,
+        "ascent": 1580,
+        "descent": null,
+        "total": 420,
+        "up": 210,
+        "down": 145,
+        "difficulty": "Leicht laut Quelle · oberhalb des Eissees teils weglos",
+        "type": "Hin- und Rückweg · Überschreitung beider Seeköpfe",
+        "description": "Mit dem Bike ins Timmeltal und auf markiertem Steig zur Eisseehütte. Weiter Richtung Eissee durch Rasenhänge und Moränenlandschaft, dann den markierten Steig verlassen und über Bachquerung und Steinmannrücken zur Seekopfscharte. Vor der Scharte links über Geröll zum Hinteren Seekopf; nach kurzem Abstieg über Blockgelände zum etwas höheren Vorderen Seekopf.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/seekoepfe"
+      }
+    ]
+  },
+  "Hinterer Seekopf": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Die dokumentierte Tour überschreitet beide Seeköpfe. Der Hintere Seekopf ist der erste Gipfel der Route; anschließend wird über einen kurzen Gratübergang der höhere Vordere Seekopf erreicht.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Hinterer Seekopf",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/seekoepfe"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Bodenalm – Timmeltal – Eisseehütte – Moränenlandschaft – Seekopfscharte – Hinterer Seekopf – Vorderer Seekopf",
+        "start": "Parkplatz Bodenalm",
+        "distance": 21.8,
+        "ascent": 1580,
+        "descent": null,
+        "total": 420,
+        "up": 210,
+        "down": 145,
+        "difficulty": "Leicht laut Quelle · oberhalb des Eissees teils weglos",
+        "type": "Hin- und Rückweg · Überschreitung beider Seeköpfe",
+        "description": "Mit dem Bike ins Timmeltal und auf markiertem Steig zur Eisseehütte. Weiter Richtung Eissee durch Rasenhänge und Moränenlandschaft, dann den markierten Steig verlassen und über Bachquerung und Steinmannrücken zur Seekopfscharte. Vor der Scharte links über Geröll zum Hinteren Seekopf; nach kurzem Abstieg über Blockgelände zum etwas höheren Vorderen Seekopf.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/seekoepfe"
+      }
+    ]
+  },
+  "Hohe Achsel": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Lange, teilweise unmarkierte Tour vom Parkplatz Gruben durch das Frosnitztal und das einsame Mailfrosnitz. Der obere Anstieg führt über steile Rasen- und Schuttflanken zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Hohe Achsel",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/hohe-achsel"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Gruben – Frosnitztal – Katalalm – Zedlacher Alm – Mailfrosnitz – Hohe Achsel",
+        "start": "Parkplatz Gruben",
+        "distance": 26.4,
+        "ascent": 2010,
+        "descent": null,
+        "total": 505,
+        "up": 240,
+        "down": 175,
+        "difficulty": "Mittel+ · teilweise weglos, einsames Gelände",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Von Gruben Richtung Badener Hütte durch das Frosnitztal. Die Auffahrt mit dem Bike bis zur Zedlacher Alm ist laut Quelle möglich, aber steil und auf eigene Verantwortung. Über Frosnitzbach und Holzbrücke in das Mailfrosnitz, durch Wald und Geröllrinnen auf den Rasenrücken und weiter über steile Flanken zum Gipfel. Markierungen sind nur vereinzelt vorhanden; im Tal besteht kein Handyempfang.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/hohe-achsel"
+      }
+    ]
+  },
+  "Niederer Eichham": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz Marin über Schmiedler Alm und Stuhler Alm in das Nilkar. Der kürzeste Anstieg führt durch eine Felsbarriere am Nilbach (UIAA II); für den Abstieg empfiehlt die Quelle den Weg über Sailkopf und Bonn-Matreier-Hütte.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Niederer Eichham",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/niederer-eichham"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Marin – Schmiedler Alm – Stuhler Alm – Sandboden – Nilkar – Niederer Eichham (Abstieg via Sailkopf/Bonn-Matreier-Hütte)",
+        "start": "Parkplatz Marin in Obermauern",
+        "distance": 24.8,
+        "ascent": 1850,
+        "descent": null,
+        "total": 490,
+        "up": 180,
+        "down": 200,
+        "difficulty": "Mittel · Felsbarriere UIAA II, lockere Blöcke",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Marin über Schmiedler Alm zur Stuhler Alm (Bike-Zufahrt auf eigene Verantwortung). Auf markiertem Steig zum Sandboden. Für den kürzesten Anstieg nordwärts zum Nilbach und durch die Felsbarriere im II. Grad in das Nilkar; danach über Blockgelände und Gipfelgrat zum Gipfel. Für den Abstieg empfiehlt die Quelle die längere Variante über Sailkopf und Bonn-Matreier-Hütte, nicht den direkten Abstieg durch die Felsbarriere.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/niederer-eichham"
+      }
+    ]
+  },
+  "Rauhkopf": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz Marin über Schmiedler Alm und Stuhler Alm zur Bonn-Matreier-Hütte. Der markierte Steig führt hinter der Hütte über einen langen Gratrücken zum seilversicherten Gipfelschluss.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Rauhkopf",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/rauhkopf"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Marin – Schmiedler Alm – Stuhler Alm – Bonn-Matreier-Hütte – Rauhkopf",
+        "start": "Parkplatz Marin in Obermauern",
+        "distance": 19.8,
+        "ascent": 1670,
+        "descent": null,
+        "total": 345,
+        "up": 135,
+        "down": 100,
+        "difficulty": "Leicht laut Quelle · seilversicherter, ausgesetzter Schlussanstieg",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Marin über die Schotterstraße zur Stuhler Alm (Bike-Auffahrt ist nicht als offizielle MTB-Strecke ausgewiesen). Auf markiertem Steig zur Bonn-Matreier-Hütte. Wenige Minuten dahinter zweigt der Steig zum Rauhkopf ab und führt über einen langen, steilen Gratrücken zum Gipfel; die letzten Meter sind seilversichert und kurz ausgesetzt.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/rauhkopf"
+      }
+    ]
+  },
+  "Arventalspitze": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz Oberhausalm mit dem Bike zur Arventalhütte. Ab dort unmarkiert durch steile Wiesen, ein Kar und sandiges Schuttgelände zum Gipfel; die Weiterfahrt über den Almweg ins Arvental ist laut Quelle verboten.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Arventalspitze",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/arventalspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Oberhausalm – Arventalhütte – Viehunterstand – Arvental-Kar – Arventalspitze",
+        "start": "Parkplatz Alpengasthaus Oberhausalm",
+        "distance": 26.2,
+        "ascent": 1310,
+        "descent": null,
+        "total": 345,
+        "up": 155,
+        "down": 115,
+        "difficulty": "Leicht laut Quelle · weglos, steile Wiesen und Schutt",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Oberhausalm mit dem Bike bis zur Arventalhütte. Zu Fuß auf dem Almweg bis zum Viehunterstand; die Weiterfahrt ins Arvental ist verboten. Danach weglos über steile Wiesen und einen Geländerücken in das Kar, über sandiges Schuttgelände und die Gipfelflanke zum Gipfel. Die Route ist nicht markiert.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/arventalspitze"
+      }
+    ]
+  },
+  "Lengspitze": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz Oberhausalm mit dem Bike zur Arventalhütte. Danach über Viehunterstand, steile Grashänge, Kar und Schuttflanke zur Scharte und über den Gipfelgrat zur Lengspitze.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Lengspitze",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/lengspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Oberhausalm – Arventalhütte – Viehunterstand – Arvental-Kar – Lengspitze",
+        "start": "Parkplatz Alpengasthaus Oberhausalm",
+        "distance": 27,
+        "ascent": 1330,
+        "descent": null,
+        "total": 360,
+        "up": 165,
+        "down": 120,
+        "difficulty": "Leicht laut Quelle · unmarkiert, steile Schuttflanken",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz mit dem Bike zur Arventalhütte. Taleinwärts zum Viehunterstand, Bachquerung und über steile Grashänge in das Kar unter der Arventalspitze. Durch eine der auffallenden Rinnen und über eine Schuttflanke zur Scharte; anschließend über Steigspuren am Grat zur Lengspitze. Die Tour ist nicht markiert.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/lengspitze"
+      }
+    ]
+  },
+  "Merbspitze": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz Oberhausalm mit dem Bike zur Arventalhütte und weiter zum Viehunterstand. Der weglos steile Anstieg führt über Schuttkegel, Felsrampe und Gipfelflanke zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Merbspitze",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/merbspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Oberhausalm – Arventalhütte – Viehunterstand – Schuttkegel – Felsrampe – Merbspitze",
+        "start": "Parkplatz Alpengasthaus Oberhausalm",
+        "distance": 29,
+        "ascent": 1320,
+        "descent": null,
+        "total": 365,
+        "up": 165,
+        "down": 125,
+        "difficulty": "Mittel · Felsrampe, bei Nässe Abrutschgefahr",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Mit dem Bike von Oberhausalm zur Arventalhütte. Zu Fuß zum Viehunterstand und über Viehsteig zum großen Schuttkegel. Weitgehend weglos über Rasenhänge und Schuttflanke zu einer Felsrampe mit guten Tritten und Griffen. Danach über einen bei Nässe rutschigen Hang und Steigspuren zum Gipfel. Die Quelle beschreibt eine alternative Rinnenvariante zur Umgehung des heikleren Mittelstücks.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/merbspitze"
+      }
+    ]
+  },
+  "Jagdhausspitze Südgipfel": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Eigenständiger Südgipfel der Jagdhausspitze. Vom Parkplatz Oberhausalm mit dem Bike zur Arventalhütte, danach über Viehunterstand, Bachquerung, steile Flanke und Schuttgrat zum Südgipfel. Nicht mit dem nördlichen Hauptgipfel zusammengeführt.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Jagdhausspitze Südgipfel",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/suedliche-jagdhausspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Oberhausalm – Arventalhütte – Viehunterstand – Arventalbach – Südgipfel der Jagdhausspitze",
+        "start": "Parkplatz Alpengasthaus Oberhausalm",
+        "distance": 29,
+        "ascent": 1350,
+        "descent": null,
+        "total": 365,
+        "up": 140,
+        "down": 120,
+        "difficulty": "Leicht laut Quelle · unmarkiert, steiler Schuttanstieg",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Oberhausalm mit dem Bike zur Arventalhütte. Auf dem Almweg zum Viehunterstand, den Arventalbach queren und über den steilen Hang auf ein Plateau aufsteigen. Durch eine sandig-steinige Rinne und über den Gipfelgrat zum Südgipfel. Der Weiterweg zum nördlichen Hauptgipfel ist eine separate Gratroute und nicht Teil dieser Tour.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/suedliche-jagdhausspitze"
+      }
+    ]
+  },
+  "Mullwitzaderl": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz Dorfertal über Johannishütte und Defreggerhaus zum Hüttengipfel Mullwitzaderl. Hinter dem Defreggerhaus über Steiglein zum Anseilplatz und rechts um die Felspyramide herum über Steinmänner und Steigspuren zum Gipfel. Die Quelle weist darauf hin, dass die Schartenhöhe unter 30 m liegt.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Mullwitzaderl",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/mullwitzaderl"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Dorfertal – Johannishütte – Defreggerhaus – Mullwitzaderl",
+        "start": "Parkplatz Dorfertal",
+        "distance": 23.2,
+        "ascent": 1770,
+        "descent": null,
+        "total": 430,
+        "up": 210,
+        "down": 145,
+        "difficulty": "Leicht laut Quelle · hochalpin, Steigspuren und Steinmänner",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Dorfertal mit dem Bike oder Venedigertaxi zur Johannishütte. Über den markierten Steig zum Defreggerhaus, entlang der Moräne des Zettalunitzkees. Hinter dem Schutzhaus zum Anseilplatz unter dem Mullwitzaderl. Der leichteste Gipfelanstieg führt rechts um den Berg herum, dann links über Steigspuren und Steinmänner zum Gipfel. Die Quelle merkt an, dass die Schartenhöhe unter 30 m liegt; der Gipfel wird als Hüttengipfel geführt.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/mullwitzaderl"
+      }
+    ]
+  },
+  "Kematerspitze": {
+    "group": "Venedigergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz Oberhausalm mit dem Bike über Jagdhausalm in das Schwarzachtal. Danach weglos über Viehsteige, steile Grashänge, Blockgelände und einen schmalen Gipfelgrat zur Kematerspitze.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Kematerspitze",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/kematerspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Oberhausalm – Jagdhausalm – Schwarzachtal – Gipfelflanke – Kematerspitze",
+        "start": "Parkplatz Alpengasthaus Oberhausalm",
+        "distance": 29.8,
+        "ascent": 1240,
+        "descent": null,
+        "total": 390,
+        "up": 175,
+        "down": 130,
+        "difficulty": "Mittel · unmarkiert, steiler Gipfelgrat",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Mit dem Bike vom Parkplatz Oberhausalm zur Jagdhausalm und weiter in das Schwarzachtal; die Weiterfahrt bis zu den Stahlträgern über der Schwarzach erfolgt laut Quelle auf eigene Verantwortung. Zu Fuß taleinwärts, über einen Steilaufschwung und Viehsteige auf eine Hochebene. Über steile Rasenhänge und Blockgelände zum Schuttriegel und zur Gipfelflanke. Der kurze, schmale Gipfelgrat erfordert Trittsicherheit; die letzten Meter sind leichte Kletterei.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/venedigergruppe-touren/kematerspitze"
+      }
+    ]
+  },
+  "Dreieckspitze": {
+    "group": "Rieserfernergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz Oberhausalm mit dem Bike über das Klammljoch bis zum alten Zollhaus oberhalb des Klammlsees. Auf markiertem Weg zu den Napfen Klapfen und weiter über Steinmänner durch die Gipfelflanke zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Dreieckspitze",
+        "url": "https://3000er-osttirol.at/rieserfernergruppe-touren/dreieckspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Oberhausalm – Klammljoch – altes Zollhaus – Napfen Klapfen – Westgrat – Dreieckspitze",
+        "start": "Parkplatz Alpengasthaus Oberhausalm",
+        "distance": 29,
+        "ascent": 1260,
+        "descent": null,
+        "total": 335,
+        "up": 140,
+        "down": 105,
+        "difficulty": "Leicht laut Quelle · Blockgelände, Steinmänner",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Mit dem Bike von der Oberhausalm zum Klammljoch und weiter bis zum alten Zollhaus oberhalb des Klammlsees. Auf Weg 9A über die Napfen Klapfen zum langen Westgrat. Nach zwei kleinen Karseen endet die Markierung; über Steinmänner und die untere Gipfelflanke zum Gipfelgrat und höchsten Punkt. Als Abstiegsalternative nennt die Quelle den etwas felsigeren Westgrat.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/rieserfernergruppe-touren/dreieckspitze"
+      }
+    ]
+  },
+  "Blindis": {
+    "group": "Lasörlinggruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz im Trojeralmtal über Trojeralm und Durfeldalm in das Kar unter dem Gipfelgrat. Über Blockgelände und einen teilweise ausgesetzten Grat mit Kletterstellen im II. Grad zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Blindis",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/blindis"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Trojeralmtal – Trojeralm – Durfeldalm – Kar – Gipfelgrat – Blindis",
+        "start": "Parkplatz im Trojeralmtal",
+        "distance": 17.2,
+        "ascent": 1400,
+        "descent": null,
+        "total": 415,
+        "up": 225,
+        "down": 165,
+        "difficulty": "Mittel · ausgesetzter Grat, Kletterstellen II",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz mit dem Bike bis zur Trojeralm; die Weiterfahrt zur Durfeldalm ist nur nach Prüfung der Erlaubnis zulässig. Zu Fuß über Forstweg und Knappenweg zur Durfeldalm. Der Anstieg beginnt bei der ersten scharfen Linkskehre und führt über Geröll und Blockgelände in das Kar unter dem Gipfelgrat. Über den teils ausgesetzten Grat mit Kletterstellen im II. Grad zum Gipfel.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/blindis"
+      }
+    ]
+  },
+  "Großschober": {
+    "group": "Lasörlinggruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz Ströden über Islitzer Alm, Umbalfälle und den Steig Richtung Clarahütte. Im Dabertal zur Reichenberger Hütte und anschließend weglos über Rasenrücken und Kar zur Gipfelflanke.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Großschober",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/grossschober"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Ströden – Islitzer Alm – Umbalfälle – Dabertal – Reichenberger Hütte – Großschober",
+        "start": "Parkplatz Ströden",
+        "distance": 24.8,
+        "ascent": 1650,
+        "descent": null,
+        "total": 560,
+        "up": 310,
+        "down": 230,
+        "difficulty": "Mittel · sehr lange Tour, oberhalb der Hütte weglos",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz Ströden mit dem Bike zur Islitzer Alm oder zu Fuß über den Wasserschaupfad. Weiter Richtung Clarahütte, dann ins Dabertal abzweigen, die Isel queren und über seilversicherte Abschnitte zur Reichenberger Hütte. Von dort auf markiertem Steig bis zu einem Steinmann, dann den Weg verlassen und über Rasenbuckel, Geländekante und das Kar zwischen Rosenspitze und Großschober zur Gipfelflanke aufsteigen.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/grossschober"
+      }
+    ]
+  },
+  "Östl. Erlsbacher Spitze": {
+    "group": "Lasörlinggruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz bei der Jagastub'n über Gasser Kofel und den Zubringerweg zur Seespitzhütte. Weiter zum Oberseitsee und über Blockgelände, Schuttflanke und eine kleine Scharte zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Östl. Erlsbacher Spitze",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/oestl-erlsbacher-spitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Jagastub'n – Gasser Kofel – Seespitzhütte – Oberseitsee – Östliche Erlsbacher Spitze",
+        "start": "Parkplatz bei der Jagastub'n",
+        "distance": 18.6,
+        "ascent": 1280,
+        "descent": null,
+        "total": 295,
+        "up": 130,
+        "down": 95,
+        "difficulty": "Mittel · unmarkierte Schuttflanke und Blockgelände",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Vom Parkplatz mit dem Bike zum Gasser Kofel und auf dem Zubringerweg bis etwa 1 km vor die Seespitzhütte. Über Geländestufen zum Oberseitsee. Am linken Seeufer dem markierten Steig folgen, dann ins Blockgelände und über eine steile Schuttflanke zu einem Durchschlupf. Weiter über Blockgelände und eine kleine Scharte zum kurzen Gipfelanstieg.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/oestl-erlsbacher-spitze"
+      }
+    ]
+  },
+  "Totenkarspitze": {
+    "group": "Lasörlinggruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Vom Parkplatz Erlsbach oder Oberhausalm mit dem Bike bis zwischen untere und obere Seebachalm. Über Schwarzach und markierten Steig durch den Zedernwald; anschließend den Steig verlassen und über die Südostflanke zum Gipfel.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Totenkarspitze",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/totenkarspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Erlsbach/Oberhausalm – untere Seebachalm – Schwarzach – Zedernwald – Südostflanke – Totenkarspitze",
+        "start": "Parkplatz Mautstelle Erlsbach oder Alpengasthaus Oberhaus",
+        "distance": 25,
+        "ascent": 1580,
+        "descent": null,
+        "total": 445,
+        "up": 220,
+        "down": 160,
+        "difficulty": "Mittel · weglos, steile Schuttflanke, bei Nässe rutschig",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Mit dem Bike bis zwischen untere und obere Seebachalm. Dem Hinweis Rotenmanntörl folgen, kurz zur Schwarzach absteigen und den Bach queren. Auf markiertem Steig durch den Zedernwald und über Rasenhänge höher. Wo der Steig in das Blockfeld unter dem Rotenmanntörl führt, rechts in die Schuttflanke abzweigen und über die Südostflanke zum Gipfel. Bei Nässe besteht Abrutschgefahr.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/lasoerlinggruppe-touren/totenkarspitze"
+      }
+    ]
+  },
+  "Kleiner Muntanitz": {
+    "group": "Granatspitzgruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Hüttengipfeltour von der Sudetendeutschen Hütte über die Wellachköpfe zum Kleinen Muntanitz. Die steile Nordseite weist eine mit Stahlseil gesicherte Schlüsselstelle auf; der Große Muntanitz kann als längere Fortsetzung erreicht werden.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Kleiner Muntanitz",
+        "url": "https://3000er-osttirol.at/granatspitzgruppe-touren/muntanitz"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Sudetendeutsche Hütte – Wellachköpfe – Kleiner Muntanitz",
+        "start": "Sudetendeutsche Hütte (2.656 m)",
+        "distance": 3.7,
+        "ascent": 690,
+        "descent": null,
+        "total": 150,
+        "up": null,
+        "down": null,
+        "difficulty": "Schwer · seilversicherte Schlüsselstelle",
+        "type": "Hin- und Rückweg · Bike-Zufahrt optional",
+        "description": "Von der Sudetendeutschen Hütte über das Hochplateau und die Wellachköpfe zum Kleinen Muntanitz. Auf der Nordseite ist eine steile, etwa 8–10 m hohe Passage mit Stahlseil gesichert. Die Quelle nennt für diese Hüttenvariante 3,7 km, 690 hm und rund 2:30 h; eine Auf-/Abstiegsaufteilung ist nicht ausgewiesen.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/granatspitzgruppe-touren/muntanitz"
+      }
+    ]
+  },
+  "Rumisoikopf": {
+    "group": "Glocknergruppe",
+    "profileStatus": "Dokumentierte hochalpine Route · GPS-Tourenbericht",
+    "description": "Die Tourenbeschreibung zur Zollspitze nennt den Rumisoikopf als optionale Fortsetzung über den Blockgrat. Für den eigenständigen Gipfel liegen in dieser Quelle keine getrennten Strecken- oder Zeitwerte vor; diese Felder bleiben daher leer.",
+    "sources": [
+      {
+        "label": "3000er Osttirol – Rumisoikopf",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/zollspitze"
+      }
+    ],
+    "routes": [
+      {
+        "name": "Teischnitzbach – Bifangalm – Fruschnitzscharte – Zollspitze – Blockgrat – Rumisoikopf",
+        "start": "Parkplatz am Teischnitzbach (Auffahrt Moaralm)",
+        "distance": null,
+        "ascent": null,
+        "descent": null,
+        "total": null,
+        "up": null,
+        "down": null,
+        "difficulty": "Leicht laut Quelle · optionaler Blockgrat",
+        "type": "Zusatzgipfel / Gratfortsetzung",
+        "description": "Der dokumentierte Zustieg führt durch das Teischnitztal zur Bifangalm und weiter zur Fruschnitzscharte und Zollspitze. Die Quelle nennt als optionale Fortsetzung den Blockgrat zum Rumisoikopf. Für den eigenständigen Abstecher werden keine getrennten Kennwerte angegeben.",
+        "source": "3000er Osttirol",
+        "url": "https://3000er-osttirol.at/glocknergruppe-touren/zollspitze"
+      }
+    ]
   }
 };
 // 3000er-Kontrollverzeichnis: Gipfelstammdaten ohne erfundene Routendaten.
