@@ -371,6 +371,15 @@
   line-height:1;
   text-align:right;
 }
+#finder-view .finder-summit-result { align-items:start; }
+#finder-view .finder-summit-info { display:flex; flex-direction:column; gap:7px; min-width:0; }
+#finder-view .finder-summit-metrics { grid-column:1 / -1; margin:0; gap:5px; }
+#finder-view .finder-summit-metrics>span { display:block; min-width:0; padding:6px 7px; border:1px solid rgba(255,255,255,.07); border-radius:8px; background:rgba(255,255,255,.045); }
+#finder-view .finder-summit-metrics small { margin:0; font-size:9px; }
+#finder-view .finder-summit-metrics b { margin-top:3px; font-size:10px; }
+#finder-view .finder-summit-route-count,
+#finder-view .finder-summit-route-note { font-size:10px; line-height:1.35; color:var(--app-text-secondary,rgba(255,255,255,.68)); }
+#finder-view .finder-summit-route-count { color:var(--theme-palette-accent,var(--accent,#d5ad55)); font-weight:800; }
 @media (max-width:380px) {
   #finder-view .finder-summit-result { gap:8px; padding:11px 10px; }
   #finder-view .finder-summit-name { font-size:13px; }
