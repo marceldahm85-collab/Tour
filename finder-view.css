@@ -441,3 +441,6 @@
 #finder-view .finder-route-details .finder-route-card-top { padding-top:12px; }
 #finder-view .finder-route-details .finder-profile-btn { margin-top:10px; }
 @media(max-width:420px) { #finder-view .finder-route-summary { min-height:48px; padding:11px 12px; } #finder-view .finder-route-summary-name { font-size:13px; } #finder-view .finder-route-details { padding:0 12px 12px; } }
+
+/* Gipfelübersicht: nur Name und Höhe; routenbezogene Filter bleiben dem Tourenmodus vorbehalten. */
+#finder-view.is-summit-mode .finder-summit-route-only-filter{display:none!important}
