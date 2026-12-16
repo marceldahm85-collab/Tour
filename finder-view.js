@@ -1,4 +1,4 @@
-// Version 0.8.99: Gipfelkarten zeigen Strecken-, Aufstiegs- und Gehzeitwerte sowie Variantenanzahl.
+// Version 0.8.100: Gipfelkarten zeigen alle hinterlegten Routen; Filter bleiben auf geprüfte Rücktouren beschränkt.
 (function(){
 "use strict";
 var records=[
@@ -5947,6 +5947,13 @@ function getProfileForRecord(r){
  if(r[8]&&/^Kandidat –/.test(r[8]))return {group:"",profileStatus:"Kandidat – Prüfung ausständig",description:r[8],routes:[]};
  return null;
 }
+function getDisplayRoutesForRecord(r){
+ var profile=getProfileForRecord(r);
+ // Gipfelkarten zeigen alle hinterlegten Osttirol-Routen als Orientierung.
+ // Die strengere Verifizierung bleibt für numerische Filter und Tourenmodus erhalten.
+ if(profile&&Array.isArray(profile.routes))return profile.routes;
+ return getRoutesForRecord(r);
+}
 function getRoutesForRecord(r){
  var profile=getProfileForRecord(r);
  // Ein vorhandenes Profil mit leerem Routenarray bedeutet ausdrücklich: noch keine geprüfte Route.
@@ -6049,13 +6056,13 @@ function render(){
 var host=byId("finder-results");if(!host)return;var rows=getRows();byId("finder-count").textContent=rows.length+" "+(mode==="routes"?"Routen":"Gipfel-/Zieleinträge");
 if(mode==="routes"){host.innerHTML=rows.map(function(r,i){return '<article class="finder-result-card finder-route-result"><button type="button" class="finder-route-summary" data-route-expand="'+i+'" aria-expanded="false"><span class="finder-route-summary-name">'+esc(r.name)+'</span><span class="finder-route-summary-chevron" aria-hidden="true">⌄</span></button><div class="finder-route-details" hidden><div class="finder-route-card-top"><span class="finder-route-kicker">TOUR · '+esc(r.region)+'</span><span class="finder-route-source-state">'+(r.profiled?"Profil":"Grunddaten")+'</span></div><div class="finder-route-card-title"><strong>'+esc(r.name)+'</strong><small>Ziel: '+esc(r.summit)+' · '+val(r.height,"m")+'</small></div><div class="finder-metrics"><div><small>Strecke</small><b>'+val(r.distance,"km")+'</b></div><div><small>Aufstieg</small><b>'+val(r.ascent,"hm")+'</b></div><div><small>Gehzeit</small><b>'+time(r.time)+'</b></div></div><div class="finder-route-start"><span>STARTPUNKT</span><b>'+esc(r.start||"Nicht verfügbar")+'</b></div><div class="finder-route-meta">'+esc(r.type)+' · '+esc(r.difficulty)+' · Abstieg '+val(r.descent,"hm")+'</div><p class="finder-route-description">'+esc(r.description)+'</p>'+(r.url?'<div class="finder-source-label">Quelle: '+esc(r.source)+' · <a href="'+esc(r.url)+'" target="_blank" rel="noopener">Quelle öffnen</a></div>':'<div class="finder-source-label">Quelle: '+esc(r.source)+'</div>')+'<button type="button" class="finder-profile-btn" data-profile="'+esc(r.summit)+'">Gipfelprofil und weitere Varianten</button></div></article>';}).join("")||'<div class="finder-empty">Keine passenden Touren gefunden.</div>';updateFinderMap(rows);return;}
 host.innerHTML=rows.map(function(r){
- var routes=getRoutesForRecord(r),routeSummary="";
+ var routes=getDisplayRoutesForRecord(r),routeSummary="";
  if(routes.length===1){
   var rt=routes[0];
   routeSummary='<span class="finder-metrics finder-summit-metrics"><span><small>Strecke</small><b>'+val(rt.distance,"km")+'</b></span><span><small>Aufstieg</small><b>'+val(rt.ascent,"hm")+'</b></span><span><small>Gehzeit</small><b>'+time(rt.total)+'</b></span></span>';
-  if(!getProfileForRecord(r))routeSummary+='<span class="finder-summit-route-note">Ausgangsdaten · Quellenprüfung ausständig</span>';
+  if(!rt.roundTripVerified)routeSummary+='<span class="finder-summit-route-note">Routenorientierung · vollständige Rücktour noch nicht bestätigt</span>';
  }else if(routes.length>1){
-  routeSummary='<span class="finder-summit-route-count">'+routes.length+' Routen · Varianten im Gipfelprofil</span>';
+  routeSummary='<span class="finder-summit-route-count">'+routes.length+' Routen · Varianten im Gipfelprofil</span>'+(routes.some(function(rt){return !rt.roundTripVerified;})?'<span class="finder-summit-route-note">Nicht alle Varianten als vollständige Rücktour bestätigt</span>':'');
  }else{
   routeSummary='<span class="finder-summit-route-note">Routenwerte: Nicht verfügbar</span>';
  }
